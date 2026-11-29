@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-11-28T16:54:18.185Z",
+  "runAt": "2026-11-29T16:57:24.987Z",
   "fatal": false,
-  "wallClockMs": 882,
+  "wallClockMs": 2678,
   "budget": {
     "maxDurationMs": 1500000,
     "tailReserveMs": 120000,
@@ -56,7 +56,7 @@
       "attempt": 1,
       "continuation": 0,
       "model": "claude-haiku-4-5-20251001",
-      "durationMs": 41,
+      "durationMs": 78,
       "stopReason": null,
       "httpStatus": 401,
       "inputTokens": null,
@@ -87,7 +87,7 @@
       "billed": false,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9PqchEZwNNwP1cnK3\"}"
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaC5esd6vwHYGYJgj9u\"}"
     },
     {
       "jobId": "models",
@@ -95,7 +95,7 @@
       "continuation": "openrouter",
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5.5",
-      "durationMs": 91,
+      "durationMs": 116,
       "stopReason": null,
       "httpStatus": 403,
       "inputTokens": null,
@@ -130,7 +130,7 @@
       "attempt": 1,
       "continuation": 0,
       "model": "claude-haiku-4-5-20251001",
-      "durationMs": 25,
+      "durationMs": 65,
       "stopReason": null,
       "httpStatus": 401,
       "inputTokens": null,
@@ -161,7 +161,7 @@
       "billed": false,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9QMs2FVu1kUviDxYv\"}"
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaC6TFJd5mUA6Rhtbam\"}"
     },
     {
       "jobId": "users",
@@ -169,7 +169,7 @@
       "continuation": "openrouter",
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5.5",
-      "durationMs": 23,
+      "durationMs": 1588,
       "stopReason": null,
       "httpStatus": 403,
       "inputTokens": null,
@@ -204,7 +204,7 @@
       "attempt": 1,
       "continuation": 0,
       "model": "claude-haiku-4-5-20251001",
-      "durationMs": 26,
+      "durationMs": 64,
       "stopReason": null,
       "httpStatus": 401,
       "inputTokens": null,
@@ -235,7 +235,7 @@
       "billed": false,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9Qa1no5tqAy7Y59vd\"}"
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCDXPhEkCWfNWqveNu\"}"
     },
     {
       "jobId": "share",
@@ -243,7 +243,7 @@
       "continuation": "openrouter",
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5.5",
-      "durationMs": 31,
+      "durationMs": 24,
       "stopReason": null,
       "httpStatus": 403,
       "inputTokens": null,
@@ -278,7 +278,7 @@
       "attempt": 1,
       "continuation": 0,
       "model": "claude-haiku-4-5-20251001",
-      "durationMs": 25,
+      "durationMs": 66,
       "stopReason": null,
       "httpStatus": 401,
       "inputTokens": null,
@@ -309,7 +309,7 @@
       "billed": false,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9Qour1QtB1saDrAGG\"}"
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCDuiChsG2q2beQTWX\"}"
     },
     {
       "jobId": "capital",
@@ -317,7 +317,7 @@
       "continuation": "openrouter",
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5.5",
-      "durationMs": 18,
+      "durationMs": 21,
       "stopReason": null,
       "httpStatus": 403,
       "inputTokens": null,
@@ -352,7 +352,7 @@
       "attempt": 1,
       "continuation": 0,
       "model": "claude-haiku-4-5-20251001",
-      "durationMs": 25,
+      "durationMs": 76,
       "stopReason": null,
       "httpStatus": 401,
       "inputTokens": null,
@@ -383,7 +383,7 @@
       "billed": false,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9QzpabneVJ8B3JLEw\"}"
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCEKWrWhRE8WZnVPRW\"}"
     },
     {
       "jobId": "energy",
@@ -391,7 +391,7 @@
       "continuation": "openrouter",
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5.5",
-      "durationMs": 23,
+      "durationMs": 37,
       "stopReason": null,
       "httpStatus": 403,
       "inputTokens": null,
@@ -430,7 +430,7 @@
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "durationMs": 132,
+      "durationMs": 194,
       "stopReasons": [],
       "estimatedUsd": 0,
       "estimateComplete": false,
@@ -450,7 +450,7 @@
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "durationMs": 48,
+      "durationMs": 1653,
       "stopReasons": [],
       "estimatedUsd": 0,
       "estimateComplete": false,
@@ -470,7 +470,7 @@
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "durationMs": 57,
+      "durationMs": 88,
       "stopReasons": [],
       "estimatedUsd": 0,
       "estimateComplete": false,
@@ -490,7 +490,7 @@
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "durationMs": 43,
+      "durationMs": 87,
       "stopReasons": [],
       "estimatedUsd": 0,
       "estimateComplete": false,
@@ -510,7 +510,7 @@
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "durationMs": 48,
+      "durationMs": 113,
       "stopReasons": [],
       "estimatedUsd": 0,
       "estimateComplete": false,
@@ -531,8 +531,8 @@
     "cacheCreationInputTokens": 0,
     "cacheReadInputTokens": 0,
     "serverToolUse": {},
-    "summedCallDurationMs": 328,
-    "wallClockMs": 882,
+    "summedCallDurationMs": 2135,
+    "wallClockMs": 2678,
     "estimatedUsd": 0,
     "estimateComplete": false,
     "unpriced": [
