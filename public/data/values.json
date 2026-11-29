@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T16:54:20.068Z",
-  "lastRunAt": "2026-11-28T16:54:18.185Z",
+  "updatedAt": "2026-11-29T16:57:28.771Z",
+  "lastRunAt": "2026-11-29T16:57:24.987Z",
   "meta": {
     "valuations": {
       "at": "2026-11-15T17:15:40.212Z",
@@ -11,8 +11,8 @@
       "erroredAt": "2026-11-22T17:53:09.407Z"
     },
     "markets": {
-      "at": "2026-11-28T16:54:19.066Z",
-      "checkedAt": "2026-11-28T16:54:19.066Z",
+      "at": "2026-11-29T16:57:27.664Z",
+      "checkedAt": "2026-11-29T16:57:27.664Z",
       "changedAt": "2026-11-28T16:54:19.066Z",
       "failed": false
     },
@@ -21,45 +21,45 @@
       "checkedAt": "2026-11-20T16:59:06.514Z",
       "changedAt": "2026-11-20T16:59:06.514Z",
       "failed": true,
-      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9PqchEZwNNwP1cnK3\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
-      "erroredAt": "2026-11-28T16:54:19.066Z"
+      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaC5esd6vwHYGYJgj9u\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
+      "erroredAt": "2026-11-29T16:57:27.664Z"
     },
     "users": {
       "at": "2026-11-20T16:59:06.514Z",
       "checkedAt": "2026-11-20T16:59:06.514Z",
       "changedAt": "2026-11-20T16:59:06.514Z",
       "failed": true,
-      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9QMs2FVu1kUviDxYv\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
-      "erroredAt": "2026-11-28T16:54:19.066Z"
+      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaC6TFJd5mUA6Rhtbam\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
+      "erroredAt": "2026-11-29T16:57:27.664Z"
     },
     "share": {
       "at": "2026-11-17T17:38:55.233Z",
       "checkedAt": "2026-11-17T17:38:55.233Z",
       "changedAt": "2026-11-10T16:26:31.315Z",
       "failed": true,
-      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9Qa1no5tqAy7Y59vd\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
-      "erroredAt": "2026-11-28T16:54:19.066Z"
+      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCDXPhEkCWfNWqveNu\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
+      "erroredAt": "2026-11-29T16:57:27.664Z"
     },
     "capital": {
       "at": "2026-11-20T16:59:06.515Z",
       "checkedAt": "2026-11-20T16:59:06.515Z",
       "changedAt": "2026-11-14T15:07:18.456Z",
       "failed": true,
-      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9Qour1QtB1saDrAGG\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
-      "erroredAt": "2026-11-28T16:54:19.066Z"
+      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCDuiChsG2q2beQTWX\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
+      "erroredAt": "2026-11-29T16:57:27.664Z"
     },
     "energy": {
       "at": "2026-11-20T16:59:06.515Z",
       "checkedAt": "2026-11-20T16:59:06.515Z",
       "changedAt": "2026-11-19T17:24:26.050Z",
       "failed": true,
-      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9QzpabneVJ8B3JLEw\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
-      "erroredAt": "2026-11-28T16:54:19.067Z"
+      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCEKWrWhRE8WZnVPRW\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
+      "erroredAt": "2026-11-29T16:57:27.665Z"
     },
     "storeRanks": {
-      "at": "2026-11-28T16:54:19.067Z",
-      "checkedAt": "2026-11-28T16:54:19.067Z",
-      "changedAt": "2026-11-28T16:54:19.067Z",
+      "at": "2026-11-29T16:57:27.665Z",
+      "checkedAt": "2026-11-29T16:57:27.665Z",
+      "changedAt": "2026-11-29T16:57:27.665Z",
       "failed": false
     }
   },
@@ -194,23 +194,22 @@
     "ios": {
       "muse": 3,
       "chatgpt": 6,
-      "claude": 14,
-      "gemini": 15,
-      "metaai": 69,
-      "grok": 77
+      "claude": 12,
+      "gemini": 13,
+      "grok": 65,
+      "metaai": 69
     },
     "android": {
       "muse": 1,
-      "chatgpt": 3,
-      "claude": 27,
-      "gemini": 39,
-      "grok": 97
+      "chatgpt": 2,
+      "claude": 33,
+      "gemini": 46
     }
   },
   "usage": {
-    "runAt": "2026-11-28T16:54:18.185Z",
+    "runAt": "2026-11-29T16:57:24.987Z",
     "fatal": false,
-    "wallClockMs": 882,
+    "wallClockMs": 2678,
     "budget": {
       "maxDurationMs": 1500000,
       "tailReserveMs": 120000,
@@ -265,7 +264,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-4-5-20251001",
-        "durationMs": 41,
+        "durationMs": 78,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -296,7 +295,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9PqchEZwNNwP1cnK3\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaC5esd6vwHYGYJgj9u\"}"
       },
       {
         "jobId": "models",
@@ -304,7 +303,7 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 91,
+        "durationMs": 116,
         "stopReason": null,
         "httpStatus": 403,
         "inputTokens": null,
@@ -339,7 +338,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-4-5-20251001",
-        "durationMs": 25,
+        "durationMs": 65,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -370,7 +369,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9QMs2FVu1kUviDxYv\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaC6TFJd5mUA6Rhtbam\"}"
       },
       {
         "jobId": "users",
@@ -378,7 +377,7 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 23,
+        "durationMs": 1588,
         "stopReason": null,
         "httpStatus": 403,
         "inputTokens": null,
@@ -413,7 +412,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-4-5-20251001",
-        "durationMs": 26,
+        "durationMs": 64,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -444,7 +443,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9Qa1no5tqAy7Y59vd\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCDXPhEkCWfNWqveNu\"}"
       },
       {
         "jobId": "share",
@@ -452,7 +451,7 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 31,
+        "durationMs": 24,
         "stopReason": null,
         "httpStatus": 403,
         "inputTokens": null,
@@ -487,7 +486,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-4-5-20251001",
-        "durationMs": 25,
+        "durationMs": 66,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -518,7 +517,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9Qour1QtB1saDrAGG\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCDuiChsG2q2beQTWX\"}"
       },
       {
         "jobId": "capital",
@@ -526,7 +525,7 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 18,
+        "durationMs": 21,
         "stopReason": null,
         "httpStatus": 403,
         "inputTokens": null,
@@ -561,7 +560,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-4-5-20251001",
-        "durationMs": 25,
+        "durationMs": 76,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -592,7 +591,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVg9QzpabneVJ8B3JLEw\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCEKWrWhRE8WZnVPRW\"}"
       },
       {
         "jobId": "energy",
@@ -600,7 +599,7 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 23,
+        "durationMs": 37,
         "stopReason": null,
         "httpStatus": 403,
         "inputTokens": null,
@@ -639,7 +638,7 @@
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 132,
+        "durationMs": 194,
         "stopReasons": [],
         "estimatedUsd": 0,
         "estimateComplete": false,
@@ -659,7 +658,7 @@
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 48,
+        "durationMs": 1653,
         "stopReasons": [],
         "estimatedUsd": 0,
         "estimateComplete": false,
@@ -679,7 +678,7 @@
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 57,
+        "durationMs": 88,
         "stopReasons": [],
         "estimatedUsd": 0,
         "estimateComplete": false,
@@ -699,7 +698,7 @@
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 43,
+        "durationMs": 87,
         "stopReasons": [],
         "estimatedUsd": 0,
         "estimateComplete": false,
@@ -719,7 +718,7 @@
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 48,
+        "durationMs": 113,
         "stopReasons": [],
         "estimatedUsd": 0,
         "estimateComplete": false,
@@ -740,8 +739,8 @@
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "summedCallDurationMs": 328,
-      "wallClockMs": 882,
+      "summedCallDurationMs": 2135,
+      "wallClockMs": 2678,
       "estimatedUsd": 0,
       "estimateComplete": false,
       "unpriced": [
