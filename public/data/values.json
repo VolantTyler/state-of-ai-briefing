@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-29T16:57:28.771Z",
-  "lastRunAt": "2026-11-29T16:57:24.987Z",
+  "updatedAt": "2026-11-29T18:44:34.487Z",
+  "lastRunAt": "2026-11-29T18:44:33.146Z",
   "meta": {
     "valuations": {
       "at": "2026-11-15T17:15:40.212Z",
       "checkedAt": "2026-11-15T17:15:40.212Z",
       "changedAt": "2026-11-15T17:15:40.212Z",
       "failed": true,
-      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChJPn9Uw3XM5TfVQBMcxY\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
-      "erroredAt": "2026-11-22T17:53:09.407Z"
+      "error": "anthropic 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXiMv1QJNv27kEYEerAu\"}; OpenRouter fallback failed (openrouter 403: {\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/def",
+      "erroredAt": "2026-11-29T18:44:33.657Z"
     },
     "markets": {
       "at": "2026-11-29T16:57:27.664Z",
@@ -207,9 +207,9 @@
     }
   },
   "usage": {
-    "runAt": "2026-11-29T16:57:24.987Z",
+    "runAt": "2026-11-29T18:44:33.146Z",
     "fatal": false,
-    "wallClockMs": 2678,
+    "wallClockMs": 511,
     "budget": {
       "maxDurationMs": 1500000,
       "tailReserveMs": 120000,
@@ -260,11 +260,11 @@
     },
     "calls": [
       {
-        "jobId": "models",
+        "jobId": "valuations",
         "attempt": 1,
         "continuation": 0,
-        "model": "claude-haiku-4-5-20251001",
-        "durationMs": 78,
+        "model": "claude-sonnet-4-6",
+        "durationMs": 99,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -295,311 +295,15 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaC5esd6vwHYGYJgj9u\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXiMv1QJNv27kEYEerAu\"}"
       },
       {
-        "jobId": "models",
+        "jobId": "valuations",
         "attempt": 1,
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 116,
-        "stopReason": null,
-        "httpStatus": 403,
-        "inputTokens": null,
-        "outputTokens": null,
-        "cacheCreationInputTokens": null,
-        "cacheReadInputTokens": null,
-        "cacheCreation": null,
-        "cacheWrite": {
-          "ephemeral5m": null,
-          "ephemeral1h": null,
-          "assumed5m": false
-        },
-        "serverToolUse": {},
-        "serviceTier": null,
-        "usage": null,
-        "estimatedUsd": null,
-        "estimateComplete": false,
-        "unpriced": [
-          "provider:openrouter",
-          "usage-not-reported"
-        ],
-        "notes": [
-          "OpenRouter usage.cost when the response has it. Not the Claude API list-price table."
-        ],
-        "billed": false,
-        "likelyBilled": false,
-        "aborted": false,
-        "error": "{\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/default/keys/4d0d25300b8dffb3ed416fc37ef2ce3fc0a507ae3d1f4b08e9e2292c037e314e $10.23 of $10.00 used; resets 2026-12-01T00:00:00.000Z.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter.ai/settings/keys, or use a key without a limit.\",\"scope\":\"key_limit\",\"limit_usd\":10,\"spend_usd\":10.234396,\"resets_at\"…"
-      },
-      {
-        "jobId": "users",
-        "attempt": 1,
-        "continuation": 0,
-        "model": "claude-haiku-4-5-20251001",
-        "durationMs": 65,
-        "stopReason": null,
-        "httpStatus": 401,
-        "inputTokens": null,
-        "outputTokens": null,
-        "cacheCreationInputTokens": null,
-        "cacheReadInputTokens": null,
-        "cacheCreation": null,
-        "cacheWrite": {
-          "ephemeral5m": null,
-          "ephemeral1h": null,
-          "assumed5m": false
-        },
-        "serverToolUse": {},
-        "serviceTier": null,
-        "usage": null,
-        "estimatedUsd": 0,
-        "estimateComplete": false,
-        "unpriced": [
-          "usage-not-reported"
-        ],
-        "notes": [],
-        "webSearchUsd": 0,
-        "inputUsd": 0,
-        "outputUsd": 0,
-        "cacheReadUsd": 0,
-        "cacheWrite5mUsd": 0,
-        "cacheWrite1hUsd": 0,
-        "billed": false,
-        "likelyBilled": false,
-        "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaC6TFJd5mUA6Rhtbam\"}"
-      },
-      {
-        "jobId": "users",
-        "attempt": 1,
-        "continuation": "openrouter",
-        "provider": "openrouter",
-        "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 1588,
-        "stopReason": null,
-        "httpStatus": 403,
-        "inputTokens": null,
-        "outputTokens": null,
-        "cacheCreationInputTokens": null,
-        "cacheReadInputTokens": null,
-        "cacheCreation": null,
-        "cacheWrite": {
-          "ephemeral5m": null,
-          "ephemeral1h": null,
-          "assumed5m": false
-        },
-        "serverToolUse": {},
-        "serviceTier": null,
-        "usage": null,
-        "estimatedUsd": null,
-        "estimateComplete": false,
-        "unpriced": [
-          "provider:openrouter",
-          "usage-not-reported"
-        ],
-        "notes": [
-          "OpenRouter usage.cost when the response has it. Not the Claude API list-price table."
-        ],
-        "billed": false,
-        "likelyBilled": false,
-        "aborted": false,
-        "error": "{\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/default/keys/4d0d25300b8dffb3ed416fc37ef2ce3fc0a507ae3d1f4b08e9e2292c037e314e $10.23 of $10.00 used; resets 2026-12-01T00:00:00.000Z.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter.ai/settings/keys, or use a key without a limit.\",\"scope\":\"key_limit\",\"limit_usd\":10,\"spend_usd\":10.234396,\"resets_at\"…"
-      },
-      {
-        "jobId": "share",
-        "attempt": 1,
-        "continuation": 0,
-        "model": "claude-haiku-4-5-20251001",
-        "durationMs": 64,
-        "stopReason": null,
-        "httpStatus": 401,
-        "inputTokens": null,
-        "outputTokens": null,
-        "cacheCreationInputTokens": null,
-        "cacheReadInputTokens": null,
-        "cacheCreation": null,
-        "cacheWrite": {
-          "ephemeral5m": null,
-          "ephemeral1h": null,
-          "assumed5m": false
-        },
-        "serverToolUse": {},
-        "serviceTier": null,
-        "usage": null,
-        "estimatedUsd": 0,
-        "estimateComplete": false,
-        "unpriced": [
-          "usage-not-reported"
-        ],
-        "notes": [],
-        "webSearchUsd": 0,
-        "inputUsd": 0,
-        "outputUsd": 0,
-        "cacheReadUsd": 0,
-        "cacheWrite5mUsd": 0,
-        "cacheWrite1hUsd": 0,
-        "billed": false,
-        "likelyBilled": false,
-        "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCDXPhEkCWfNWqveNu\"}"
-      },
-      {
-        "jobId": "share",
-        "attempt": 1,
-        "continuation": "openrouter",
-        "provider": "openrouter",
-        "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 24,
-        "stopReason": null,
-        "httpStatus": 403,
-        "inputTokens": null,
-        "outputTokens": null,
-        "cacheCreationInputTokens": null,
-        "cacheReadInputTokens": null,
-        "cacheCreation": null,
-        "cacheWrite": {
-          "ephemeral5m": null,
-          "ephemeral1h": null,
-          "assumed5m": false
-        },
-        "serverToolUse": {},
-        "serviceTier": null,
-        "usage": null,
-        "estimatedUsd": null,
-        "estimateComplete": false,
-        "unpriced": [
-          "provider:openrouter",
-          "usage-not-reported"
-        ],
-        "notes": [
-          "OpenRouter usage.cost when the response has it. Not the Claude API list-price table."
-        ],
-        "billed": false,
-        "likelyBilled": false,
-        "aborted": false,
-        "error": "{\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/default/keys/4d0d25300b8dffb3ed416fc37ef2ce3fc0a507ae3d1f4b08e9e2292c037e314e $10.23 of $10.00 used; resets 2026-12-01T00:00:00.000Z.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter.ai/settings/keys, or use a key without a limit.\",\"scope\":\"key_limit\",\"limit_usd\":10,\"spend_usd\":10.234396,\"resets_at\"…"
-      },
-      {
-        "jobId": "capital",
-        "attempt": 1,
-        "continuation": 0,
-        "model": "claude-haiku-4-5-20251001",
-        "durationMs": 66,
-        "stopReason": null,
-        "httpStatus": 401,
-        "inputTokens": null,
-        "outputTokens": null,
-        "cacheCreationInputTokens": null,
-        "cacheReadInputTokens": null,
-        "cacheCreation": null,
-        "cacheWrite": {
-          "ephemeral5m": null,
-          "ephemeral1h": null,
-          "assumed5m": false
-        },
-        "serverToolUse": {},
-        "serviceTier": null,
-        "usage": null,
-        "estimatedUsd": 0,
-        "estimateComplete": false,
-        "unpriced": [
-          "usage-not-reported"
-        ],
-        "notes": [],
-        "webSearchUsd": 0,
-        "inputUsd": 0,
-        "outputUsd": 0,
-        "cacheReadUsd": 0,
-        "cacheWrite5mUsd": 0,
-        "cacheWrite1hUsd": 0,
-        "billed": false,
-        "likelyBilled": false,
-        "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCDuiChsG2q2beQTWX\"}"
-      },
-      {
-        "jobId": "capital",
-        "attempt": 1,
-        "continuation": "openrouter",
-        "provider": "openrouter",
-        "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 21,
-        "stopReason": null,
-        "httpStatus": 403,
-        "inputTokens": null,
-        "outputTokens": null,
-        "cacheCreationInputTokens": null,
-        "cacheReadInputTokens": null,
-        "cacheCreation": null,
-        "cacheWrite": {
-          "ephemeral5m": null,
-          "ephemeral1h": null,
-          "assumed5m": false
-        },
-        "serverToolUse": {},
-        "serviceTier": null,
-        "usage": null,
-        "estimatedUsd": null,
-        "estimateComplete": false,
-        "unpriced": [
-          "provider:openrouter",
-          "usage-not-reported"
-        ],
-        "notes": [
-          "OpenRouter usage.cost when the response has it. Not the Claude API list-price table."
-        ],
-        "billed": false,
-        "likelyBilled": false,
-        "aborted": false,
-        "error": "{\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/default/keys/4d0d25300b8dffb3ed416fc37ef2ce3fc0a507ae3d1f4b08e9e2292c037e314e $10.23 of $10.00 used; resets 2026-12-01T00:00:00.000Z.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter.ai/settings/keys, or use a key without a limit.\",\"scope\":\"key_limit\",\"limit_usd\":10,\"spend_usd\":10.234396,\"resets_at\"…"
-      },
-      {
-        "jobId": "energy",
-        "attempt": 1,
-        "continuation": 0,
-        "model": "claude-haiku-4-5-20251001",
-        "durationMs": 76,
-        "stopReason": null,
-        "httpStatus": 401,
-        "inputTokens": null,
-        "outputTokens": null,
-        "cacheCreationInputTokens": null,
-        "cacheReadInputTokens": null,
-        "cacheCreation": null,
-        "cacheWrite": {
-          "ephemeral5m": null,
-          "ephemeral1h": null,
-          "assumed5m": false
-        },
-        "serverToolUse": {},
-        "serviceTier": null,
-        "usage": null,
-        "estimatedUsd": 0,
-        "estimateComplete": false,
-        "unpriced": [
-          "usage-not-reported"
-        ],
-        "notes": [],
-        "webSearchUsd": 0,
-        "inputUsd": 0,
-        "outputUsd": 0,
-        "cacheReadUsd": 0,
-        "cacheWrite5mUsd": 0,
-        "cacheWrite1hUsd": 0,
-        "billed": false,
-        "likelyBilled": false,
-        "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXaCEKWrWhRE8WZnVPRW\"}"
-      },
-      {
-        "jobId": "energy",
-        "attempt": 1,
-        "continuation": "openrouter",
-        "provider": "openrouter",
-        "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 37,
+        "durationMs": 92,
         "stopReason": null,
         "httpStatus": 403,
         "inputTokens": null,
@@ -631,94 +335,14 @@
       }
     ],
     "jobs": {
-      "models": {
+      "valuations": {
         "attempts": 2,
         "inputTokens": 0,
         "outputTokens": 0,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 194,
-        "stopReasons": [],
-        "estimatedUsd": 0,
-        "estimateComplete": false,
-        "unpriced": [
-          "usage-not-reported",
-          "provider:openrouter"
-        ],
-        "timedOut": false,
-        "billedAttempts": 0,
-        "unbilledAttempts": 2,
-        "likelyBilledAttempts": 0
-      },
-      "users": {
-        "attempts": 2,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "cacheCreationInputTokens": 0,
-        "cacheReadInputTokens": 0,
-        "serverToolUse": {},
-        "durationMs": 1653,
-        "stopReasons": [],
-        "estimatedUsd": 0,
-        "estimateComplete": false,
-        "unpriced": [
-          "usage-not-reported",
-          "provider:openrouter"
-        ],
-        "timedOut": false,
-        "billedAttempts": 0,
-        "unbilledAttempts": 2,
-        "likelyBilledAttempts": 0
-      },
-      "share": {
-        "attempts": 2,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "cacheCreationInputTokens": 0,
-        "cacheReadInputTokens": 0,
-        "serverToolUse": {},
-        "durationMs": 88,
-        "stopReasons": [],
-        "estimatedUsd": 0,
-        "estimateComplete": false,
-        "unpriced": [
-          "usage-not-reported",
-          "provider:openrouter"
-        ],
-        "timedOut": false,
-        "billedAttempts": 0,
-        "unbilledAttempts": 2,
-        "likelyBilledAttempts": 0
-      },
-      "capital": {
-        "attempts": 2,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "cacheCreationInputTokens": 0,
-        "cacheReadInputTokens": 0,
-        "serverToolUse": {},
-        "durationMs": 87,
-        "stopReasons": [],
-        "estimatedUsd": 0,
-        "estimateComplete": false,
-        "unpriced": [
-          "usage-not-reported",
-          "provider:openrouter"
-        ],
-        "timedOut": false,
-        "billedAttempts": 0,
-        "unbilledAttempts": 2,
-        "likelyBilledAttempts": 0
-      },
-      "energy": {
-        "attempts": 2,
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "cacheCreationInputTokens": 0,
-        "cacheReadInputTokens": 0,
-        "serverToolUse": {},
-        "durationMs": 113,
+        "durationMs": 191,
         "stopReasons": [],
         "estimatedUsd": 0,
         "estimateComplete": false,
@@ -733,14 +357,14 @@
       }
     },
     "totals": {
-      "calls": 10,
+      "calls": 2,
       "inputTokens": 0,
       "outputTokens": 0,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "summedCallDurationMs": 2135,
-      "wallClockMs": 2678,
+      "summedCallDurationMs": 191,
+      "wallClockMs": 511,
       "estimatedUsd": 0,
       "estimateComplete": false,
       "unpriced": [
@@ -749,7 +373,7 @@
       ],
       "tokensIncomplete": true,
       "billedAttempts": 0,
-      "unbilledAttempts": 10,
+      "unbilledAttempts": 2,
       "likelyBilledAttempts": 0
     }
   }
