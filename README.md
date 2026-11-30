@@ -220,14 +220,20 @@ for each channel you configured.
   untouched — but the job now writes `meta` and `lastRunAt` anyway, so a
   totally failed night is visible in the repo instead of looking exactly like
   a cron that never fired. Configured failure alerts fire on that path too.
-- **Cost.** Valuations stay on Sonnet (`claude-sonnet-4-6` unless
+- **Cost.** Valuations stay on Sonnet (`claude-sonnet-5-5` unless
   `ANTHROPIC_MODEL` or `ANTHROPIC_MODEL_VALUATIONS` says otherwise) with
-  filtered web search, `web_search_20260318`, `max_uses` 4, and `max_tokens`
-  4000. A full refresh does not start that call. Models, users, share,
-  capital, and energy default to Haiku 4.5
-  (`claude-haiku-4-5-20251001`), which can use that same tool only as a
-  direct caller — Haiku 4.5 does not support the dynamic filtering Sonnet
-  uses, so those panels set `allowed_callers` to `direct`. Their `max_uses`
+  web search, `web_search_20260318`, `max_uses` 4, `max_tokens` 6000, effort
+  `medium`, and the server-side refusal fallback (`fallbacks: "default"`).
+  A full refresh does not start that call. Models, users, share,
+  capital, and energy default to Haiku 5.5 (`claude-haiku-5-5`, effort
+  `medium`, `max_tokens` 6000; reformat and verify calls use `low`). Haiku
+  5.5 is not on the docs' list of models with dynamic filtering, so those
+  panels set `allowed_callers` to `direct`. Both 5.5 models think before
+  answering, and that thinking counts toward `max_tokens`. Haiku 5.5 bills a
+  request over 100K prompt tokens (cache included) at 5× its short-prompt
+  rates; the estimate in `usage.json` applies that card per call. Setting
+  `ANTHROPIC_MODEL_<JOB>` to `claude-haiku-4-5-20251001` or
+  `claude-sonnet-4-6` puts a panel back on the old model without a deploy. Their `max_uses`
   is 2 for models, share, and energy, and 3 for users and capital. The
   models panel reads the public Artificial Analysis leaderboard pages first
   and searches `artificialanalysis.ai` only if that fetch fails. Each of those prompts

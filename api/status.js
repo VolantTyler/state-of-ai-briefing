@@ -24,7 +24,7 @@ const REQUIRED = [];
    Simple panels default to Haiku inside modelForJob and do not read it.
    REFRESH_MAX_USD is the per-run list-price ceiling; empty means $1. */
 const OPTIONAL = {
-  ANTHROPIC_MODEL: "claude-sonnet-4-6",
+  ANTHROPIC_MODEL: "claude-sonnet-5-5",
   GITHUB_BRANCH: "main",
   REFRESH_MAX_USD: "1",
 };

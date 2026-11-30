@@ -414,7 +414,9 @@ test("a valuations run with room left calls Claude and does not call it twice on
   assert.equal(run.anthropicBodies.length, 1);
   assert.match(run.anthropicBodies[0], /Batch several companies/);
   const sent = JSON.parse(run.anthropicBodies[0]);
-  assert.equal(sent.model, "claude-sonnet-4-6");
+  assert.equal(sent.model, "claude-sonnet-5-5");
+  assert.deepEqual(sent.output_config, { effort: "medium" });
+  assert.equal(sent.fallbacks, "default");
   assert.equal(sent.tools[0].type, "web_search_20260318");
   assert.deepEqual(sent.tools[0].allowed_callers, ["direct"]);
   assert.equal(sent.tools[0].response_inclusion, undefined);

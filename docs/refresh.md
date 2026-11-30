@@ -117,9 +117,9 @@ and budgets. Leave them unset to keep the defaults.
 | Variable | Default |
 |---|---|
 | `REFRESH_MAX_USD` | `1` |
-| `ANTHROPIC_MODEL` | `claude-sonnet-4-6` (valuations only) |
+| `ANTHROPIC_MODEL` | `claude-sonnet-5-5` (valuations only) |
 | `FALLBACK_MODEL` | `anthropic/claude-sonnet-5.5` (OpenRouter id; unset keeps this) |
-| `ANTHROPIC_MODEL_VALUATIONS`, `ANTHROPIC_MODEL_MODELS`, `ANTHROPIC_MODEL_USERS`, `ANTHROPIC_MODEL_SHARE`, `ANTHROPIC_MODEL_CAPITAL`, `ANTHROPIC_MODEL_ENERGY` | unset; simple panels stay on Haiku 4.5 |
+| `ANTHROPIC_MODEL_VALUATIONS`, `ANTHROPIC_MODEL_MODELS`, `ANTHROPIC_MODEL_USERS`, `ANTHROPIC_MODEL_SHARE`, `ANTHROPIC_MODEL_CAPITAL`, `ANTHROPIC_MODEL_ENERGY` | unset; simple panels stay on Haiku 5.5 (`claude-haiku-5-5`) |
 | `REFRESH_MAX_DURATION_MS` | `1500000` (25 minutes) |
 | `REFRESH_TAIL_RESERVE_MS` | `120000` (2 minutes, kept for the commits and the alert) |
 | `REFRESH_CALL_TIMEOUT_MS` | `600000` (10 minutes, every call except valuations) |
@@ -238,7 +238,7 @@ is recorded and is not a write gate.
 ## A flagged figure is checked
 
 After the primary jobs, each flag gets one Haiku call
-(`claude-haiku-4-5-20251001`, `web_search` with `max_uses` 1, no pause
+(`claude-haiku-5-5` at effort `low`, `web_search` with `max_uses` 1, no pause
 continuation) inside the same `REFRESH_MAX_USD`. One System One Choice
 then says whether that passage supports the candidate, contradicts it, or
 says nothing. Supports publishes the candidate as confirmed. Contradicts
