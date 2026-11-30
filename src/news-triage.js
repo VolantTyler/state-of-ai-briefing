@@ -86,27 +86,33 @@ export const mergeDuplicates = (items, threshold = 0.55) => {
     const home = clusters.find((c) => jaccard(c.words, w) >= threshold);
     if (home) {
       home.item.sources.push({ outlet: item.outlet, url: item.url });
+      if (item.id) home.item.memberIds.push(item.id);
       for (const word of w) home.words.add(word);
     } else {
-      clusters.push({ words: w, item: { ...item, sources: [{ outlet: item.outlet, url: item.url }] } });
+      clusters.push({ words: w, item: { ...item, sources: [{ outlet: item.outlet, url: item.url }], memberIds: item.id ? [item.id] : [] } });
     }
   }
   return clusters.map((c) => c.item);
 };
 
-/* New, on-topic, merged, capped. `seen` is { [id]: firstSeenIso }. */
+/* New, on-topic, merged, capped. `seen` is { [id]: firstSeenIso }.
+   `droppedIds` are the off-topic ones, safe to mark seen now. On-topic
+   headlines past the cap are in neither list, so the next scan sees them
+   again. Each candidate's `memberIds` are the headlines merged into it. */
 export const selectForTriage = (items, seen, { max = MAX_TRIAGE_ITEMS } = {}) => {
   const fresh = [];
   const ids = new Set();
+  const droppedIds = [];
   for (const item of items) {
     const id = itemId(item.url);
     if (seen[id] || ids.has(id)) continue;
     ids.add(id);
     const score = prefilterScore(item);
     if (score > 0) fresh.push({ ...item, id, score });
+    else droppedIds.push(id);
   }
   const merged = mergeDuplicates(fresh.sort((a, b) => b.score - a.score));
-  return { newIds: [...ids], candidates: merged.slice(0, max) };
+  return { newIds: [...ids], droppedIds, candidates: merged.slice(0, max) };
 };
 
 export const pruneSeen = (seen, nowMs, ttlDays = SEEN_TTL_DAYS) => {

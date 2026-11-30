@@ -623,7 +623,7 @@ const NewsStrip = ({ events, showCN }) => {
                 <span style={{ ...mono, fontSize: 10, color: FAINT, marginLeft: 8 }}>{e.outlet}{more}</span>
               </span>
               {sec && (
-                <a href={`#${sec[1]}`} style={{ ...mono, fontSize: 10, color: FAINT, whiteSpace: "nowrap" }}>§{sec[0]}</a>
+                <a href={`#${sec[1]}`} onClick={(ev) => { ev.preventDefault(); scrollToId(sec[1], 20); }} style={{ ...mono, fontSize: 10, color: FAINT, whiteSpace: "nowrap" }}>§{sec[0]}</a>
               )}
             </li>
           );

@@ -79,8 +79,10 @@ test("seen headlines are skipped and seen ids expire after 14 days", () => {
     { title: "OpenAI raises funding round at record valuation", url: "https://x/2", outlet: "B" },
   ];
   const seen = { [itemId("https://x/1")]: "2026-11-29T00:00:00Z" };
-  const { newIds, candidates } = selectForTriage(items, seen);
+  const { newIds, droppedIds, candidates } = selectForTriage(items, seen);
   assert.deepEqual(newIds, [itemId("https://x/2")]);
+  assert.deepEqual(droppedIds, []);
+  assert.deepEqual(candidates[0].memberIds, [itemId("https://x/2")]);
   assert.equal(candidates.length, 1);
   assert.deepEqual(Object.keys(pruneSeen({ a: "2026-11-01T00:00:00Z", b: "2026-11-29T00:00:00Z" }, NOW)), ["b"]);
 });
@@ -201,4 +203,29 @@ test("a failed triage leaves headlines unseen for the next scan, and a dead sour
   assert.deepEqual(state.seen, {});
   assert.deepEqual(state.lastScan.sources.map((s) => s.ok), [true, false]);
   assert.equal(contents.writes.some((w) => w.path === EVENTS_PATH), false);
+});
+
+test("only scored headlines are marked seen: overflow past the cap and skipped items wait", () => {
+  const items = [
+    { title: "Anthropic raises funding at a new valuation", url: "https://x/a", outlet: "A" },
+    { title: "OpenAI raises funding at a new valuation round", url: "https://x/b", outlet: "B" },
+    { title: "Weather is nice today", url: "https://x/c", outlet: "C" },
+  ];
+  const { droppedIds, candidates } = selectForTriage(items, {}, { max: 1 });
+  assert.deepEqual(droppedIds, [itemId("https://x/c")]);
+  assert.equal(candidates.length, 1);
+});
+
+test("a reply that skips a candidate leaves it unseen for the next scan", async () => {
+  const two = `<rss><channel>
+<item><title>Anthropic prices IPO at $83 per share</title><link>https://e.com/1</link><pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate></item>
+<item><title>Nvidia data center revenue sets a record</title><link>https://e.com/2</link><pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate></item>
+</channel></rss>`;
+  const fetchImpl = async (url) => (url.includes("api.anthropic.com")
+    ? anthropicReply([{ i: 0, panel: "valuations", materiality: 3 }])
+    : jsonRes(two));
+  const contents = fakeContents();
+  await runNewsScan({ env: { ANTHROPIC_API_KEY: "k" }, fetchImpl, now: () => NOW, contents, sources: scanSources, log: () => {} });
+  const state = JSON.parse(contents.writes.find((w) => w.path === STATE_PATH).text);
+  assert.equal(Object.keys(state.seen).length, 1);
 });

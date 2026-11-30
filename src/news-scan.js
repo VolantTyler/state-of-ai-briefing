@@ -57,8 +57,9 @@ export async function runNewsScan({
   const statuses = fetched.map((f) => f.status);
   for (const s of statuses) log(JSON.stringify({ event: "news_source", ...s }));
 
-  const { newIds, candidates } = selectForTriage(items, seen);
+  const { droppedIds, candidates } = selectForTriage(items, seen);
   let triaged = 0;
+  let scores = new Map();
   let incoming = [];
   let triageError = null;
   const usageLog = createUsageLog({ now, log });
@@ -88,7 +89,7 @@ export async function runNewsScan({
           usageLog,
           now,
         });
-        const scores = parseTriage(extractJSON(result.content), candidates);
+        scores = parseTriage(extractJSON(result.content), candidates);
         triaged = scores.size;
         incoming = toEvents(candidates, scores, scannedAt);
       } catch (error) {
@@ -99,12 +100,16 @@ export async function runNewsScan({
     }
   }
 
-  /* Only headlines that were actually judged are marked seen; a failed
-     triage leaves them for the next scan. Off-topic ones are always marked. */
-  const judgedOrDropped = new Set(newIds);
-  if (triageError) for (const c of candidates) judgedOrDropped.delete(c.id);
+  /* Only headlines the model actually scored are marked seen, with every
+     headline merged into them. A failed triage, a reply that skipped an
+     item, and on-topic overflow past the cap all wait for the next scan.
+     Off-topic ones are always marked. */
   const nextSeen = { ...seen };
-  for (const id of judgedOrDropped) nextSeen[id] = scannedAt;
+  for (const id of droppedIds) nextSeen[id] = scannedAt;
+  candidates.forEach((c, i) => {
+    if (!scores.has(i)) return;
+    for (const id of c.memberIds && c.memberIds.length ? c.memberIds : [c.id]) nextSeen[id] = scannedAt;
+  });
 
   const priorEvents = (eventsDoc && Array.isArray(eventsDoc.events)) ? eventsDoc.events : [];
   const events = mergeEvents(priorEvents, incoming, startedMs);
