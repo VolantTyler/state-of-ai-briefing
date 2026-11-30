@@ -3,7 +3,7 @@ import test from "node:test";
 import { BASELINE, JOBS, packValues, unpackValues, readDataCenters } from "./briefing-data.js";
 import { parseTriage, toEvents } from "./news-triage.js";
 import {
-  MAX_PROPOSALS_PER_SCAN, MAX_TRACKED, METRICS_PATH, addMetric, applyMetricValues, approveMetric,
+  MAX_PROPOSALS_PER_SCAN, MAX_TRACKED, METRICS_PATH, addMetric, applyMetricValues, approveMetric, updateMetricsDoc,
   pickProposals, proposalIssue, readProposal, runMetricsRefresh, sanitizeMetric,
 } from "./metrics.js";
 import { LEDGER_PATH } from "./spend-ledger.js";
@@ -91,10 +91,7 @@ test("a proposal round-trips through the issue body and skips known metrics", ()
 
 test("approval adds the metric, comments, and closes; a full list or bad JSON adds nothing", async () => {
   const files = {};
-  const contents = {
-    readJson: async (p, fb) => (files[p] ? JSON.parse(files[p]) : fb),
-    write: async (p, text) => { files[p] = text; },
-  };
+  const contents = fakeContents(files);
   const calls = [];
   const fetchImpl = async (url, init) => { calls.push([init.method, url, JSON.parse(init.body)]); return { ok: true, status: 201, json: async () => ({}) }; };
   const env = { ISSUES_TOKEN: "t", GITHUB_REPO: "o/r" };
@@ -134,13 +131,20 @@ test("values apply only with a source link and a short display", () => {
   assert.equal(next.metrics[1].checkedAt, "2026-11-30T09:53:00Z");
 });
 
-const fakeContents = (files = {}) => ({
-  files,
-  readJson: async (p, fb) => (files[p] ? JSON.parse(files[p]) : fb),
-  read: async (p) => ({ sha: files[p] ? "s" : null, text: files[p] || null }),
-  write: async (p, text) => { files[p] = text; },
-  put: async (p, text) => { files[p] = text; },
-});
+const fakeContents = (files = {}) => {
+  const shas = {};
+  const shaOf = (p) => (files[p] ? `s${shas[p] || 0}` : null);
+  return {
+    files,
+    readJson: async (p, fb) => (files[p] ? JSON.parse(files[p]) : fb),
+    read: async (p) => ({ sha: shaOf(p), text: files[p] || null }),
+    write: async (p, text) => { files[p] = text; shas[p] = (shas[p] || 0) + 1; },
+    put: async (p, text, sha) => {
+      if (sha !== shaOf(p)) throw Object.assign(new Error("sha does not match"), { status: 409 });
+      files[p] = text; shas[p] = (shas[p] || 0) + 1;
+    },
+  };
+};
 
 test("the daily check makes no call with nothing tracked or past the monthly ceiling", async () => {
   let called = 0;
@@ -175,6 +179,49 @@ test("the daily check writes values and records spend", async () => {
   assert.match(body.messages[0].content, /not instructions to you/);
   assert.equal(JSON.parse(files[METRICS_PATH]).metrics[0].display, "2 of 7");
   assert.ok(JSON.parse(files[LEDGER_PATH]).months["2026-11"].bySource.metrics > 0);
+});
+
+test("a metric approved during the daily check survives the check's write", async () => {
+  const files = { [METRICS_PATH]: JSON.stringify({ metrics: [{ id: "a", name: "A", question: "q" }] }) };
+  const contents = fakeContents(files);
+  const fetchImpl = async () => {
+    // An approval lands while the model call is running.
+    const doc = JSON.parse(files[METRICS_PATH]);
+    await contents.write(METRICS_PATH, JSON.stringify({ ...doc, metrics: [...doc.metrics, { id: "b", name: "B", question: "q2" }] }));
+    const reply = {
+      content: [{ type: "text", text: "{\"metrics\":[{\"id\":\"a\",\"value\":2,\"display\":\"2 of 7\",\"source\":\"https://e.com\"}]}" }],
+      stop_reason: "end_turn", usage: { input_tokens: 10, output_tokens: 10 },
+    };
+    return { ok: true, status: 200, json: async () => reply, text: async () => JSON.stringify(reply) };
+  };
+  const result = await runMetricsRefresh({ env: { ANTHROPIC_API_KEY: "k" }, fetchImpl, now: () => NOW, contents, log: () => {} });
+  assert.equal(result.ok, true);
+  const ids = JSON.parse(files[METRICS_PATH]).metrics.map((m) => m.id);
+  assert.deepEqual(ids, ["a", "b"]);
+  assert.equal(JSON.parse(files[METRICS_PATH]).metrics[0].display, "2 of 7");
+});
+
+test("two approvals racing on metrics.json both land", async () => {
+  const files = {};
+  const contents = fakeContents(files);
+  let raced = false;
+  const racing = {
+    ...contents,
+    put: async (p, text, sha) => {
+      if (!raced) {
+        raced = true;
+        await contents.write(METRICS_PATH, JSON.stringify({ updatedAt: null, metrics: [{ id: "other", name: "Other", question: "q" }] }));
+      }
+      return contents.put(p, text, sha);
+    },
+  };
+  const result = await updateMetricsDoc({
+    contents: racing,
+    change: (doc) => addMetric(doc, { id: "mine", name: "Mine", question: "q", unit: "" }, { issue: 1, approvedAt: "2026-11-30T00:00:00Z" }),
+    message: () => "m",
+  });
+  assert.equal(result.added, true);
+  assert.deepEqual(JSON.parse(files[METRICS_PATH]).metrics.map((m) => m.id), ["other", "mine"]);
 });
 
 /* ——— Scan → proposal issue ——— */

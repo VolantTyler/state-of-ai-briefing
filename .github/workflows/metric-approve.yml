@@ -12,9 +12,9 @@ on:
   issues:
     types: [labeled]
 
-concurrency:
-  group: state-of-ai-metrics
-  cancel-in-progress: false
+# No concurrency group on purpose: GitHub keeps only one pending run per
+# group and cancels the rest, which would drop an approval. Writes to
+# metrics.json are compare-and-swap with retry instead (updateMetricsDoc).
 
 permissions:
   contents: read

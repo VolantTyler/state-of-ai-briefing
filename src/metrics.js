@@ -17,6 +17,7 @@ import { extractJSON } from "./refresh-run.js";
 import { HAIKU_MODEL, callWithPauseCap, createUsageLog, postAnthropicMessage } from "./refresh-usage.js";
 import { WEB_SEARCH_TOOL } from "./refresh-policy.js";
 import { LEDGER_PATH, monthSpend, monthlyMaxUsd, recordSpend } from "./spend-ledger.js";
+import { isShaConflict } from "./refresh-lock.js";
 
 export const METRICS_PATH = "public/data/metrics.json";
 export const PROPOSAL_LABEL = "metric-proposal";
@@ -145,6 +146,33 @@ export const addMetric = (doc, proposal, { issue, approvedAt }) => {
   return { doc: { ...(doc || {}), updatedAt: approvedAt, metrics: [...metrics, metric] }, added: true };
 };
 
+export const METRICS_WRITE_ATTEMPTS = 4;
+
+/* Read-modify-write of metrics.json against the sha it was read at. Approval
+   runs are not queued behind each other (a shared concurrency group would let
+   GitHub cancel a pending label event), so two writers can race: on a sha
+   conflict this re-reads and re-applies `change` rather than overwriting. */
+export async function updateMetricsDoc({ contents, change, message }) {
+  let lastError = null;
+  for (let attempt = 1; attempt <= METRICS_WRITE_ATTEMPTS; attempt++) {
+    const { sha = null, text = null } = (await contents.read(METRICS_PATH)) || {};
+    let current = emptyMetricsDoc();
+    if (text) {
+      try { current = JSON.parse(text); } catch { current = emptyMetricsDoc(); }
+    }
+    const result = change(current);
+    if (!result || result.skip) return result;
+    try {
+      await contents.put(METRICS_PATH, JSON.stringify(result.doc, null, 2) + "\n", sha, message(result));
+      return result;
+    } catch (error) {
+      lastError = error;
+      if (!isShaConflict(error && error.status, `${(error && error.body) || ""} ${(error && error.message) || ""}`)) throw error;
+    }
+  }
+  throw lastError;
+}
+
 /* Runs in the approval workflow. Adds the metric, comments, closes. */
 export async function approveMetric({ env = process.env, fetchImpl = fetch, now = Date.now, contents, issue }) {
   const token = env.ISSUES_TOKEN;
@@ -158,13 +186,18 @@ export async function approveMetric({ env = process.env, fetchImpl = fetch, now 
     return { ok: false, reason: "unreadable proposal" };
   }
   const approvedAt = new Date(now()).toISOString();
-  const current = await contents.readJson(METRICS_PATH, emptyMetricsDoc());
-  const result = addMetric(current, proposal, { issue: issue.number, approvedAt });
+  const result = await updateMetricsDoc({
+    contents,
+    change: (current) => {
+      const r = addMetric(current, proposal, { issue: issue.number, approvedAt });
+      return r.added ? r : { ...r, skip: true };
+    },
+    message: () => `data: track metric ${proposal.id}`,
+  });
   if (!result.added) {
     await say(`Not added: ${result.reason}.`);
     return { ok: false, reason: result.reason };
   }
-  await contents.write(METRICS_PATH, JSON.stringify(result.doc, null, 2) + "\n", `data: track metric ${proposal.id}`);
   await say(`Tracking **${proposal.name}** in the Milestones panel. The daily metrics check fills in its value.`);
   await ghCall(fetchImpl, token, "PATCH", `/repos/${env.GITHUB_REPO}/issues/${issue.number}`, { state: "closed", state_reason: "completed" });
   return { ok: true, id: proposal.id };
@@ -231,10 +264,10 @@ export async function runMetricsRefresh({ env = process.env, fetchImpl = fetch, 
   const usageLog = createUsageLog({ now, log });
   const prompt = metricsPrompt(metrics, checkedAt.slice(0, 10));
   const tool = { type: WEB_SEARCH_TOOL, name: "web_search", max_uses: METRICS_SEARCH_MAX_USES, allowed_callers: ["direct"], response_inclusion: "excluded" };
-  let result = { doc, changed: 0 };
+  let parsed = null;
   let error = null;
   try {
-    const parsed = await callWithPauseCap({
+    parsed = await callWithPauseCap({
       initialMessages: [{ role: "user", content: prompt }],
       request: ({ messages, continuation }) => postAnthropicMessage({
         fetchImpl, apiKey: env.ANTHROPIC_API_KEY, model: HAIKU_MODEL, messages, prompt,
@@ -242,7 +275,6 @@ export async function runMetricsRefresh({ env = process.env, fetchImpl = fetch, 
       }),
       accept: (content) => extractJSON(content),
     });
-    result = applyMetricValues({ ...doc, metrics }, parsed, checkedAt);
   } catch (e) {
     error = String(e && e.message || e).slice(0, 300);
   }
@@ -254,8 +286,14 @@ export async function runMetricsRefresh({ env = process.env, fetchImpl = fetch, 
       usd, atMs: startedMs, source: "metrics", log,
     });
   }
+  let result = { changed: 0 };
   if (!error) {
-    await contents.write(METRICS_PATH, JSON.stringify(result.doc, null, 2) + "\n", `data: metrics ${checkedAt.slice(0, 10)} (${result.changed} changed)`);
+    // Apply onto a fresh read, so a metric approved during the model call is kept.
+    result = await updateMetricsDoc({
+      contents,
+      change: (current) => applyMetricValues(current, parsed, checkedAt),
+      message: (r) => `data: metrics ${checkedAt.slice(0, 10)} (${r.changed} changed)`,
+    });
   }
   log(JSON.stringify({ event: "metrics_refresh", tracked: metrics.length, changed: result.changed, estimatedUsd: usd, error }));
   return { ok: !error, changed: result.changed, error, estimatedUsd: usd };
