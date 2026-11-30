@@ -263,3 +263,35 @@ Each entry in `calls` has the model, token counts, `server_tool_use`
 (including `web_search_requests`), `stop_reason`, and that call's
 `estimatedUsd`. Git history of the file is the log. The same summary is on
 `values.json` under `usage` and on the webhook body.
+
+## News scan (every 4 hours)
+
+`.github/workflows/news-scan.yml` runs `scripts/news-scan.js` at minute 41
+of every fourth hour (UTC). It fetches free sources (listed in
+`src/news-sources.js`: OpenAI News, TechCrunch AI, Datacenter Dynamics, Data
+Center Frontier, The Register, NVIDIA, five Google News queries, Hacker
+News, GDELT, SEC EDGAR full-text search), drops headlines already judged,
+keeps the ones that name a tracked company or carry a trigger phrase
+(`src/news-triage.js`), merges duplicates, and sends at most 60 to one
+Claude Haiku 5.5 call with no tools at effort `low`. The model returns a
+panel and a 0–3 materiality score per headline; it writes no text that
+ships. A scan with nothing new makes no model call.
+
+| File | Written | Holds |
+|---|---|---|
+| `dev/news-state.json` | every scan | ids judged in the last 14 days, and the last scan's per-source status, counts and cost |
+| `public/data/events.json` | only when the list changes | events scored 2+ in the last 14 days |
+
+The site's "This week in AI" strip shows up to 8 events from the last 7
+days. `vercel.json` has an `ignoreCommand` that skips the deploy when a
+commit touches only `dev/`, so a quiet scan does not redeploy.
+
+A source that fails (HTTP error, timeout, blocked) is logged in
+`lastScan.sources` and skipped. A failed triage call leaves its headlines
+unjudged so the next scan retries them. Variables, all optional:
+`NEWS_SCAN_MAX_USD` (refuse a triage prompt priced above this, default
+$0.05), `NEWS_USER_AGENT` (SEC asks automated clients for a contact; none
+is sent by default).
+
+Expected cost: about $0.002 per triage call, at most 6 a day, so under
+$0.40 a month. Not measured live yet.

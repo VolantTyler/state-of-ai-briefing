@@ -1,0 +1,134 @@
+/* One news scan: fetch free sources, filter, one Haiku triage call.
+
+   Runs every 4 hours from .github/workflows/news-scan.yml. A scan with no
+   new on-topic headlines makes no model call at all.
+
+   Writes:
+   - dev/news-state.json every scan: seen ids and the last scan's per-source
+     status. vercel.json skips the deploy for commits that touch only dev/.
+   - public/data/events.json only when the event list changed, so a quiet
+     scan does not redeploy the site. */
+
+import { NEWS_SOURCES, DEFAULT_USER_AGENT, fetchSource } from "./news-sources.js";
+import {
+  mergeEvents, parseTriage, pruneSeen, selectForTriage, toEvents, triagePrompt,
+} from "./news-triage.js";
+import { extractJSON } from "./refresh-run.js";
+import { HAIKU_MODEL, createUsageLog, postAnthropicMessage } from "./refresh-usage.js";
+
+export const EVENTS_PATH = "public/data/events.json";
+export const STATE_PATH = "dev/news-state.json";
+export const TRIAGE_MAX_TOKENS = 4000;
+/* One triage call is about $0.002 at Haiku 5.5's short-prompt rates. The
+   cap is a backstop against a runaway prompt, not a budget. */
+export const DEFAULT_NEWS_SCAN_MAX_USD = 0.05;
+export const TRIAGE_TIMEOUT_MS = 120_000;
+
+export const scanMaxUsd = (env) => {
+  const raw = env.NEWS_SCAN_MAX_USD;
+  const n = raw == null || String(raw).trim() === "" ? DEFAULT_NEWS_SCAN_MAX_USD : Number(raw);
+  if (!Number.isFinite(n) || n < 0) throw new Error(`NEWS_SCAN_MAX_USD must be a non-negative number, got ${JSON.stringify(raw)}`);
+  return n;
+};
+
+/* Rough pre-call price: 4 characters per token, Haiku short card, full output. */
+export const triageCeilingUsd = (prompt) => (prompt.length / 4) * 0.1 / 1e6 + TRIAGE_MAX_TOKENS * 0.5 / 1e6;
+
+export async function runNewsScan({
+  env = process.env,
+  fetchImpl = fetch,
+  now = Date.now,
+  contents,
+  sources = NEWS_SOURCES,
+  log = (line) => console.log(line),
+}) {
+  const startedMs = now();
+  const scannedAt = new Date(startedMs).toISOString();
+  const userAgent = env.NEWS_USER_AGENT || DEFAULT_USER_AGENT;
+
+  const [eventsDoc, stateDoc] = await Promise.all([
+    contents.readJson(EVENTS_PATH, { events: [] }),
+    contents.readJson(STATE_PATH, { seen: {} }),
+  ]);
+  const seen = pruneSeen(stateDoc && stateDoc.seen, startedMs);
+
+  const fetched = await Promise.all(sources.map((s) => fetchSource(s, { fetchImpl, now, userAgent })));
+  const items = fetched.flatMap((f) => f.items);
+  const statuses = fetched.map((f) => f.status);
+  for (const s of statuses) log(JSON.stringify({ event: "news_source", ...s }));
+
+  const { newIds, candidates } = selectForTriage(items, seen);
+  let triaged = 0;
+  let incoming = [];
+  let triageError = null;
+  const usageLog = createUsageLog({ now, log });
+
+  if (candidates.length) {
+    const prompt = triagePrompt(candidates, scannedAt.slice(0, 10));
+    const cap = scanMaxUsd(env);
+    if (!env.ANTHROPIC_API_KEY) {
+      triageError = "ANTHROPIC_API_KEY unset";
+    } else if (triageCeilingUsd(prompt) > cap) {
+      triageError = `triage prompt over NEWS_SCAN_MAX_USD ${cap}`;
+    } else {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), TRIAGE_TIMEOUT_MS);
+      try {
+        const result = await postAnthropicMessage({
+          fetchImpl,
+          apiKey: env.ANTHROPIC_API_KEY,
+          model: HAIKU_MODEL,
+          prompt,
+          maxTokens: TRIAGE_MAX_TOKENS,
+          effort: "low",
+          tool: null,
+          jobId: "news-triage",
+          attempt: 1,
+          signal: controller.signal,
+          usageLog,
+          now,
+        });
+        const scores = parseTriage(extractJSON(result.content), candidates);
+        triaged = scores.size;
+        incoming = toEvents(candidates, scores, scannedAt);
+      } catch (error) {
+        triageError = String(error && error.message || error).slice(0, 300);
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+  }
+
+  /* Only headlines that were actually judged are marked seen; a failed
+     triage leaves them for the next scan. Off-topic ones are always marked. */
+  const judgedOrDropped = new Set(newIds);
+  if (triageError) for (const c of candidates) judgedOrDropped.delete(c.id);
+  const nextSeen = { ...seen };
+  for (const id of judgedOrDropped) nextSeen[id] = scannedAt;
+
+  const priorEvents = (eventsDoc && Array.isArray(eventsDoc.events)) ? eventsDoc.events : [];
+  const events = mergeEvents(priorEvents, incoming, startedMs);
+  const eventsChanged = events.length !== priorEvents.length
+    || events.some((e, i) => !priorEvents[i] || priorEvents[i].id !== e.id);
+  const usd = usageLog.estimatedUsd();
+  const scan = {
+    at: scannedAt,
+    fetched: items.length,
+    considered: candidates.length,
+    triaged,
+    added: incoming.length,
+    estimatedUsd: usd,
+    model: candidates.length && !triageError ? HAIKU_MODEL : null,
+    error: triageError,
+    sources: statuses,
+  };
+
+  if (eventsChanged) {
+    const doc = { updatedAt: scannedAt, events };
+    await contents.write(EVENTS_PATH, JSON.stringify(doc, null, 2) + "\n", `data: news events ${scannedAt.slice(0, 16)}Z (+${incoming.length})`);
+  }
+  await contents.write(STATE_PATH, JSON.stringify({ lastScan: scan, seen: nextSeen }, null, 1) + "\n", `data: news scan ${scannedAt.slice(0, 16)}Z`);
+
+  log(JSON.stringify({ event: "news_scan", ...scan, sources: undefined }));
+  return { ok: !triageError, scan, events: incoming, eventsChanged };
+}
