@@ -7,13 +7,13 @@ import { useBriefingData } from "./useBriefingData.js";
 import {
   EDITION, INK, PAPER, FAINT, RULE_SOFT, C, TEXT_BRICK, TEXT_CLAY,
   BRAND_COLOR, BRAND_OF, brandFill,
-  BASELINE, TRACKERS, SRC, snapshot,
+  BASELINE, TRACKERS, SRC, PROSE_WRITTEN, snapshot,
   AA_INDEX_VERSION, aaIndexVersion, formatUserMillions, visibleCheckRows,
 } from "./briefing-data.js";
 import {
   DEFAULT_STORE_APP_IDS, STORE_APP_BY_ID, STORE_RANK_DEPTH, weeklyRankSeries,
 } from "./store-ranks.js";
-import { refreshStamp, runStamp } from "./panel-freshness.js";
+import { proseStamp, refreshStamp, runStamp } from "./panel-freshness.js";
 
 /* Confirmed values stay quiet. Single-source values get a short line under
    the chart. Unconfirmed rows stay in the data file and are not drawn. */
@@ -573,12 +573,23 @@ const splitByScale = (history, key) => {
   return { rows, series, scales };
 };
 
-const Commentary = ({ children }) => (
-  <p style={{ ...serif, fontSize: 15, lineHeight: 1.65, margin: "14px 0 0 0", paddingTop: 12, borderTop: `1px solid ${RULE_SOFT}` }}>
-    <span style={{ ...mono, fontSize: 10, letterSpacing: "0.18em", color: FAINT, marginRight: 8 }}>ANALYST NOTE</span>
-    {children}
-  </p>
-);
+/* `writtenOn` is the day the prose was last written or reviewed. It sits in
+   the label so a reader sees that the note and the numbers have different
+   ages (see PROSE_WRITTEN in briefing-data.js). */
+const Commentary = ({ children, writtenOn }) => {
+  const written = proseStamp(writtenOn);
+  return (
+    <p style={{ ...serif, fontSize: 15, lineHeight: 1.65, margin: "14px 0 0 0", paddingTop: 12, borderTop: `1px solid ${RULE_SOFT}` }}>
+      <span style={{ ...mono, fontSize: 10, letterSpacing: "0.18em", color: FAINT, marginRight: 8 }}>ANALYST NOTE</span>
+      {written && (
+        <span title={written.title} style={{ ...mono, fontSize: 10, letterSpacing: "0.04em", color: STAMP_COLOR[written.tone], marginRight: 8 }}>
+          {written.text}
+        </span>
+      )}
+      {children}
+    </p>
+  );
+};
 
 const SourceRow = ({ items }) => (
   <div style={{ marginTop: 12, display: "flex", flexWrap: "wrap", gap: "4px 16px" }}>
@@ -761,7 +772,7 @@ export default function App() {
             </ResponsiveContainer>
           </div>
           <ValueNotes group={data.checks && data.checks.val} />
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.valuations}>
             Anthropic is no longer a private-market name. It priced its IPO at $83 a share on 2026-11-18, above the
             $70–78 range, and began trading on Nasdaq as ANT on 2026-11-19, closing its first session at $97.17 — a
             market capitalization of about $1.27T. Its bar now shows that traded value rather than a funding-round
@@ -788,7 +799,7 @@ export default function App() {
               </LineChart>
             </ResponsiveContainer>
           </div>
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.race}>
             Historical record — the final point tracks whatever the valuations panel last pulled. Anthropic repriced
             from $380B to $965B in about three months, then to about $1.27T at the close of its first day of public
             trading on 2026-11-19. That last point is a market capitalization, not a funding round, so unlike the
@@ -816,7 +827,7 @@ export default function App() {
               ))}
             </tbody>
           </table>
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.markets}>
             Combined 2026 capex guidance across the big four hyperscalers now sits at roughly $720–745B, up 77% year
             over year, with the mix shifting: Amazon and Alphabet raised their budgets while Microsoft trimmed its
             guidance after extending the useful life of its data-center assets from 15 to 25 years — an accounting
@@ -838,7 +849,7 @@ export default function App() {
               ? `▲ scale change — ${AA_INDEX_VERSION} scores are not comparable to the v4.2 numbers in earlier editions`
               : `▲ ${indexVersion} — these scores are not comparable to scores from another Intelligence Index version`}
           </div>
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.models}>
             The chart is one row per model family: the highest-scoring configuration Artificial Analysis still marks
             current. A deprecated generation can keep a published score and still stay off this cut. Gemini 4 Argon
             is included when that ranking puts it in the top eight. Scores on v4.3.2 are not comparable to the v4.2
@@ -876,7 +887,7 @@ export default function App() {
             </ResponsiveContainer>
           </div>
           <ValueNotes group={data.checks && data.checks.users} />
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.users}>
             Read the bases before the bars: Meta AI's 1,500M counts anyone who touched it inside WhatsApp or Instagram,
             while ChatGPT's reflects deliberate use. Gemini crossed 1 billion monthly actives in mid-August — Google's
             fastest-growing product ever — closing most of the gap with ChatGPT. Beneath the ranking, ChatGPT's
@@ -907,7 +918,7 @@ export default function App() {
             </div>
           </div>
           <ValueNotes group={data.checks && data.checks.share} />
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.share}>
             A year ago this was one big circle: ChatGPT held ~79%. The redistribution since — while total category
             visits still grew ~49% — is the clearest evidence the single-vendor era is over. This refresh shows
             Gemini's first share decline in over a year (down ~1 point), while ChatGPT and Claude both ticked up.
@@ -978,7 +989,7 @@ export default function App() {
             {rankUnlisted.length ? ` ${rankUnlisted.map((app) => app.name).join(", ")} ${rankUnlisted.length === 1 ? "is" : "are"} outside this store's published chart.` : ""}
             {rankRows.length === 1 ? " One week is on file — earlier weeks were not backfilled." : ""}
           </div>
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.storeRanks}>
             US overall free chart, separately for the App Store and Google Play — not a category list and not a
             download estimate. The lines are each lab's own assistant: Muse, not Facebook or Instagram; Gemini, not
             the Google app; Grok, not X; Copilot, not Teams or Word. Aggregator clients such as OpenRouter are left
@@ -1022,7 +1033,7 @@ export default function App() {
             </ResponsiveContainer>
           </div>
           <ValueNotes group={data.checks && data.checks.rev} />
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.capital}>
             Four companies plan roughly three-quarters of a trillion dollars of capex in 2026, most of it AI data
             centers. Against that, Anthropic's reported run rate was about $65B at the end of July 2026, and OpenAI's
             was reported nearing $70B on 29 Sep 2026. xAI stays at its standalone $0.5B figure. The same live caveat
@@ -1061,7 +1072,7 @@ export default function App() {
               </div>
             ))}
           </div>
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.energy}>
             The shape here is the whole argument: conventional server draw is flat (~1% growth), while AI-optimized
             servers jump 84% in one year and overtake conventional hardware entirely in 2027. This refresh's one
             real move is the US share of global data-center power, now measured at ~40% by a newly published Energy
@@ -1161,7 +1172,7 @@ export default function App() {
               })}
             </div>
           )}
-          <Commentary>
+          <Commentary writtenOn={PROSE_WRITTEN.trend}>
             This is the one section no single source can provide: a longitudinal record updated nightly by the refresh job.
             The log lives in the repository as <span style={{ ...mono, fontSize: 13 }}>public/data/trend.csv</span> —
             each run commits a dated point per metric, and the commit history preserves the full record.

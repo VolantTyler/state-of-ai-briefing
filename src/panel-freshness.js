@@ -111,8 +111,11 @@ export const refreshStamp = (meta, id, checks, now = Date.now()) => {
         title: t.error ? `Reason: ${t.error}` : "This panel has no successful refresh on record.",
       };
     }
+    /* One bad night and a week of them used to read the same. Name the
+       streak once it is more than a single run. */
+    const streak = t.failStreak > 1 ? ` · ${t.failStreak} runs in a row` : "";
     return {
-      text: `Refresh failed ${ago(t.erroredAt || t.checkedAt, now)} · showing values from ${ago(t.checkedAt, now)}`,
+      text: `Refresh failed ${ago(t.erroredAt || t.checkedAt, now)}${streak} · showing values from ${ago(t.checkedAt, now)}`,
       tone: "bad",
       title: t.error ? `Reason: ${t.error}` : undefined,
     };
@@ -198,4 +201,25 @@ export const runStamp = (lastRunAt, updatedAt, meta, now = Date.now()) => {
   return behind
     ? { text: `${lead} · ${behind} of ${panels.length} panels behind`, tone: "warn" }
     : { text: lead, tone: "faint" };
+};
+
+/* ——— How old is the prose? ———
+   The note under a panel is written by hand and never refreshed, so its
+   date is printed beside it. Past a month it turns clay and says how old it
+   is, the same signal as a stalled check: worth re-reading before trusting.
+   GUESS: 30 days. */
+export const PROSE_STALE_DAYS = 30;
+
+export const proseStamp = (writtenOn, now = Date.now()) => {
+  if (!writtenOn) return null;
+  const ms = Date.parse(`${String(writtenOn).slice(0, 10)}T00:00:00Z`);
+  if (!Number.isFinite(ms)) return null;
+  const [y] = String(writtenOn).slice(0, 10).split("-");
+  const when = `${stampDay(writtenOn)}, ${y}`;
+  const days = Math.floor((now - ms) / DAY_MS);
+  const title = "Written by hand. The numbers above refresh on their own; this note does not.";
+  if (days > PROSE_STALE_DAYS) {
+    return { text: `Written ${when} · ${days} days ago`, tone: "warn", title };
+  }
+  return { text: `Written ${when}`, tone: "faint", title };
 };
