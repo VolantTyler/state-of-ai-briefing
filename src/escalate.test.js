@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { MAX_ESCALATIONS_PER_DAY, eventContextFor, planEscalation } from "./news-escalate.js";
-import { addSpend, monthSpend, monthlyMaxUsd } from "./spend-ledger.js";
+import { addSpend, monthSpend, monthlyMaxUsd, recordSpend } from "./spend-ledger.js";
 import { STATE_PATH, runNewsScan } from "./news-scan.js";
 import { LEDGER_PATH } from "./spend-ledger.js";
 
@@ -53,6 +53,34 @@ test("the ledger adds by month and source", () => {
   assert.equal(monthSpend(ledger, Date.parse("2026-12-01T00:00:00Z")), 0);
 });
 
+test("a ledger write that loses a sha race re-reads and adds on top, so no run's spend is lost", async () => {
+  /* A tiny contents store with real shas: a put with a stale sha gets 409. */
+  let file = { sha: "v0", text: null };
+  let version = 0;
+  const readFile = async () => ({ ...file });
+  const put = async (text, sha) => {
+    if ((sha || "v0") !== file.sha) { const e = new Error("409 sha does not match"); e.status = 409; e.body = "does not match"; throw e; }
+    version += 1;
+    file = { sha: `v${version}`, text };
+  };
+  /* Both runs read v0, then each writes. The second must not erase the first. */
+  const firstRead = await readFile();
+  let raced = false;
+  const racingRead = async () => {
+    if (!raced) { raced = true; await put(JSON.stringify(addSpend(null, { usd: 1, atMs: NOW, source: "refresh" })), firstRead.sha); return firstRead; }
+    return readFile();
+  };
+  await recordSpend({ readFile: racingRead, put, usd: 0.5, atMs: NOW, source: "news", log: () => {} });
+  const ledger = JSON.parse(file.text);
+  assert.equal(monthSpend(ledger, NOW), 1.5);
+  assert.deepEqual(ledger.months["2026-11"].bySource, { refresh: 1, news: 0.5 });
+
+  const logs = [];
+  const broken = await recordSpend({ readFile, put: async () => { throw new Error("500"); }, usd: 1, atMs: NOW, source: "news", log: (l) => logs.push(l) });
+  assert.equal(broken, null);
+  assert.match(logs[0], /spend_ledger_write_failed/);
+});
+
 test("event context lists headlines as leads, quotes them, and drops bad links", () => {
   const raw = JSON.stringify({ valuations: [
     { title: "Anthropic \"prices\" IPO", url: "https://e.com/1", outlet: "CNBC", publishedAt: "2026-11-18T00:00:00Z" },
@@ -78,7 +106,9 @@ const res = (body, status = 200) => ({
 const fakeContents = (files = {}) => ({
   files,
   readJson: async (path, fallback) => (files[path] ? JSON.parse(files[path]) : fallback),
+  read: async (path) => ({ sha: files[path] ? "s" : null, text: files[path] || null }),
   write: async (path, text) => { files[path] = text; },
+  put: async (path, text) => { files[path] = text; },
 });
 
 const scan = (contents, calls, now = NOW) => runNewsScan({

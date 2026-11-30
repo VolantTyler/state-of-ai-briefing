@@ -143,8 +143,8 @@ export async function runNewsScan({
   log(JSON.stringify({ event: "news_escalation", ...escalation }));
   if (usd > 0) {
     await recordSpend({
-      read: () => contents.readJson(LEDGER_PATH, { months: {} }),
-      write: (text) => contents.write(LEDGER_PATH, text, `data: spend ledger ${scannedAt.slice(0, 10)} (news)`),
+      readFile: () => contents.read(LEDGER_PATH),
+      put: (text, sha) => contents.put(LEDGER_PATH, text, sha, `data: spend ledger ${scannedAt.slice(0, 10)} (news)`),
       usd, atMs: startedMs, source: "news", log,
     });
   }

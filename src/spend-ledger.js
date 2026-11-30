@@ -6,6 +6,8 @@
    reaches REFRESH_MONTHLY_MAX_USD. The nightly refresh itself is not
    stopped by this ceiling: it is the floor that keeps every panel checked. */
 
+import { isShaConflict } from "./refresh-lock.js";
+
 export const LEDGER_PATH = "dev/spend-ledger.json";
 export const DEFAULT_MONTHLY_MAX_USD = 10;
 const KEEP_MONTHS = 12;
@@ -43,16 +45,34 @@ export const monthSpend = (ledger, nowMs) => {
   return entry ? Number(entry.usd) || 0 : 0;
 };
 
-/* Read, add, write, with the caller's contents client. Never throws: a
-   ledger that cannot be written must not fail the run that spent the money. */
-export const recordSpend = async ({ read, write, usd, atMs, source, log = console.log }) => {
-  try {
-    const current = await read();
-    const next = addSpend(current, { usd, atMs, source });
-    await write(JSON.stringify(next, null, 2) + "\n");
-    return next;
-  } catch (error) {
-    log(JSON.stringify({ event: "spend_ledger_write_failed", source, error: String(error && error.message || error) }));
-    return null;
+/* Read, add, write against the sha of that same read, so two runs that
+   overlap (the news scan and the nightly refresh) cannot overwrite each
+   other's spend. A sha conflict means another run wrote first: read again
+   and add on top of its total. Never throws: a ledger that cannot be
+   written must not fail the run that spent the money.
+
+   `readFile` returns { sha, text } (text null when the file is missing).
+   `put(text, sha)` writes with that exact sha. */
+export const LEDGER_WRITE_ATTEMPTS = 4;
+
+const parseLedger = (text) => {
+  if (!text) return { months: {} };
+  try { return JSON.parse(text); } catch { return { months: {} }; }
+};
+
+export const recordSpend = async ({ readFile, put, usd, atMs, source, log = console.log }) => {
+  let lastError = null;
+  for (let attempt = 1; attempt <= LEDGER_WRITE_ATTEMPTS; attempt++) {
+    try {
+      const file = await readFile();
+      const next = addSpend(parseLedger(file && file.text), { usd, atMs, source });
+      await put(JSON.stringify(next, null, 2) + "\n", file && file.sha ? file.sha : null);
+      return next;
+    } catch (error) {
+      lastError = error;
+      if (!isShaConflict(error && error.status, `${(error && error.body) || ""} ${(error && error.message) || ""}`)) break;
+    }
   }
+  log(JSON.stringify({ event: "spend_ledger_write_failed", source, error: String(lastError && lastError.message || lastError) }));
+  return null;
 };

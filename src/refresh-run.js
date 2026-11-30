@@ -791,11 +791,8 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
     const runUsd = Number(summary && summary.spendCap && summary.spendCap.estimatedUsd) || 0;
     if (runUsd > 0) {
       await recordSpend({
-        read: async () => {
-          const file = await ghRead(LEDGER_PATH);
-          try { return file.text ? JSON.parse(file.text) : { months: {} }; } catch { return { months: {} }; }
-        },
-        write: (text) => ghWrite(LEDGER_PATH, text, `data: spend ledger ${runAt.slice(0, 10)} (refresh)`),
+        readFile: () => ghRead(LEDGER_PATH),
+        put: (text, sha) => ghPut(LEDGER_PATH, text, sha, `data: spend ledger ${runAt.slice(0, 10)} (refresh)`),
         usd: runUsd,
         atMs: Date.parse(runAt),
         source: "refresh",
