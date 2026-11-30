@@ -295,3 +295,32 @@ is sent by default).
 
 Expected cost: about $0.002 per triage call, at most 6 a day, so under
 $0.40 a month. Not measured live yet.
+
+## Escalation: big news refreshes its panel the same day
+
+When the news scan scores a headline 3 (a figure on the dashboard should
+change now), `src/news-escalate.js` dispatches `refresh.yml` for that panel
+alone, with up to 5 triggering headlines in the `context` input. The job
+adds them to its prompt as leads to confirm, not facts, and otherwise runs
+exactly like the nightly job: same model, search caps, `REFRESH_MAX_USD`,
+fallback, and commit path. Numbers update without review; every change is
+a commit that can be reverted.
+
+Limits, checked in this order:
+
+| Limit | Value |
+|---|---|
+| Panels that can escalate | valuations, markets, models, users, share, capital, energy |
+| Same panel again | not within 12 hours |
+| Panels per day | 3 |
+| Month-to-date spend | below `REFRESH_MONTHLY_MAX_USD` (default $10) after this dispatch's estimate |
+
+Month-to-date spend lives in `dev/spend-ledger.json`. The nightly refresh
+and the news scan each add their run's list-price estimate. The ceiling
+stops escalations only; the nightly refresh still runs past it so every
+panel keeps its daily check. Dispatches, skips and their reasons are in
+`dev/news-state.json` (`lastScan.escalated`, `lastScan.escalationSkipped`,
+`escalations`).
+
+The scan workflow has `actions: write` so its built-in token can start the
+dispatch. Data commits still use the App token.

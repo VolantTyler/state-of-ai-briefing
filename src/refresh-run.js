@@ -20,6 +20,8 @@ import {
   refreshMaxUsd, spendCapBlocks, spendCapReason,
 } from "./refresh-usage.js";
 import { postModelMessage } from "./model-fallback.js";
+import { eventContextFor } from "./news-escalate.js";
+import { LEDGER_PATH, recordSpend } from "./spend-ledger.js";
 import { buildDegradedAlert, runContextFromEnv, truncateAlert } from "./grok-alert.js";
 import { buildStaleAlert, nextFailStreak, stalePanelsFromMeta } from "./panel-streak.js";
 import {
@@ -379,7 +381,7 @@ const askClaude = async ({ prompt, jobId, attempt, signal, usageLog, allowContin
     }));
   };
   return callWithPauseCap({
-    initialMessages: [{ role: "user", content: prompt }],
+    initialMessages: [{ role: "user", content: prompt + eventContextFor(jobId, activeEnv.REFRESH_EVENT_CONTEXT) }],
     allowContinuation,
     request: ({ messages, continuation }) => postModel({
       apiKey: env("ANTHROPIC_API_KEY"),
@@ -785,6 +787,20 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
       `data: usage ${runAt.slice(0, 10)}${note || ""}`,
     );
     usageWritten = true;
+    /* Month-to-date spend for the escalation ceiling. Never fails the run. */
+    const runUsd = Number(summary && summary.spendCap && summary.spendCap.estimatedUsd) || 0;
+    if (runUsd > 0) {
+      await recordSpend({
+        read: async () => {
+          const file = await ghRead(LEDGER_PATH);
+          try { return file.text ? JSON.parse(file.text) : { months: {} }; } catch { return { months: {} }; }
+        },
+        write: (text) => ghWrite(LEDGER_PATH, text, `data: spend ledger ${runAt.slice(0, 10)} (refresh)`),
+        usd: runUsd,
+        atMs: Date.parse(runAt),
+        source: "refresh",
+      });
+    }
   };
 
   const finish = (status, body) => ({ status, body });
@@ -852,7 +868,7 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
     const runValuations = async (attempt, signal) => {
       const model = modelForJob("valuations", activeEnv);
       const passages = await callWithPauseCap({
-        initialMessages: [{ role: "user", content: VALUATION_SEARCH }],
+        initialMessages: [{ role: "user", content: VALUATION_SEARCH + eventContextFor("valuations", activeEnv.REFRESH_EVENT_CONTEXT) }],
         allowContinuation: () => allowContinuation(signal),
         request: ({ messages, continuation }) => postModel({
           apiKey: env("ANTHROPIC_API_KEY"),

@@ -23,6 +23,11 @@ on:
         required: false
         default: ""
         type: string
+      context:
+        description: "Set by the news scan: JSON headlines per job that started this run. Leave blank by hand."
+        required: false
+        default: ""
+        type: string
 
 # A second run waits. It does not cancel the first, and it does not overlap.
 concurrency:
@@ -107,6 +112,7 @@ jobs:
           REFRESH_EVENT: ${{ github.event_name }}
           REFRESH_SCHEDULE: ${{ github.event.schedule }}
           REFRESH_JOBS: ${{ github.event.inputs.jobs }}
+          REFRESH_EVENT_CONTEXT: ${{ github.event.inputs.context }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           FALLBACK_MODEL: ${{ vars.FALLBACK_MODEL }}
