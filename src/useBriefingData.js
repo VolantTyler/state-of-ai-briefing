@@ -23,6 +23,7 @@ export function useBriefingData() {
     meta: {},
     history: BASE_HISTORY,
     storeRankDays: [],
+    events: [],
     updatedAt: null,
     lastRunAt: null,
     status: "loading",
@@ -34,10 +35,11 @@ export function useBriefingData() {
     (async () => {
       /* Cache-bust so a fresh deploy is never served a stale edge copy. */
       const bust = `?v=${Date.now()}`;
-      const [vRes, tRes, rRes] = await Promise.allSettled([
+      const [vRes, tRes, rRes, eRes] = await Promise.allSettled([
         fetch(`/data/values.json${bust}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
         fetch(`/data/trend.csv${bust}`).then((r) => (r.ok ? r.text() : Promise.reject(r.status))),
         fetch(`/data/store-ranks.json${bust}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
+        fetch(`/data/events.json${bust}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
       ]);
       if (!live) return;
 
@@ -62,11 +64,17 @@ export function useBriefingData() {
         ? rRes.value.days
         : [];
 
+      /* Written by the 4-hourly news scan. Missing or malformed is an empty strip. */
+      const events = eRes.status === "fulfilled" && eRes.value && Array.isArray(eRes.value.events)
+        ? eRes.value.events
+        : [];
+
       setState({
         data,
         meta,
         history,
         storeRankDays,
+        events,
         updatedAt,
         lastRunAt,
         /* "baseline" means the published files couldn't be read and the page

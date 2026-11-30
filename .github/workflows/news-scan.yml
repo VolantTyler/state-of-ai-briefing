@@ -1,0 +1,57 @@
+# Scan free news sources for material AI events and score them with one
+# Haiku call. See src/news-scan.js. Writes dev/news-state.json every run and
+# public/data/events.json only when the event list changes.
+#
+# Every 4 hours at minute 41, away from the refresh crons (17 and 23).
+
+name: News scan
+
+on:
+  schedule:
+    - cron: "41 */4 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: state-of-ai-news-scan
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HAS_APP: ${{ secrets.GH_APP_ID != '' && secrets.GH_APP_PRIVATE_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Mint GitHub App installation token
+        id: app-token
+        if: env.HAS_APP == 'true'
+        continue-on-error: true
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ secrets.GH_APP_ID }}
+          private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.repository }}
+          permission-contents: write
+      - name: Scan
+        run: node scripts/news-scan.js
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token || secrets.GH_CONTENTS_TOKEN }}
+          GITHUB_COMMIT_NAME: ${{ vars.GITHUB_COMMIT_NAME }}
+          GITHUB_COMMIT_EMAIL: ${{ vars.GITHUB_COMMIT_EMAIL }}
+          GITHUB_REPO: ${{ github.repository }}
+          GITHUB_BRANCH: main
+          NEWS_USER_AGENT: ${{ vars.NEWS_USER_AGENT }}
+          NEWS_SCAN_MAX_USD: ${{ vars.NEWS_SCAN_MAX_USD }}

@@ -3,6 +3,7 @@ import {
   BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid,
   Tooltip, ResponsiveContainer, PieChart, Pie, Cell, LabelList, Legend,
 } from "recharts";
+import { recentEvents } from "./news-events.js";
 import { useBriefingData } from "./useBriefingData.js";
 import {
   EDITION, INK, PAPER, FAINT, RULE_SOFT, C, TEXT_BRICK, TEXT_CLAY,
@@ -591,6 +592,48 @@ const Commentary = ({ children, writtenOn }) => {
   );
 };
 
+/* "This week in AI": material events from the news scan (src/news-scan.js).
+   Each row is the outlet's own headline and link; the model only scored it
+   and chose the panel. Shown: materiality 2+ from the last 7 days. */
+const EVENT_PANEL_SECTION = {
+  valuations: ["01", "sec-01"], markets: ["02", "sec-02"], models: ["03", "sec-03"],
+  users: ["04", "sec-04"], share: ["04", "sec-04"], storeRanks: ["05", "sec-05"],
+  capital: ["06", "sec-06"], energy: ["07", "sec-07"], china: ["08", "sec-08"],
+};
+const eventDate = (iso) => {
+  const d = new Date(iso);
+  return Number.isFinite(d.getTime()) ? d.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }) : "";
+};
+
+const NewsStrip = ({ events, showCN }) => {
+  const rows = recentEvents(events).filter((e) => showCN || e.panel !== "china");
+  if (!rows.length) return null;
+  return (
+    <section aria-labelledby="this-week" style={{ marginTop: 22, borderTop: `1px solid ${INK}`, paddingTop: 12 }}>
+      <h2 id="this-week" style={{ ...mono, fontSize: 10.5, letterSpacing: "0.18em", fontWeight: 500, margin: "0 0 8px", color: INK }}>THIS WEEK IN AI</h2>
+      <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
+        {rows.map((e) => {
+          const sec = EVENT_PANEL_SECTION[e.panel];
+          const more = Array.isArray(e.sources) && e.sources.length > 1 ? ` +${e.sources.length - 1}` : "";
+          return (
+            <li key={e.id} style={{ display: "flex", gap: 10, alignItems: "baseline", padding: "5px 0", borderBottom: `1px solid ${RULE_SOFT}` }}>
+              <span style={{ ...mono, fontSize: 10, color: FAINT, minWidth: 44 }}>{eventDate(e.publishedAt)}</span>
+              <span style={{ ...serif, fontSize: 15, lineHeight: 1.4, flex: 1, minWidth: 0 }}>
+                <a href={e.url} target="_blank" rel="noreferrer" style={{ color: INK, textDecoration: "none", fontWeight: Number(e.materiality) >= 3 ? 600 : 400 }}>{e.title}</a>
+                <span style={{ ...mono, fontSize: 10, color: FAINT, marginLeft: 8 }}>{e.outlet}{more}</span>
+              </span>
+              {sec && (
+                <a href={`#${sec[1]}`} onClick={(ev) => { ev.preventDefault(); scrollToId(sec[1], 20); }} style={{ ...mono, fontSize: 10, color: FAINT, whiteSpace: "nowrap" }}>§{sec[0]}</a>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+      <p style={{ ...mono, fontSize: 10, color: FAINT, margin: "6px 0 0" }}>Headlines picked from free news feeds every 4 hours and scored by Claude Haiku. Not checked by hand.</p>
+    </section>
+  );
+};
+
 const SourceRow = ({ items }) => (
   <div style={{ marginTop: 12, display: "flex", flexWrap: "wrap", gap: "4px 16px" }}>
     {items.map(([label, url]) => (
@@ -665,7 +708,7 @@ const Panel = ({ id, label, meta, children, sources, checks }) => {
 
 /* ————————————————— main ————————————————— */
 export default function App() {
-  const { data, meta, history, storeRankDays, updatedAt, lastRunAt, status: loadStatus } = useBriefingData();
+  const { data, meta, history, storeRankDays, events, updatedAt, lastRunAt, status: loadStatus } = useBriefingData();
   const [showCN, setShowCN] = useState(true);
   const [tocOpen, setTocOpen] = useState(true);
   const [store, setStore] = useState("ios");
@@ -748,6 +791,8 @@ export default function App() {
         </header>
 
         <TOC items={tocItems} open={tocOpen} onToggle={() => setTocOpen((o) => !o)} />
+
+        <NewsStrip events={events} showCN={showCN} />
 
         <p style={{ ...mono, fontSize: 10.5, color: FAINT, lineHeight: 1.7, marginTop: 14 }}>
           Methodological caveat: figures mix disclosure types — private valuations are last-round marks, public ones are market caps, user counts mix
