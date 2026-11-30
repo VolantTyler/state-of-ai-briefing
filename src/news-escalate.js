@@ -32,7 +32,7 @@ export const ESCALATION_JOBS = {
    is Sonnet with up to 4 searches; the rest are Haiku with 2–3. Guesses,
    to be replaced with measured averages from usage.json. */
 export const ESCALATION_EST_USD = {
-  valuations: 0.3, markets: 0, models: 0.05, users: 0.05, share: 0.05, capital: 0.05, energy: 0.05,
+  valuations: 0.3, markets: 0, models: 0.05, users: 0.05, share: 0.05, capital: 0.05, energy: 0.08,
 };
 
 const HOUR = 3_600_000;

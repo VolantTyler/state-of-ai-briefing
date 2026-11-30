@@ -1,0 +1,58 @@
+# Adds a proposed metric to the Milestones panel when a person labels its
+# issue `approved`. The news scan opens those issues with the
+# `metric-proposal` label. See src/metrics.js.
+#
+# Only people with triage or write access can add labels, so the label is
+# the approval. The issue body is untrusted text: the script reads it from
+# the event file and cuts it to short plain strings.
+
+name: Approve metric
+
+on:
+  issues:
+    types: [labeled]
+
+concurrency:
+  group: state-of-ai-metrics
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  approve:
+    if: github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'metric-proposal')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      HAS_APP: ${{ secrets.GH_APP_ID != '' && secrets.GH_APP_PRIVATE_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Mint GitHub App installation token
+        id: app-token
+        if: env.HAS_APP == 'true'
+        continue-on-error: true
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ secrets.GH_APP_ID }}
+          private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.repository }}
+          permission-contents: write
+      - name: Approve
+        run: node scripts/metric-approve.js
+        env:
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token || secrets.GH_CONTENTS_TOKEN }}
+          GITHUB_COMMIT_NAME: ${{ vars.GITHUB_COMMIT_NAME }}
+          GITHUB_COMMIT_EMAIL: ${{ vars.GITHUB_COMMIT_EMAIL }}
+          GITHUB_REPO: ${{ github.repository }}
+          GITHUB_BRANCH: main
+          ISSUES_TOKEN: ${{ github.token }}

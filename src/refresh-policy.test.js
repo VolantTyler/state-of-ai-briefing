@@ -19,11 +19,12 @@ test("web search uses the filtered tool and caps each call", () => {
   assert.equal(SEARCH_MAX_USES.valuations, 4);
   assert.equal(SEARCH_MAX_USES.models, 2);
   assert.equal(SEARCH_MAX_USES.share, 2);
-  assert.equal(SEARCH_MAX_USES.energy, 2);
+  assert.equal(SEARCH_MAX_USES.energy, 4);
   assert.equal(SEARCH_MAX_USES.users, 3);
   assert.equal(SEARCH_MAX_USES.capital, 3);
   for (const id of SINGLE_TOPIC) {
-    assert.ok(SEARCH_MAX_USES[id] >= 2 && SEARCH_MAX_USES[id] <= 3, id);
+    /* Energy covers two topics (forecasts and the build-out), so it gets 4. */
+    assert.ok(SEARCH_MAX_USES[id] >= 2 && SEARCH_MAX_USES[id] <= (id === "energy" ? 4 : 3), id);
     const tool = webSearchTool(id);
     assert.equal(tool.type, WEB_SEARCH_TOOL);
     assert.equal(tool.name, "web_search");

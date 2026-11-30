@@ -634,6 +634,102 @@ const NewsStrip = ({ events, showCN }) => {
   );
 };
 
+/* Metrics approved through GitHub labels (src/metrics.js). Hidden until at
+   least one is tracked. A metric with no value yet says it is waiting. */
+const safeHref = (u) => (typeof u === "string" && /^https?:\/\//i.test(u) ? u : null);
+
+const Milestones = ({ metrics }) => {
+  const rows = (Array.isArray(metrics) ? metrics : []).filter((m) => m && m.id && m.name).slice(0, 8);
+  if (!rows.length) return null;
+  return (
+    <section id="milestones" aria-labelledby="milestones-h" style={{ marginTop: 22, borderTop: `1px solid ${INK}`, paddingTop: 12 }}>
+      <h2 id="milestones-h" style={{ ...mono, fontSize: 10.5, letterSpacing: "0.18em", fontWeight: 500, margin: "0 0 10px", color: INK }}>MILESTONES</h2>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: 12 }}>
+        {rows.map((m) => {
+          const href = safeHref(m.source);
+          return (
+            <div key={m.id} style={{ border: `1px solid ${INK}`, borderRadius: 2, padding: "14px 12px", background: PAPER }}>
+              <div style={{ ...serif, fontSize: 24, fontWeight: 600, letterSpacing: "-0.02em", color: m.display ? TEXT_CLAY : FAINT }}>{m.display || "—"}</div>
+              <div style={{ ...serif, fontSize: 13, lineHeight: 1.45, marginTop: 3 }}>{m.name}</div>
+              <div style={{ ...serif, fontSize: 12, fontStyle: "italic", color: "#5C564B", lineHeight: 1.45, marginTop: 3 }}>
+                {m.display ? (m.note || "") : "Waiting for its first daily check."}
+              </div>
+              {m.display && (
+                <div style={{ ...mono, fontSize: 10, color: FAINT, marginTop: 6 }}>
+                  {m.asOf ? `as of ${m.asOf}` : ""}
+                  {href && <> · <a href={href} target="_blank" rel="noreferrer" style={{ color: FAINT }}>source</a></>}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+      <p style={{ ...mono, fontSize: 10, color: FAINT, margin: "6px 0 0" }}>Proposed by the news scan, approved by hand, and checked daily by a web search. Values are not checked by hand.</p>
+    </section>
+  );
+};
+
+const DC_STATUS_LABEL = { operating: "Operating", construction: "Building", announced: "Announced" };
+
+/* Filled by the energy job. Before the first successful run every field is
+   empty, and the block says so rather than showing invented figures. */
+const DataCenterBuildout = ({ dc }) => {
+  const d = dc || {};
+  const campuses = Array.isArray(d.campuses) ? d.campuses : [];
+  const hasCapacity = d.usOperatingGW != null || d.usConstructionGW != null;
+  if (!hasCapacity && !campuses.length) {
+    return <p style={{ ...serif, fontSize: 14, fontStyle: "italic", color: "#5C564B", margin: "0 0 4px" }}>Build-out tracker: waiting for its first nightly check.</p>;
+  }
+  const gw = (v) => (v == null ? "—" : `${v} GW`);
+  return (
+    <div>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 12 }}>
+        {[
+          [gw(d.usOperatingGW), "US data center capacity operating"],
+          [gw(d.usConstructionGW), "US capacity under construction"],
+          [campuses.length ? gw(campuses[0].gw) : "—", campuses.length ? `largest tracked campus: ${campuses[0].name}` : "largest tracked campus"],
+        ].map(([big, small]) => (
+          <div key={small} style={{ border: `1px solid ${INK}`, borderRadius: 2, padding: "14px 12px", background: PAPER }}>
+            <div style={{ ...serif, fontSize: 26, fontWeight: 600, letterSpacing: "-0.02em", color: TEXT_CLAY }}>{big}</div>
+            <div style={{ ...serif, fontSize: 12.5, fontStyle: "italic", color: "#5C564B", lineHeight: 1.45, marginTop: 3 }}>{small}</div>
+          </div>
+        ))}
+      </div>
+      {campuses.length > 0 && (
+        <div style={{ overflowX: "auto", marginTop: 14 }}>
+          <table style={{ width: "100%", borderCollapse: "collapse", ...serif, fontSize: 14 }}>
+            <thead>
+              <tr style={{ ...mono, fontSize: 10, letterSpacing: "0.08em", textTransform: "uppercase", color: FAINT, textAlign: "left" }}>
+                <th style={{ padding: "4px 8px 4px 0", fontWeight: 500 }}>Campus</th>
+                <th style={{ padding: "4px 8px", fontWeight: 500 }}>Owner</th>
+                <th style={{ padding: "4px 8px", fontWeight: 500 }}>Where</th>
+                <th style={{ padding: "4px 8px", fontWeight: 500, textAlign: "right" }}>Planned</th>
+                <th style={{ padding: "4px 0 4px 8px", fontWeight: 500 }}>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {campuses.map((c) => (
+                <tr key={c.name} style={{ borderTop: `1px solid ${RULE_SOFT}` }}>
+                  <td style={{ padding: "6px 8px 6px 0" }}>
+                    {c.url ? <a href={c.url} target="_blank" rel="noreferrer" style={{ color: INK }}>{c.name}</a> : c.name}
+                  </td>
+                  <td style={{ padding: "6px 8px" }}>{c.owner}</td>
+                  <td style={{ padding: "6px 8px", color: "#5C564B" }}>{c.location}</td>
+                  <td style={{ padding: "6px 8px", textAlign: "right", ...mono, fontSize: 12.5 }}>{c.gw} GW</td>
+                  <td style={{ padding: "6px 0 6px 8px", ...mono, fontSize: 11 }}>{DC_STATUS_LABEL[c.status] || c.status}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      <p style={{ ...mono, fontSize: 10, color: FAINT, margin: "8px 0 0" }}>
+        {d.asOf ? `Capacity as reported ${d.asOf}. ` : ""}Found by a nightly web search and checked against limits, not by hand.
+      </p>
+    </div>
+  );
+};
+
 const SourceRow = ({ items }) => (
   <div style={{ marginTop: 12, display: "flex", flexWrap: "wrap", gap: "4px 16px" }}>
     {items.map(([label, url]) => (
@@ -708,7 +804,7 @@ const Panel = ({ id, label, meta, children, sources, checks }) => {
 
 /* ————————————————— main ————————————————— */
 export default function App() {
-  const { data, meta, history, storeRankDays, events, updatedAt, lastRunAt, status: loadStatus } = useBriefingData();
+  const { data, meta, history, storeRankDays, events, metrics, updatedAt, lastRunAt, status: loadStatus } = useBriefingData();
   const [showCN, setShowCN] = useState(true);
   const [tocOpen, setTocOpen] = useState(true);
   const [store, setStore] = useState("ios");
@@ -793,6 +889,7 @@ export default function App() {
         <TOC items={tocItems} open={tocOpen} onToggle={() => setTocOpen((o) => !o)} />
 
         <NewsStrip events={events} showCN={showCN} />
+        <Milestones metrics={metrics} />
 
         <p style={{ ...mono, fontSize: 10.5, color: FAINT, lineHeight: 1.7, marginTop: 14 }}>
           Methodological caveat: figures mix disclosure types — private valuations are last-round marks, public ones are market caps, user counts mix
@@ -1089,7 +1186,11 @@ export default function App() {
 
         {/* §06 Energy */}
         <SectionHead id="sec-07" n="07" title="Energy & data centers" sub="The physical constraint that now sets the pace" />
-        <Panel id="energy" label="Global data center electricity by workload · TWh" meta={meta.energy} sources={SRC.energy}>
+        <Panel id="energy" label="Build-out now, then the electricity outlook" meta={meta.energy} sources={SRC.energy}>
+          <DataCenterBuildout dc={data.dataCenters} />
+          <div style={{ ...mono, fontSize: 11, letterSpacing: "0.08em", textTransform: "uppercase", color: "#5C564B", margin: "22px 0 8px" }}>
+            Outlook · global data center electricity by workload · TWh
+          </div>
           <div style={{ height: 250 }}>
             <ResponsiveContainer>
               <BarChart data={data.energy} margin={{ left: 0, right: 12, top: 16 }}>

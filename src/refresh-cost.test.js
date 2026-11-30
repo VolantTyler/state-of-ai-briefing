@@ -117,26 +117,26 @@ test("a missing 5m/1h split is priced as a 5-minute write and an unknown tool is
 
 test("one nightly ceiling is the search cap plus max_tokens on every iteration, input excluded", () => {
   const quiet = nightlyCapCeiling({ includeShare: false });
-  assert.equal(quiet.searches, 4 + 2 + 3 + 3 + 2);
+  assert.equal(quiet.searches, 4 + 2 + 3 + 3 + 4);
   assert.equal(SEARCH_MAX_USES.valuations, 4);
   assert.equal(JOB_MAX_TOKENS.valuations, 6000);
-  assert.equal(quiet.outputTokensAtCap, 4 * 6000 + (2 + 3 + 3 + 2) * 6000);
+  assert.equal(quiet.outputTokensAtCap, 4 * 6000 + (2 + 3 + 3 + 4) * 6000);
   assert.equal(quiet.byJob.valuations.model, "claude-sonnet-5-5");
   assert.equal(quiet.byJob.models.model, HAIKU_MODEL);
   assert.equal(quiet.byJob.energy.model, HAIKU_MODEL);
   /* Valuations stay on Sonnet output rates. Simple panels are Haiku 5.5,
      priced on its long-prompt card because this is a ceiling.
-     24_000 Sonnet tokens × $10 plus 60_000 Haiku tokens × $2.50, per million. */
-  assert.equal(quiet.searchUsd, 0.14);
-  assert.equal(quiet.outputUsd, 0.39);
-  assert.equal(quiet.usdExcludingInput, 0.53);
+     24_000 Sonnet tokens × $10 plus 72_000 Haiku tokens × $2.50, per million. */
+  assert.equal(quiet.searchUsd, 0.16);
+  assert.equal(quiet.outputUsd, 0.42);
+  assert.equal(quiet.usdExcludingInput, 0.58);
   assert.equal(quiet.inputTokens, "uncapped");
 
   const withShare = nightlyCapCeiling({ includeShare: true });
-  assert.equal(withShare.searches, 16);
-  assert.equal(withShare.searchUsd, 0.16);
-  assert.equal(withShare.outputUsd, 0.42);
-  assert.equal(withShare.usdExcludingInput, 0.58);
+  assert.equal(withShare.searches, 18);
+  assert.equal(withShare.searchUsd, 0.18);
+  assert.equal(withShare.outputUsd, 0.45);
+  assert.equal(withShare.usdExcludingInput, 0.63);
   assert.equal(withShare.byJob.share.model, HAIKU_MODEL);
 });
 

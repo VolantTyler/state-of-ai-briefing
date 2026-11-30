@@ -1,0 +1,57 @@
+# Daily check of the approved Milestones metrics in public/data/metrics.json.
+# One Haiku call with web search; no call at all while the list is empty.
+# Stops when the month's spend ledger would pass REFRESH_MONTHLY_MAX_USD.
+# See src/metrics.js.
+#
+# 09:53 UTC, after the 08:17 refresh and away from the news scan (minute 41).
+
+name: Metrics refresh
+
+on:
+  schedule:
+    - cron: "53 9 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: state-of-ai-metrics
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HAS_APP: ${{ secrets.GH_APP_ID != '' && secrets.GH_APP_PRIVATE_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Mint GitHub App installation token
+        id: app-token
+        if: env.HAS_APP == 'true'
+        continue-on-error: true
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ secrets.GH_APP_ID }}
+          private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.repository }}
+          permission-contents: write
+      - name: Refresh metrics
+        run: node scripts/metrics-refresh.js
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token || secrets.GH_CONTENTS_TOKEN }}
+          GITHUB_COMMIT_NAME: ${{ vars.GITHUB_COMMIT_NAME }}
+          GITHUB_COMMIT_EMAIL: ${{ vars.GITHUB_COMMIT_EMAIL }}
+          GITHUB_REPO: ${{ github.repository }}
+          GITHUB_BRANCH: main
+          REFRESH_MONTHLY_MAX_USD: ${{ vars.REFRESH_MONTHLY_MAX_USD }}
