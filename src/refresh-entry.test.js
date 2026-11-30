@@ -53,12 +53,17 @@ const driveOnce = async ({ jobs, env = {}, budget, now, valuesText = null, failR
   const openRouterBodies = [];
   const urls = [];
   const logs = [];
+  const webhooks = [];
   let authorization = "";
   console.log = (line) => { logs.push(String(line)); };
   globalThis.fetch = async (url, opts = {}) => {
     const href = String(url);
     const method = opts.method || "GET";
     urls.push(href);
+    if (href.startsWith("https://grok.test/")) {
+      webhooks.push(JSON.parse(String(opts.body || "{}")));
+      return { ok: true, status: 200, text: async () => "{}" };
+    }
     if (href.includes("api.anthropic.com")) {
       anthropicBodies.push(String(opts.body || ""));
       return {
@@ -125,7 +130,7 @@ const driveOnce = async ({ jobs, env = {}, budget, now, valuesText = null, failR
   };
   try {
     const result = await runRefresh({ jobs, env: bag, budget, now });
-    return { result, puts, anthropicBodies, openRouterBodies, urls, logs, authorization };
+    return { result, puts, anthropicBodies, openRouterBodies, urls, logs, authorization, webhooks };
   } finally {
     globalThis.fetch = originalFetch;
     console.log = originalLog;
@@ -514,4 +519,44 @@ test("the script entry point selects jobs from argv and does not call Claude for
     console.log = originalLog;
   }
   });
+});
+
+test("a panel's third failed run in a row adds one panel_stale alert, and a clean check clears the count", async () => {
+  const env = { GROK_BOT_WEBHOOK_URL: "https://grok.test/hook", GROK_BOT_WEBHOOK_KEY: "k" };
+  const prior = (failStreak) => JSON.stringify({
+    meta: { capital: { checkedAt: "2026-11-20T16:59:06.515Z", failed: true, error: "old", failStreak } },
+  });
+
+  const second = await drive({ jobs: "capital", env, valuesText: prior(1) });
+  const secondMeta = JSON.parse(second.puts.find((put) => put.path === "public/data/values.json").text).meta;
+  assert.equal(secondMeta.capital.failStreak, 2);
+  assert.equal(second.webhooks.some((body) => body.event === "panel_stale"), false);
+
+  const third = await drive({ jobs: "capital", env, valuesText: prior(2) });
+  const thirdMeta = JSON.parse(third.puts.find((put) => put.path === "public/data/values.json").text).meta;
+  assert.equal(thirdMeta.capital.failStreak, 3);
+  assert.equal(thirdMeta.capital.checkedAt, "2026-11-20T16:59:06.515Z");
+  const stale = third.webhooks.filter((body) => body.event === "panel_stale");
+  assert.equal(stale.length, 1);
+  assert.deepEqual(stale[0].panels.map((p) => p.id), ["capital"]);
+  assert.equal(stale[0].panels[0].failStreak, 3);
+  assert.equal(third.webhooks.some((body) => body.event === "refresh_failed"), true);
+  assert.deepEqual(third.result.body.stale.panels, ["capital"]);
+
+  const cleared = await drive({
+    jobs: "capital",
+    env: { ...env, OPENROUTER_API_KEY: "sk-or-test" },
+    valuesText: prior(5),
+    openRouterText: JSON.stringify({
+      model: "anthropic/claude-sonnet-5.5",
+      choices: [{
+        finish_reason: "stop",
+        message: { content: "{\"capex\":{\"Alphabet\":210,\"Amazon\":220,\"Microsoft\":175,\"Meta\":137},\"revenue\":{\"Anthropic\":65,\"OpenAI\":40,\"xAI\":0.5}}" },
+      }],
+      usage: { prompt_tokens: 12, completion_tokens: 30, cost: 0.02 },
+    }),
+  });
+  const clearedMeta = JSON.parse(cleared.puts.find((put) => put.path === "public/data/values.json").text).meta;
+  assert.equal(clearedMeta.capital.failed, false);
+  assert.equal(clearedMeta.capital.failStreak, undefined);
 });

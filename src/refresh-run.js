@@ -21,6 +21,7 @@ import {
 } from "./refresh-usage.js";
 import { postModelMessage } from "./model-fallback.js";
 import { buildDegradedAlert, runContextFromEnv, truncateAlert } from "./grok-alert.js";
+import { buildStaleAlert, nextFailStreak, stalePanelsFromMeta } from "./panel-streak.js";
 import {
   commitResolutions, judgeSecondSource, passageFromReply, secondSourcePrompt, typesafeUsageRecord, verifyFlags,
 } from "./flag-verify.js";
@@ -635,6 +636,22 @@ const notifyDegraded = async (runAt, fallbacks) => {
   }
 };
 
+/* A panel that has failed several runs in a row gets its own alert, on
+   top of the nightly `refresh_failed`, on the run that crosses the line
+   and on weekly reminders after. Same two channels, best-effort. */
+const notifyStale = async (runAt, panels) => {
+  if (!panels || !panels.length) return null;
+  const alert = { ...buildStaleAlert({ runAt, panels, context: runContextFromEnv(activeEnv) }), severity: "stale" };
+  console.log(JSON.stringify({
+    source: "state-of-ai-briefing",
+    event: "panel_stale",
+    panels: panels.map((p) => `${p.id}:${p.failStreak}`),
+  }));
+  const results = await Promise.allSettled([sendEmailAlert(alert), notifyGrokBot(alert)]);
+  const pick = (r) => (r.status === "fulfilled" ? r.value : { error: String(r.reason?.message || r.reason) });
+  return { panels: panels.map((p) => p.id), email: pick(results[0]), grokBot: pick(results[1]) };
+};
+
 export const jobsQueryFromRequest = (req) => {
   if (req && req.query && Object.prototype.hasOwnProperty.call(req.query, "jobs")) {
     return req.query.jobs;
@@ -1115,7 +1132,7 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
       const slot = settled[id];
       if (!slot) {
         failures.push(id);
-        meta[id] = { ...(meta[id] || {}), failed: true, error: "no result recorded", erroredAt: new Date().toISOString() };
+        meta[id] = { ...(meta[id] || {}), failed: true, error: "no result recorded", erroredAt: new Date().toISOString(), failStreak: nextFailStreak(meta[id]) };
         return;
       }
       if (slot.status === "fulfilled" && slot.value === SHARE_SKIPPED) {
@@ -1183,7 +1200,15 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
          left the markets panel undiagnosable for weeks. `checkedAt` is
          deliberately not advanced: the run happened, but it did not
          successfully check this panel. */
-      meta[id] = { ...(meta[id] || {}), failed: true, error: (why || "unknown").slice(0, 300), erroredAt: new Date().toISOString() };
+      meta[id] = {
+        ...(meta[id] || {}),
+        failed: true,
+        error: (why || "unknown").slice(0, 300),
+        erroredAt: new Date().toISOString(),
+        /* Runs in a row that did not check this panel. A clean check
+           rewrites meta[id] from scratch above, which clears it. */
+        failStreak: nextFailStreak(meta[id]),
+      };
       failures.push(id);
     });
 
@@ -1237,6 +1262,7 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
       const notified = await notifyFailure({
         severity: "all", runAt, failures, errors, usage: summary, timedOut, skipped: outcome.skipped,
       });
+      const stale = await notifyStale(runAt, stalePanelsFromMeta(meta, failures));
       return finish(502, {
         ...outcome,
         error: "all panels failed",
@@ -1244,6 +1270,7 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
         timedOut,
         usage: summary,
         notified,
+        ...(stale ? { stale } : {}),
         ...(degraded ? { degraded } : {}),
       });
     }
@@ -1274,6 +1301,7 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
         severity: "partial", runAt, failures, errors, usage: summary, timedOut, skipped: outcome.skipped,
       })
       : undefined;
+    const stale = failures.length ? await notifyStale(runAt, stalePanelsFromMeta(meta, failures)) : null;
 
     if (!failures.length) {
       await notifySuccess({ runAt, panels: ids.length, usage: summary, skipped: outcome.skipped });
@@ -1285,6 +1313,7 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
       timedOut,
       usage: summary,
       ...(notified ? { notified } : {}),
+      ...(stale ? { stale } : {}),
       ...(degraded ? { degraded } : {}),
     });
   } catch (e) {

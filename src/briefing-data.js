@@ -701,6 +701,7 @@ export const panelTimes = (m) => {
     suspicious: !!m.suspicious,
     error: m.error || null,
     erroredAt: m.erroredAt || null,
+    failStreak: Number(m.failStreak) > 0 ? Math.floor(Number(m.failStreak)) : 0,
   };
 };
 
@@ -798,4 +799,29 @@ export const logHistory = (d, h) => {
   const entry = { date, ...snapshot(d) };
   const rest = (h || []).filter((e) => e.date !== date);
   return [...rest, entry].sort((a, b) => a.date.localeCompare(b.date)).slice(-400);
+};
+
+/* ——— When each analyst note was written ———
+   No refresh job touches <Commentary> prose (TODO.md, "Commentary prose is
+   never refreshed"), so a panel can say "Refreshed 2 hours ago" beside a
+   paragraph written weeks earlier. The page prints this date next to each
+   note so the prose and the numbers carry their own ages.
+
+   Update the date whenever you rewrite a note. A date here means "the prose
+   was last reviewed as true on this day", not "a number in it changed".
+
+   GUESS: these come from `git blame` on the commentary lines. The repo's
+   history starts 2026-11-18, so a 2026-11-18 date means "on or before" —
+   some of that prose is older. The 2026-11-23 notes were edited in v2.7. */
+export const PROSE_WRITTEN = {
+  valuations: "2026-11-23",
+  race: "2026-11-23",
+  markets: "2026-11-23",
+  models: "2026-11-18",
+  users: "2026-11-18",
+  share: "2026-11-18",
+  storeRanks: "2026-11-18",
+  capital: "2026-11-23",
+  energy: "2026-11-18",
+  trend: "2026-11-18",
 };
