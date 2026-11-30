@@ -1225,18 +1225,17 @@
       "iosDepth": 100,
       "androidDepth": 100,
       "ios": {
-        "muse": 4,
+        "muse": 3,
         "chatgpt": 5,
-        "claude": 12,
-        "gemini": 13,
-        "grok": 76,
-        "metaai": 80
+        "claude": 8,
+        "gemini": 10,
+        "grok": 60
       },
       "android": {
         "muse": 1,
         "chatgpt": 2,
         "claude": 30,
-        "gemini": 50
+        "gemini": 57
       }
     }
   ]
