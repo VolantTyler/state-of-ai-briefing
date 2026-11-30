@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-11-29T18:44:33.146Z",
+  "runAt": "2026-11-30T02:20:16.661Z",
   "fatal": false,
-  "wallClockMs": 511,
+  "wallClockMs": 2158,
   "budget": {
     "maxDurationMs": 1500000,
     "tailReserveMs": 120000,
@@ -52,13 +52,13 @@
   },
   "calls": [
     {
-      "jobId": "valuations",
+      "jobId": "models",
       "attempt": 1,
       "continuation": 0,
-      "model": "claude-sonnet-4-6",
-      "durationMs": 99,
+      "model": "claude-haiku-4-5-20251001",
+      "durationMs": 275,
       "stopReason": null,
-      "httpStatus": 401,
+      "httpStatus": 400,
       "inputTokens": null,
       "outputTokens": null,
       "cacheCreationInputTokens": null,
@@ -87,15 +87,311 @@
       "billed": false,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXiMv1QJNv27kEYEerAu\"}"
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYK7aAjoEDKVhdQdKfug\"}"
     },
     {
-      "jobId": "valuations",
+      "jobId": "models",
       "attempt": 1,
       "continuation": "openrouter",
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5.5",
-      "durationMs": 92,
+      "durationMs": 127,
+      "stopReason": null,
+      "httpStatus": 403,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cacheCreationInputTokens": null,
+      "cacheReadInputTokens": null,
+      "cacheCreation": null,
+      "cacheWrite": {
+        "ephemeral5m": null,
+        "ephemeral1h": null,
+        "assumed5m": false
+      },
+      "serverToolUse": {},
+      "serviceTier": null,
+      "usage": null,
+      "estimatedUsd": null,
+      "estimateComplete": false,
+      "unpriced": [
+        "provider:openrouter",
+        "usage-not-reported"
+      ],
+      "notes": [
+        "OpenRouter usage.cost when the response has it. Not the Claude API list-price table."
+      ],
+      "billed": false,
+      "likelyBilled": false,
+      "aborted": false,
+      "error": "{\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/default/keys/4d0d25300b8dffb3ed416fc37ef2ce3fc0a507ae3d1f4b08e9e2292c037e314e $10.23 of $10.00 used; resets 2026-12-01T00:00:00.000Z.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter.ai/settings/keys, or use a key without a limit.\",\"scope\":\"key_limit\",\"limit_usd\":10,\"spend_usd\":10.234396,\"resets_at\"…"
+    },
+    {
+      "jobId": "users",
+      "attempt": 1,
+      "continuation": 0,
+      "model": "claude-haiku-4-5-20251001",
+      "durationMs": 157,
+      "stopReason": null,
+      "httpStatus": 400,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cacheCreationInputTokens": null,
+      "cacheReadInputTokens": null,
+      "cacheCreation": null,
+      "cacheWrite": {
+        "ephemeral5m": null,
+        "ephemeral1h": null,
+        "assumed5m": false
+      },
+      "serverToolUse": {},
+      "serviceTier": null,
+      "usage": null,
+      "estimatedUsd": 0,
+      "estimateComplete": false,
+      "unpriced": [
+        "usage-not-reported"
+      ],
+      "notes": [],
+      "webSearchUsd": 0,
+      "inputUsd": 0,
+      "outputUsd": 0,
+      "cacheReadUsd": 0,
+      "cacheWrite5mUsd": 0,
+      "cacheWrite1hUsd": 0,
+      "billed": false,
+      "likelyBilled": false,
+      "aborted": false,
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYK7beHX5keTR6qZbgtr\"}"
+    },
+    {
+      "jobId": "users",
+      "attempt": 1,
+      "continuation": "openrouter",
+      "provider": "openrouter",
+      "model": "anthropic/claude-sonnet-5.5",
+      "durationMs": 31,
+      "stopReason": null,
+      "httpStatus": 403,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cacheCreationInputTokens": null,
+      "cacheReadInputTokens": null,
+      "cacheCreation": null,
+      "cacheWrite": {
+        "ephemeral5m": null,
+        "ephemeral1h": null,
+        "assumed5m": false
+      },
+      "serverToolUse": {},
+      "serviceTier": null,
+      "usage": null,
+      "estimatedUsd": null,
+      "estimateComplete": false,
+      "unpriced": [
+        "provider:openrouter",
+        "usage-not-reported"
+      ],
+      "notes": [
+        "OpenRouter usage.cost when the response has it. Not the Claude API list-price table."
+      ],
+      "billed": false,
+      "likelyBilled": false,
+      "aborted": false,
+      "error": "{\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/default/keys/4d0d25300b8dffb3ed416fc37ef2ce3fc0a507ae3d1f4b08e9e2292c037e314e $10.23 of $10.00 used; resets 2026-12-01T00:00:00.000Z.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter.ai/settings/keys, or use a key without a limit.\",\"scope\":\"key_limit\",\"limit_usd\":10,\"spend_usd\":10.234396,\"resets_at\"…"
+    },
+    {
+      "jobId": "share",
+      "attempt": 1,
+      "continuation": 0,
+      "model": "claude-haiku-4-5-20251001",
+      "durationMs": 157,
+      "stopReason": null,
+      "httpStatus": 400,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cacheCreationInputTokens": null,
+      "cacheReadInputTokens": null,
+      "cacheCreation": null,
+      "cacheWrite": {
+        "ephemeral5m": null,
+        "ephemeral1h": null,
+        "assumed5m": false
+      },
+      "serverToolUse": {},
+      "serviceTier": null,
+      "usage": null,
+      "estimatedUsd": 0,
+      "estimateComplete": false,
+      "unpriced": [
+        "usage-not-reported"
+      ],
+      "notes": [],
+      "webSearchUsd": 0,
+      "inputUsd": 0,
+      "outputUsd": 0,
+      "cacheReadUsd": 0,
+      "cacheWrite5mUsd": 0,
+      "cacheWrite1hUsd": 0,
+      "billed": false,
+      "likelyBilled": false,
+      "aborted": false,
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYK7cSuqyXALMzS61ft8\"}"
+    },
+    {
+      "jobId": "share",
+      "attempt": 1,
+      "continuation": "openrouter",
+      "provider": "openrouter",
+      "model": "anthropic/claude-sonnet-5.5",
+      "durationMs": 48,
+      "stopReason": null,
+      "httpStatus": 403,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cacheCreationInputTokens": null,
+      "cacheReadInputTokens": null,
+      "cacheCreation": null,
+      "cacheWrite": {
+        "ephemeral5m": null,
+        "ephemeral1h": null,
+        "assumed5m": false
+      },
+      "serverToolUse": {},
+      "serviceTier": null,
+      "usage": null,
+      "estimatedUsd": null,
+      "estimateComplete": false,
+      "unpriced": [
+        "provider:openrouter",
+        "usage-not-reported"
+      ],
+      "notes": [
+        "OpenRouter usage.cost when the response has it. Not the Claude API list-price table."
+      ],
+      "billed": false,
+      "likelyBilled": false,
+      "aborted": false,
+      "error": "{\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/default/keys/4d0d25300b8dffb3ed416fc37ef2ce3fc0a507ae3d1f4b08e9e2292c037e314e $10.23 of $10.00 used; resets 2026-12-01T00:00:00.000Z.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter.ai/settings/keys, or use a key without a limit.\",\"scope\":\"key_limit\",\"limit_usd\":10,\"spend_usd\":10.234396,\"resets_at\"…"
+    },
+    {
+      "jobId": "capital",
+      "attempt": 1,
+      "continuation": 0,
+      "model": "claude-haiku-4-5-20251001",
+      "durationMs": 166,
+      "stopReason": null,
+      "httpStatus": 400,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cacheCreationInputTokens": null,
+      "cacheReadInputTokens": null,
+      "cacheCreation": null,
+      "cacheWrite": {
+        "ephemeral5m": null,
+        "ephemeral1h": null,
+        "assumed5m": false
+      },
+      "serverToolUse": {},
+      "serviceTier": null,
+      "usage": null,
+      "estimatedUsd": 0,
+      "estimateComplete": false,
+      "unpriced": [
+        "usage-not-reported"
+      ],
+      "notes": [],
+      "webSearchUsd": 0,
+      "inputUsd": 0,
+      "outputUsd": 0,
+      "cacheReadUsd": 0,
+      "cacheWrite5mUsd": 0,
+      "cacheWrite1hUsd": 0,
+      "billed": false,
+      "likelyBilled": false,
+      "aborted": false,
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYK7dLUgedB2yWkvBCod\"}"
+    },
+    {
+      "jobId": "capital",
+      "attempt": 1,
+      "continuation": "openrouter",
+      "provider": "openrouter",
+      "model": "anthropic/claude-sonnet-5.5",
+      "durationMs": 36,
+      "stopReason": null,
+      "httpStatus": 403,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cacheCreationInputTokens": null,
+      "cacheReadInputTokens": null,
+      "cacheCreation": null,
+      "cacheWrite": {
+        "ephemeral5m": null,
+        "ephemeral1h": null,
+        "assumed5m": false
+      },
+      "serverToolUse": {},
+      "serviceTier": null,
+      "usage": null,
+      "estimatedUsd": null,
+      "estimateComplete": false,
+      "unpriced": [
+        "provider:openrouter",
+        "usage-not-reported"
+      ],
+      "notes": [
+        "OpenRouter usage.cost when the response has it. Not the Claude API list-price table."
+      ],
+      "billed": false,
+      "likelyBilled": false,
+      "aborted": false,
+      "error": "{\"error\":{\"message\":\"Key limit exceeded (monthly limit). Manage it using https://openrouter.ai/workspaces/default/keys/4d0d25300b8dffb3ed416fc37ef2ce3fc0a507ae3d1f4b08e9e2292c037e314e $10.23 of $10.00 used; resets 2026-12-01T00:00:00.000Z.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_key_limit\",\"remedy_hint\":\"Raise or remove this API key's usage limit at https://openrouter.ai/settings/keys, or use a key without a limit.\",\"scope\":\"key_limit\",\"limit_usd\":10,\"spend_usd\":10.234396,\"resets_at\"…"
+    },
+    {
+      "jobId": "energy",
+      "attempt": 1,
+      "continuation": 0,
+      "model": "claude-haiku-4-5-20251001",
+      "durationMs": 182,
+      "stopReason": null,
+      "httpStatus": 400,
+      "inputTokens": null,
+      "outputTokens": null,
+      "cacheCreationInputTokens": null,
+      "cacheReadInputTokens": null,
+      "cacheCreation": null,
+      "cacheWrite": {
+        "ephemeral5m": null,
+        "ephemeral1h": null,
+        "assumed5m": false
+      },
+      "serverToolUse": {},
+      "serviceTier": null,
+      "usage": null,
+      "estimatedUsd": 0,
+      "estimateComplete": false,
+      "unpriced": [
+        "usage-not-reported"
+      ],
+      "notes": [],
+      "webSearchUsd": 0,
+      "inputUsd": 0,
+      "outputUsd": 0,
+      "cacheReadUsd": 0,
+      "cacheWrite5mUsd": 0,
+      "cacheWrite1hUsd": 0,
+      "billed": false,
+      "likelyBilled": false,
+      "aborted": false,
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYK7eDKgKLETbHyVzPCo\"}"
+    },
+    {
+      "jobId": "energy",
+      "attempt": 1,
+      "continuation": "openrouter",
+      "provider": "openrouter",
+      "model": "anthropic/claude-sonnet-5.5",
+      "durationMs": 27,
       "stopReason": null,
       "httpStatus": 403,
       "inputTokens": null,
@@ -127,14 +423,94 @@
     }
   ],
   "jobs": {
-    "valuations": {
+    "models": {
       "attempts": 2,
       "inputTokens": 0,
       "outputTokens": 0,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "durationMs": 191,
+      "durationMs": 402,
+      "stopReasons": [],
+      "estimatedUsd": 0,
+      "estimateComplete": false,
+      "unpriced": [
+        "usage-not-reported",
+        "provider:openrouter"
+      ],
+      "timedOut": false,
+      "billedAttempts": 0,
+      "unbilledAttempts": 2,
+      "likelyBilledAttempts": 0
+    },
+    "users": {
+      "attempts": 2,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "serverToolUse": {},
+      "durationMs": 188,
+      "stopReasons": [],
+      "estimatedUsd": 0,
+      "estimateComplete": false,
+      "unpriced": [
+        "usage-not-reported",
+        "provider:openrouter"
+      ],
+      "timedOut": false,
+      "billedAttempts": 0,
+      "unbilledAttempts": 2,
+      "likelyBilledAttempts": 0
+    },
+    "share": {
+      "attempts": 2,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "serverToolUse": {},
+      "durationMs": 205,
+      "stopReasons": [],
+      "estimatedUsd": 0,
+      "estimateComplete": false,
+      "unpriced": [
+        "usage-not-reported",
+        "provider:openrouter"
+      ],
+      "timedOut": false,
+      "billedAttempts": 0,
+      "unbilledAttempts": 2,
+      "likelyBilledAttempts": 0
+    },
+    "capital": {
+      "attempts": 2,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "serverToolUse": {},
+      "durationMs": 202,
+      "stopReasons": [],
+      "estimatedUsd": 0,
+      "estimateComplete": false,
+      "unpriced": [
+        "usage-not-reported",
+        "provider:openrouter"
+      ],
+      "timedOut": false,
+      "billedAttempts": 0,
+      "unbilledAttempts": 2,
+      "likelyBilledAttempts": 0
+    },
+    "energy": {
+      "attempts": 2,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "serverToolUse": {},
+      "durationMs": 209,
       "stopReasons": [],
       "estimatedUsd": 0,
       "estimateComplete": false,
@@ -149,14 +525,14 @@
     }
   },
   "totals": {
-    "calls": 2,
+    "calls": 10,
     "inputTokens": 0,
     "outputTokens": 0,
     "cacheCreationInputTokens": 0,
     "cacheReadInputTokens": 0,
     "serverToolUse": {},
-    "summedCallDurationMs": 191,
-    "wallClockMs": 511,
+    "summedCallDurationMs": 1206,
+    "wallClockMs": 2158,
     "estimatedUsd": 0,
     "estimateComplete": false,
     "unpriced": [
@@ -165,7 +541,7 @@
     ],
     "tokensIncomplete": true,
     "billedAttempts": 0,
-    "unbilledAttempts": 2,
+    "unbilledAttempts": 10,
     "likelyBilledAttempts": 0
   }
 }
