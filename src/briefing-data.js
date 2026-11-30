@@ -317,6 +317,9 @@ export const BASELINE = {
     { year: "2027", ai: 258, conventional: 200, cooling: 243 },
   ],
   energyStats: { totalTWh: 565, peakGW: 132, usShare: 40, aiShareOfDC: 31 },
+  /* Build-out, filled by the energy job. Empty until a run succeeds: do not
+     seed invented capacity or campus figures here. */
+  dataCenters: { usOperatingGW: null, usConstructionGW: null, asOf: null, campuses: [] },
   china: {
     tokenShare: 60,
     gap: 2.7,
@@ -346,6 +349,55 @@ export const SRC = {
   china: [["Dataconomy — Chinese models take top 5 on OpenRouter", "https://dataconomy.com/2026/07/29/chinese-ai-models-openrouter-top-five/"], ["Officechai — US models' OpenRouter share collapses 70%→30%", "https://officechai.com/ai/share-of-us-models-being-used-on-openrouter-has-collapsed-from-70-to-30-over-the-past-year/"], ["Stanford HAI — AI Index 2026", "https://hai.stanford.edu/ai-index/2026-ai-index-report"]],
   storeRanks: STORE_RANK_SOURCES,
 };
+
+/* ——— Data center build-out ———
+   Model output and the wire format share this reader. Capacity figures keep
+   the prior value when the new one is missing or implausible. Campuses are
+   replaced as a set when the reply has at least one valid row. */
+export const DC_STATUSES = ["operating", "construction", "announced"];
+export const DC_MAX_CAMPUSES = 6;
+const DC_MAX_US_GW = 500;
+const DC_MAX_CAMPUS_GW = 20;
+
+const httpUrl = (u) => {
+  if (typeof u !== "string") return null;
+  try { const p = new URL(u.trim()); return p.protocol === "https:" || p.protocol === "http:" ? p.href : null; } catch { return null; }
+};
+const shortText = (v, max = 60) => (typeof v === "string" && v.trim() ? v.trim().slice(0, max) : null);
+
+export const readCampus = (c) => {
+  if (Array.isArray(c)) c = { name: c[0], owner: c[1], location: c[2], gw: c[3], status: c[4], url: c[5] };
+  if (!c || typeof c !== "object") return null;
+  const name = shortText(c.name);
+  const gw = Number(c.gw);
+  const status = String(c.status || "").toLowerCase();
+  if (!name || !(gw > 0 && gw <= DC_MAX_CAMPUS_GW) || !DC_STATUSES.includes(status)) return null;
+  return { name, owner: shortText(c.owner) || "—", location: shortText(c.location) || "—", gw: Math.round(gw * 10) / 10, status, url: httpUrl(c.url) };
+};
+
+export const readDataCenters = (raw, prev) => {
+  const base = prev || { usOperatingGW: null, usConstructionGW: null, asOf: null, campuses: [] };
+  if (!raw || typeof raw !== "object") return base;
+  const gw = (v, fb) => { const n = Number(v); return n > 0 && n <= DC_MAX_US_GW ? Math.round(n * 10) / 10 : fb; };
+  const asOf = typeof raw.asOf === "string" && /^\d{4}-\d{2}(-\d{2})?$/.test(raw.asOf.trim()) ? raw.asOf.trim() : base.asOf;
+  const rows = Array.isArray(raw.campuses) ? raw.campuses.map(readCampus).filter(Boolean) : [];
+  const seen = new Set();
+  const campuses = rows.filter((c) => { const k = c.name.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
+    .sort((a, b) => b.gw - a.gw).slice(0, DC_MAX_CAMPUSES);
+  return {
+    usOperatingGW: gw(raw.usOperatingGW, base.usOperatingGW),
+    usConstructionGW: gw(raw.usConstructionGW, base.usConstructionGW),
+    asOf,
+    campuses: campuses.length ? campuses : base.campuses,
+  };
+};
+
+export const packDataCenters = (dc) => ({
+  usOperatingGW: dc && dc.usOperatingGW != null ? dc.usOperatingGW : null,
+  usConstructionGW: dc && dc.usConstructionGW != null ? dc.usConstructionGW : null,
+  asOf: (dc && dc.asOf) || null,
+  campuses: ((dc && dc.campuses) || []).map((c) => [c.name, c.owner, c.location, c.gw, c.status, c.url || ""]),
+});
 
 /* ——— Refresh jobs, one per panel ———
    Unchanged from the artifact edition. These now run server-side in
@@ -619,16 +671,20 @@ export const JOBS = {
     },
   },
   energy: {
-    keys: ["energy"],
-    prompt: 'Search the web for the latest global data center electricity forecasts: total TWh for 2026, peak power demand in GW for 2026, the US share of global data center consumption as a percent, and the AI-optimized server share of data center power as a percent. Stop when all four figures are in hand. Do not search again to confirm a number you already have. Your final text block must be a single JSON object and no other characters: {"energy":{"totalTWh":0,"peakGW":0,"usShare":0,"aiShareOfDC":0}}',
+    keys: ["energy", "dc"],
+    prompt: 'Search the web for two things. (1) The latest global data center electricity forecasts: total TWh for 2026, peak power demand in GW for 2026, the US share of global data center consumption as a percent, and the AI-optimized server share of data center power as a percent. (2) The current US data center build-out: US capacity operating in GW and US capacity under construction in GW, from the most recent tracker or report you find, with its date; and up to six of the largest AI data center campuses worldwide by planned power, each with owner, location, planned GW, status (operating, construction, or announced), and one source URL. Prefer reports and trackers from the last 60 days. Leave a field out rather than guess it. Stop when the figures are in hand. Do not search again to confirm a number you already have. Your final text block must be a single JSON object and no other characters: {"energy":{"totalTWh":0,"peakGW":0,"usShare":0,"aiShareOfDC":0},"dc":{"usOperatingGW":0,"usConstructionGW":0,"asOf":"YYYY-MM-DD","campuses":[{"name":"","owner":"","location":"","gw":0,"status":"construction","url":"https://"}]}}',
     apply: (d, j) => {
-      if (!j.energy) return d;
-      const e = { ...d.energyStats };
-      ["totalTWh", "peakGW", "usShare", "aiShareOfDC"].forEach((k) => {
-        const v = Number(j.energy[k]);
-        if (v > 0) e[k] = Math.round(v * 10) / 10;
-      });
-      return { ...d, energyStats: e };
+      let n = d;
+      if (j.energy) {
+        const e = { ...d.energyStats };
+        ["totalTWh", "peakGW", "usShare", "aiShareOfDC"].forEach((k) => {
+          const v = Number(j.energy[k]);
+          if (v > 0) e[k] = Math.round(v * 10) / 10;
+        });
+        n = { ...n, energyStats: e };
+      }
+      if (j.dc) n = { ...n, dataCenters: readDataCenters(j.dc, d.dataCenters) };
+      return n;
     },
   },
 };
@@ -658,6 +714,7 @@ export const packValues = (d, meta, lastRunAt) => ({
   capex: Object.fromEntries(d.capex.map((x) => [x.name, x.value])),
   rev: Object.fromEntries(d.revenue.map((x) => [x.name, x.value])),
   energy: d.energyStats,
+  dc: packDataCenters(d.dataCenters),
   aa: d.aaIndex.map((m) => [m.model, m.lab, m.score, m.cn ? 1 : 0]),
   ...(d.aaVersion ? { aaVersion: d.aaVersion } : {}),
   ...(d.checks && Object.keys(d.checks).length ? { checks: d.checks } : {}),
@@ -725,6 +782,7 @@ export const unpackValues = (d, p) => {
     ["totalTWh", "peakGW", "usShare", "aiShareOfDC"].forEach((k) => { if (Number(p.energy[k]) > 0) e[k] = Number(p.energy[k]); });
     n.energyStats = e;
   }
+  if (p.dc && typeof p.dc === "object") n.dataCenters = readDataCenters(p.dc, d.dataCenters);
   if (Array.isArray(p.aa) && p.aa.length) {
     n.aaIndex = p.aa.filter((r) => Array.isArray(r) && r[0] && Number(r[2]) > 0)
       .map((r) => ({ model: String(r[0]), lab: String(r[1] || "—"), score: Number(r[2]), cn: !!r[3] }))

@@ -16,6 +16,7 @@ import {
 import { dispatchRefresh, planEscalation } from "./news-escalate.js";
 import { extractJSON } from "./refresh-run.js";
 import { LEDGER_PATH, monthSpend, monthlyMaxUsd, recordSpend } from "./spend-ledger.js";
+import { METRICS_PATH, PROPOSAL_MEMORY_DAYS, openProposals, pickProposals } from "./metrics.js";
 import { HAIKU_MODEL, createUsageLog, postAnthropicMessage } from "./refresh-usage.js";
 
 export const EVENTS_PATH = "public/data/events.json";
@@ -141,6 +142,27 @@ export async function runNewsScan({
     }
   }
   log(JSON.stringify({ event: "news_escalation", ...escalation }));
+
+  /* Milestones: a headline tagged with a new metric opens a proposal issue. */
+  const proposed = Object.fromEntries(Object.entries((stateDoc && stateDoc.proposed) || {})
+    .filter(([, at]) => startedMs - Date.parse(at) < PROPOSAL_MEMORY_DAYS * 86_400_000));
+  const proposals = { opened: [], error: null };
+  const tagged = incoming.filter((e) => e.metric);
+  if (tagged.length) {
+    const metricsDoc = await contents.readJson(METRICS_PATH, { metrics: [] });
+    const picks = pickProposals({ events: tagged, tracked: (metricsDoc && metricsDoc.metrics) || [], proposed, nowMs: startedMs });
+    if (picks.length) {
+      try {
+        proposals.opened = await openProposals({ picks, env, fetchImpl });
+      } catch (error) {
+        proposals.error = String(error && error.message || error).slice(0, 300);
+      }
+      /* Remember every pick, opened or not, so a failing API is not retried
+         every 4 hours with the same headline. */
+      for (const { metric } of picks) proposed[metric.id] = scannedAt;
+    }
+  }
+  if (tagged.length) log(JSON.stringify({ event: "news_metric_proposals", ...proposals }));
   if (usd > 0) {
     await recordSpend({
       readFile: () => contents.read(LEDGER_PATH),
@@ -160,6 +182,8 @@ export async function runNewsScan({
     escalated: escalation.jobs,
     escalationSkipped: escalation.skipped,
     escalationError: escalation.error,
+    proposals: proposals.opened,
+    proposalError: proposals.error,
     sources: statuses,
   };
 
@@ -167,7 +191,7 @@ export async function runNewsScan({
     const doc = { updatedAt: scannedAt, events };
     await contents.write(EVENTS_PATH, JSON.stringify(doc, null, 2) + "\n", `data: news events ${scannedAt.slice(0, 16)}Z (+${incoming.length})`);
   }
-  await contents.write(STATE_PATH, JSON.stringify({ lastScan: scan, escalations: priorEscalations, seen: nextSeen }, null, 1) + "\n", `data: news scan ${scannedAt.slice(0, 16)}Z`);
+  await contents.write(STATE_PATH, JSON.stringify({ lastScan: scan, escalations: priorEscalations, proposed, seen: nextSeen }, null, 1) + "\n", `data: news scan ${scannedAt.slice(0, 16)}Z`);
 
   log(JSON.stringify({ event: "news_scan", ...scan, sources: undefined }));
   return { ok: !triageError, scan, events: incoming, eventsChanged, escalated: escalation.jobs };

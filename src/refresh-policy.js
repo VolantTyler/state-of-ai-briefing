@@ -27,14 +27,16 @@ export const DIRECT_WEB_SEARCH_MODELS = new Set([
    may not fit on one. Valuations names nine companies and is asked to batch
    them. The 2026-10-02 full run started that call with max_uses 8 and it was
    still going at 198s when the 240s budget aborted it, so the solo call is
-   capped at 4. A full run does not start it at all. */
+   capped at 4. A full run does not start it at all. Energy asks for the
+   electricity forecasts and the data center build-out (capacity and the
+   largest campuses), so it gets 4. */
 export const SEARCH_MAX_USES = {
   valuations: 4,
   models: 2,
   users: 3,
   share: 2,
   capital: 3,
-  energy: 2,
+  energy: 4,
 };
 
 /* The Intelligence Index leaderboard is one site. Other pages are where an

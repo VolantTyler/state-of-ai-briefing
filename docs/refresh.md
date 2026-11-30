@@ -324,3 +324,44 @@ panel keeps its daily check. Dispatches, skips and their reasons are in
 
 The scan workflow has `actions: write` so its built-in token can start the
 dispatch. Data commits still use the App token.
+
+## Data center build-out (§07)
+
+The `energy` job now asks for two things in one Haiku call with up to 4
+searches: the four electricity forecasts it always fetched, and the
+build-out: US capacity operating and under construction (GW, with the
+report date) and up to six of the largest AI campuses (owner, location,
+planned GW, status, source link). The figures travel as `dc` in
+`values.json`. `readDataCenters` in `src/briefing-data.js` drops a capacity
+over 500 GW, a campus over 20 GW, a status other than operating,
+construction or announced, and a link that is not http(s). A reply with no
+valid campus keeps the previous list.
+
+Nothing is seeded. Until the first nightly run fills it, §07 says the
+tracker is waiting. A materiality-3 energy headline from the news scan
+dispatches this job the same day.
+
+## Milestones (approved by label)
+
+1. When the news triage scores a headline 2 or 3 and it reports a
+   measurable milestone no panel tracks, it may tag a `metric` (name, a
+   question, a unit). The scan opens one issue per new metric, at most 2 a
+   scan, labelled `metric-proposal`. A metric proposed in the last 60 days,
+   or already tracked, is not proposed again (`proposed` in
+   `dev/news-state.json`).
+2. Add the `approved` label to track it. `.github/workflows/metric-approve.yml`
+   adds it to `public/data/metrics.json`, comments, and closes the issue.
+   Close the issue without the label to decline. Edit the hidden JSON block
+   first to fix a name or question. At most 8 metrics are tracked.
+3. `.github/workflows/metrics-refresh.yml` runs daily at 09:53 UTC: one
+   Haiku call with up to 4 searches for every tracked metric, about $0.06.
+   No call while the list is empty, and none when the month's ledger would
+   pass `REFRESH_MONTHLY_MAX_USD`. A value is kept only with an http(s)
+   source and a display under 30 characters.
+
+The Milestones block sits under "This week in AI" and is hidden while
+nothing is tracked.
+
+One-time setup: create the `metric-proposal` and `approved` labels in the
+repository (Issues → Labels). The workflows use the built-in token for
+issues, so no new secret is needed.

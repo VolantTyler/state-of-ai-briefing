@@ -12,6 +12,7 @@
    only scores and routes; it writes no prose that ships. */
 
 import { createHash } from "node:crypto";
+import { sanitizeMetric } from "./metrics.js";
 
 export const SEEN_TTL_DAYS = 14;
 export const EVENT_TTL_DAYS = 14;
@@ -145,6 +146,8 @@ For each headline below, decide which single panel it affects and how material i
 
 Judge only from the headline and snippet. Do not guess facts that are not stated.
 
+Most headlines carry no metric. Only when a headline scored 2 or 3 reports a measurable milestone that no panel tracks and that would be worth following over time (for example, the share of Fortune 500 companies using a given assistant, or how many famous open math problems AI systems have solved), add "metric":{"name":"short name","question":"one question whose answer is the current figure","unit":"%"} to that item.
+
 Headlines:
 ${list}
 
@@ -160,7 +163,9 @@ export const parseTriage = (parsed, candidates) => {
     if (!Number.isInteger(i) || i < 0 || i >= candidates.length || out.has(i)) continue;
     const panel = Object.prototype.hasOwnProperty.call(TRIAGE_PANELS, row.panel) ? row.panel : "other";
     const m = Math.round(Number(row.materiality));
-    out.set(i, { panel, materiality: Number.isFinite(m) ? Math.max(0, Math.min(3, m)) : 0 });
+    const materiality = Number.isFinite(m) ? Math.max(0, Math.min(3, m)) : 0;
+    const metric = materiality >= 2 ? sanitizeMetric(row.metric) : null;
+    out.set(i, { panel, materiality, ...(metric ? { metric } : {}) });
   }
   return out;
 };
@@ -180,6 +185,7 @@ export const toEvents = (candidates, scores, scannedAt) => candidates
     seenAt: scannedAt,
     panel: s.panel,
     materiality: s.materiality,
+    ...(s.metric ? { metric: s.metric } : {}),
   }));
 
 export const mergeEvents = (existing, incoming, nowMs) => {

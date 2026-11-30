@@ -24,6 +24,7 @@ export function useBriefingData() {
     history: BASE_HISTORY,
     storeRankDays: [],
     events: [],
+    metrics: [],
     updatedAt: null,
     lastRunAt: null,
     status: "loading",
@@ -35,11 +36,12 @@ export function useBriefingData() {
     (async () => {
       /* Cache-bust so a fresh deploy is never served a stale edge copy. */
       const bust = `?v=${Date.now()}`;
-      const [vRes, tRes, rRes, eRes] = await Promise.allSettled([
+      const [vRes, tRes, rRes, eRes, mRes] = await Promise.allSettled([
         fetch(`/data/values.json${bust}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
         fetch(`/data/trend.csv${bust}`).then((r) => (r.ok ? r.text() : Promise.reject(r.status))),
         fetch(`/data/store-ranks.json${bust}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
         fetch(`/data/events.json${bust}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
+        fetch(`/data/metrics.json${bust}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
       ]);
       if (!live) return;
 
@@ -69,12 +71,18 @@ export function useBriefingData() {
         ? eRes.value.events
         : [];
 
+      /* Approved Milestones metrics. Missing or malformed hides the panel. */
+      const metrics = mRes.status === "fulfilled" && mRes.value && Array.isArray(mRes.value.metrics)
+        ? mRes.value.metrics
+        : [];
+
       setState({
         data,
         meta,
         history,
         storeRankDays,
         events,
+        metrics,
         updatedAt,
         lastRunAt,
         /* "baseline" means the published files couldn't be read and the page

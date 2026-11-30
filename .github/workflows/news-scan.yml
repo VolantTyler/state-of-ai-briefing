@@ -16,10 +16,12 @@ concurrency:
   cancel-in-progress: false
 
 # actions: write lets the built-in token dispatch refresh.yml for a
-# materiality-3 event (src/news-escalate.js). Data commits use the App token.
+# materiality-3 event (src/news-escalate.js). issues: write lets it open a
+# metric-proposal issue (src/metrics.js). Data commits use the App token.
 permissions:
   contents: read
   actions: write
+  issues: write
 
 jobs:
   scan:
