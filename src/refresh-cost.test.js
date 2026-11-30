@@ -11,8 +11,8 @@ import {
 } from "./refresh-budget.js";
 import { SEARCH_MAX_USES, VALUATIONS_FULL_RUN_SKIP, shareSkipReason } from "./refresh-policy.js";
 import {
-  DEFAULT_REFRESH_MAX_USD, HAIKU_MODEL, JOB_MAX_TOKENS, MODEL_PRICES, WEB_SEARCH_USD_PER_REQUEST,
-  callWithPauseCap, createUsageLog, estimateCallCost, modelForJob, nightlyCapCeiling,
+  DEFAULT_REFRESH_MAX_USD, PRICE_CHECKED, HAIKU_MODEL, JOB_MAX_TOKENS, MODEL_PRICES, WEB_SEARCH_USD_PER_REQUEST,
+  SERVER_FALLBACK_BETA, callWithPauseCap, createUsageLog, estimateCallCost, modelForJob, modelRequestFields, nightlyCapCeiling,
   postAnthropicMessage, refreshMaxUsd, spendCapBlocks, spendCapReason, summarizeUsage,
 } from "./refresh-usage.js";
 
@@ -119,23 +119,24 @@ test("one nightly ceiling is the search cap plus max_tokens on every iteration, 
   const quiet = nightlyCapCeiling({ includeShare: false });
   assert.equal(quiet.searches, 4 + 2 + 3 + 3 + 2);
   assert.equal(SEARCH_MAX_USES.valuations, 4);
-  assert.equal(JOB_MAX_TOKENS.valuations, 4000);
-  assert.equal(quiet.outputTokensAtCap, 4 * 4000 + (2 + 3 + 3 + 2) * 4000);
-  assert.equal(quiet.byJob.valuations.model, "claude-sonnet-4-6");
+  assert.equal(JOB_MAX_TOKENS.valuations, 6000);
+  assert.equal(quiet.outputTokensAtCap, 4 * 6000 + (2 + 3 + 3 + 2) * 6000);
+  assert.equal(quiet.byJob.valuations.model, "claude-sonnet-5-5");
   assert.equal(quiet.byJob.models.model, HAIKU_MODEL);
   assert.equal(quiet.byJob.energy.model, HAIKU_MODEL);
-  /* Valuations stay on Sonnet output rates. Simple panels are Haiku.
-     16_000 Sonnet tokens × $15 plus 40_000 Haiku tokens × $5, per million. */
+  /* Valuations stay on Sonnet output rates. Simple panels are Haiku 5.5,
+     priced on its long-prompt card because this is a ceiling.
+     24_000 Sonnet tokens × $10 plus 60_000 Haiku tokens × $2.50, per million. */
   assert.equal(quiet.searchUsd, 0.14);
-  assert.equal(quiet.outputUsd, 0.44);
-  assert.equal(quiet.usdExcludingInput, 0.58);
+  assert.equal(quiet.outputUsd, 0.39);
+  assert.equal(quiet.usdExcludingInput, 0.53);
   assert.equal(quiet.inputTokens, "uncapped");
 
   const withShare = nightlyCapCeiling({ includeShare: true });
   assert.equal(withShare.searches, 16);
   assert.equal(withShare.searchUsd, 0.16);
-  assert.equal(withShare.outputUsd, 0.48);
-  assert.equal(withShare.usdExcludingInput, 0.64);
+  assert.equal(withShare.outputUsd, 0.42);
+  assert.equal(withShare.usdExcludingInput, 0.58);
   assert.equal(withShare.byJob.share.model, HAIKU_MODEL);
 });
 
@@ -147,8 +148,52 @@ test("a per-job model env overrides only that job, and simple panels default to 
   assert.equal(modelForJob("energy", {}), HAIKU_MODEL);
   assert.equal(modelForJob("users", { ANTHROPIC_MODEL: "claude-sonnet-4-6" }), HAIKU_MODEL);
   assert.equal(modelForJob("capital", { ANTHROPIC_MODEL_CAPITAL: "claude-sonnet-4-6" }), "claude-sonnet-4-6");
-  assert.equal(modelForJob("valuations", {}), "claude-sonnet-4-6");
-  assert.equal(HAIKU_MODEL, "claude-haiku-4-5-20251001");
+  assert.equal(modelForJob("valuations", {}), "claude-sonnet-5-5");
+  assert.equal(HAIKU_MODEL, "claude-haiku-5-5");
+});
+
+test("Haiku 5.5 switches to its long-prompt card above 100K prompt tokens, cache included", () => {
+  const short = estimateCallCost({
+    model: "claude-haiku-5-5",
+    usage: { input_tokens: 90_000, output_tokens: 1_000, cache_read_input_tokens: 10_000 },
+  });
+  /* 90_000 × $0.10 + 10_000 × $0.01 + 1_000 × $0.50, per million. Exactly 100K is the short card. */
+  assert.equal(short.estimatedUsd, 0.0096);
+  assert.equal(short.notes.some((note) => note.includes("long-prompt")), false);
+
+  const long = estimateCallCost({
+    model: "claude-haiku-5-5",
+    usage: { input_tokens: 90_000, output_tokens: 1_000, cache_read_input_tokens: 10_001 },
+  });
+  /* 90_000 × $0.50 + 10_001 × $0.05 + 1_000 × $2.50, per million. */
+  assert.equal(long.estimatedUsd, 0.048);
+  assert.equal(long.estimateComplete, true);
+  assert.equal(long.notes.some((note) => note.includes("long-prompt")), true);
+});
+
+test("5.5 models get explicit effort; only Sonnet 5.5 opts into the server-side fallback", () => {
+  const haiku = modelRequestFields("claude-haiku-5-5");
+  assert.deepEqual(haiku.fields, { output_config: { effort: "medium" } });
+  assert.deepEqual(haiku.headers, {});
+  assert.deepEqual(modelRequestFields("claude-haiku-5-5", { effort: "low" }).fields.output_config, { effort: "low" });
+
+  const sonnet = modelRequestFields("claude-sonnet-5-5");
+  assert.deepEqual(sonnet.fields, { output_config: { effort: "medium" }, fallbacks: "default" });
+  assert.deepEqual(sonnet.headers, { "anthropic-beta": SERVER_FALLBACK_BETA });
+
+  /* `effort` is a 400 on Haiku 4.5, so an override to an older model sends nothing extra. */
+  for (const id of ["claude-haiku-4-5-20251001", "claude-sonnet-4-6"]) {
+    assert.deepEqual(modelRequestFields(id, { effort: "low" }), { fields: {}, headers: {} });
+  }
+});
+
+test("Sonnet and Haiku 5.5 list prices", () => {
+  assert.equal(MODEL_PRICES["claude-sonnet-5-5"].inputPerMTok, 2);
+  assert.equal(MODEL_PRICES["claude-sonnet-5-5"].outputPerMTok, 10);
+  assert.equal(MODEL_PRICES["claude-sonnet-5-5"].cacheReadPerMTok, 0.1);
+  assert.equal(MODEL_PRICES["claude-haiku-5-5"].inputPerMTok, 0.1);
+  assert.equal(MODEL_PRICES["claude-haiku-5-5"].outputPerMTok, 0.5);
+  assert.equal(MODEL_PRICES["claude-haiku-5-5"].longPrompt.overTokens, 100_000);
 });
 
 test("Haiku 4.5 list price covers the snapshot id and the alias", () => {
@@ -240,7 +285,7 @@ test("each Anthropic call logs one usage line and keeps server-tool counts", asy
   assert.equal(summary.totals.serverToolUse.web_search_requests, 2);
   assert.equal(summary.totals.serverToolUse.web_fetch_requests, 1);
   assert.equal(summary.totals.estimateComplete, true);
-  assert.equal(summary.priceTable.checked, "2026-10-02");
+  assert.equal(summary.priceTable.checked, PRICE_CHECKED);
 });
 
 test("a refused call keeps a null meter and is not marked billed", async () => {

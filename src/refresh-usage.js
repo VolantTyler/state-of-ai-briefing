@@ -9,15 +9,15 @@ import { MODEL_JOB_ORDER, SEARCH_MAX_USES, SIMPLE_MODEL_JOBS } from "./refresh-p
 
 /* Claude API list prices, standard global inference.
    Not batch, and not the 1.1× US-only inference multiplier.
-   Checked 2026-10-02 against:
+   Checked 2026-11-30 against:
      https://platform.claude.com/docs/en/about-claude/pricing
      https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool
    Token rates are USD per million tokens. Web search is $10 per 1,000 searches. */
-export const PRICE_CHECKED = "2026-10-02";
+export const PRICE_CHECKED = "2026-11-30";
 export const PRICE_SOURCE = "https://platform.claude.com/docs/en/about-claude/pricing";
 export const WEB_SEARCH_PRICE_SOURCE = "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool";
 
-const HAIKU_RATES = {
+const HAIKU_4_5_RATES = {
   inputPerMTok: 1,
   cacheWrite5mPerMTok: 1.25,
   cacheWrite1hPerMTok: 2,
@@ -25,7 +25,40 @@ const HAIKU_RATES = {
   outputPerMTok: 5,
 };
 
+/* Haiku 5.5 has two rate cards chosen by prompt length. The pricing page
+   says a request's prompt length "counts all of its input tokens, including
+   cache reads and cache writes", and a request over 100,000 tokens pays the
+   long card for the whole request. */
+export const HAIKU_5_5_LONG_PROMPT_TOKENS = 100_000;
+
 export const MODEL_PRICES = {
+  /* Current Sonnet. Same tokenizer family as Sonnet 5. */
+  "claude-sonnet-5-5": {
+    inputPerMTok: 2,
+    cacheWrite5mPerMTok: 2.5,
+    cacheWrite1hPerMTok: 4,
+    cacheReadPerMTok: 0.1,
+    outputPerMTok: 10,
+  },
+  /* Current Haiku. The same text is about 30% more tokens than on Haiku 4.5
+     (newer tokenizer), so compare dollars, not token counts, across the switch. */
+  "claude-haiku-5-5": {
+    inputPerMTok: 0.1,
+    cacheWrite5mPerMTok: 0.125,
+    cacheWrite1hPerMTok: 0.2,
+    cacheReadPerMTok: 0.01,
+    outputPerMTok: 0.5,
+    longPrompt: {
+      overTokens: HAIKU_5_5_LONG_PROMPT_TOKENS,
+      inputPerMTok: 0.5,
+      cacheWrite5mPerMTok: 0.625,
+      cacheWrite1hPerMTok: 1,
+      cacheReadPerMTok: 0.05,
+      outputPerMTok: 2.5,
+    },
+  },
+  /* Previous defaults. Kept so an ANTHROPIC_MODEL_<JOB> override can still
+     pin them, and so older usage.json records price the same way. */
   "claude-sonnet-4-6": {
     inputPerMTok: 3,
     cacheWrite5mPerMTok: 3.75,
@@ -33,18 +66,44 @@ export const MODEL_PRICES = {
     cacheReadPerMTok: 0.3,
     outputPerMTok: 15,
   },
-  /* Haiku 4.5 list price. The dated id is the snapshot modelForJob sends.
-     The alias is the id an ANTHROPIC_MODEL_<JOB> override often uses.
-     Same rates, checked on the pricing page above. */
-  "claude-haiku-4-5": HAIKU_RATES,
-  "claude-haiku-4-5-20251001": HAIKU_RATES,
+  "claude-haiku-4-5": HAIKU_4_5_RATES,
+  "claude-haiku-4-5-20251001": HAIKU_4_5_RATES,
 };
 
-export const SONNET_MODEL = "claude-sonnet-4-6";
-/* Claude API id from the models overview. The alias `claude-haiku-4-5`
-   points at this snapshot. Haiku 4.5 is the current Haiku, and it is the
-   one that can call `web_search_20260318` (as a direct caller). */
-export const HAIKU_MODEL = "claude-haiku-4-5-20251001";
+/* Claude API ids from the models overview. Both are fixed ids with no
+   dated snapshot. Moved from claude-sonnet-4-6 and claude-haiku-4-5-20251001
+   on 2026-11-30: list price is 1/3 lower on Sonnet and 1/10 on Haiku. */
+export const SONNET_MODEL = "claude-sonnet-5-5";
+export const HAIKU_MODEL = "claude-haiku-5-5";
+
+/* Request fields that differ by model.
+
+   Haiku 5.5 and Sonnet 5.5 run adaptive thinking when `thinking` is unset,
+   where the 4.x models did not think at all. Thinking is billed as output
+   and counts toward max_tokens, so effort is set explicitly:
+   - Haiku 5.5 defaults to `medium`. Panels keep it; reformat and verify
+     calls pass `low`. Haiku 5.5 has no server-side refusal fallback.
+   - Sonnet 5.5 defaults to `high`; valuations runs at `medium`, the level
+     the migration guide suggests for multistep tool use. Its requests opt
+     into the server-side refusal fallback, which re-runs a declined request
+     on Sonnet 5 at the same price.
+   Older models get no extra fields: `effort` is a 400 on Haiku 4.5. */
+export const SERVER_FALLBACK_BETA = "server-side-fallback-2026-07-01";
+const EFFORT_MODELS = { "claude-haiku-5-5": "medium", "claude-sonnet-5-5": "medium" };
+const SERVER_FALLBACK_MODELS = new Set(["claude-sonnet-5-5"]);
+
+export const modelRequestFields = (model, { effort } = {}) => {
+  const fields = {};
+  const headers = {};
+  if (Object.prototype.hasOwnProperty.call(EFFORT_MODELS, model)) {
+    fields.output_config = { effort: effort || EFFORT_MODELS[model] };
+  }
+  if (SERVER_FALLBACK_MODELS.has(model)) {
+    fields.fallbacks = "default";
+    headers["anthropic-beta"] = SERVER_FALLBACK_BETA;
+  }
+  return { fields, headers };
+};
 
 export const WEB_SEARCH_USD_PER_REQUEST = 10 / 1000;
 
@@ -61,13 +120,15 @@ export const SERVER_TOOLS_INCLUDED_IN_TOKENS = {
    max_uses × max_tokens, not max_tokens once. */
 export const JOB_MAX_TOKENS = {
   /* Cited passages are short. 8000 was more output than the judgment reads,
-     and each search iteration can sample up to this cap. */
-  valuations: 4000,
-  models: 4000,
-  users: 4000,
-  share: 4000,
-  capital: 4000,
-  energy: 4000,
+     and each search iteration can sample up to this cap. 4000 held the
+     answer alone on the 4.x models; the 5.5 models think first, and that
+     thinking counts toward this cap, so 2000 more is left for it. */
+  valuations: 6000,
+  models: 6000,
+  users: 6000,
+  share: 6000,
+  capital: 6000,
+  energy: 6000,
 };
 
 const MTOK = 1_000_000;
@@ -222,6 +283,29 @@ export const normalizeAnthropicUsage = (data) => {
   };
 };
 
+/* All input a request sent, for the Haiku 5.5 rate-card threshold. */
+export const promptTokens = (normalized) => {
+  if (!normalized) return 0;
+  const cache = normalized.cacheWrite || {};
+  const written = Number.isFinite(Number(normalized.cacheCreationInputTokens))
+    ? Number(normalized.cacheCreationInputTokens)
+    : finiteOrZero(cache.ephemeral5m) + finiteOrZero(cache.ephemeral1h);
+  return finiteOrZero(normalized.inputTokens) + finiteOrZero(normalized.cacheReadInputTokens) + written;
+};
+
+/* The rate card a call is billed on. `longPromptCard` is set when the long
+   card applied, so the record says why the price jumped. */
+export const ratesForPrompt = (model, tokens) => {
+  const base = MODEL_PRICES[model];
+  if (!base) return null;
+  const { longPrompt, ...card } = base;
+  if (longPrompt && Number(tokens) > longPrompt.overTokens) {
+    const { overTokens, ...longCard } = longPrompt;
+    return { ...longCard, longPromptCard: overTokens };
+  }
+  return card;
+};
+
 const tokenUsd = (tokens, perMTok) => (Number(tokens) || 0) * perMTok / MTOK;
 
 /* Prices one call from the table above. `estimatedUsd` is only the lines
@@ -234,7 +318,7 @@ export const estimateCallCost = (record) => {
   const normalized = record.inputTokens === undefined && record.usage
     ? { ...record, ...normalizeAnthropicUsage({ usage: record.usage }) }
     : record;
-  const rates = MODEL_PRICES[normalized.model];
+  const rates = ratesForPrompt(normalized.model, promptTokens(normalized));
   const server = normalized.serverToolUse || {};
   const webSearchRequests = finiteOrZero(server.web_search_requests);
   const searchUsd = webSearchRequests * WEB_SEARCH_USD_PER_REQUEST;
@@ -245,6 +329,9 @@ export const estimateCallCost = (record) => {
   if (normalized.serviceTier && normalized.serviceTier !== "standard") {
     unpriced.push(`service_tier:${normalized.serviceTier}`);
     notes.push("Table is standard-tier list price.");
+  }
+  if (rates && rates.longPromptCard) {
+    notes.push(`Prompt over ${rates.longPromptCard} tokens (input + cache reads + cache writes): priced on the long-prompt rate card. A server-tool loop reports its iterations summed, so this can overstate a call whose single requests each stayed under.`);
   }
   if (normalized.cacheWrite && normalized.cacheWrite.assumed5m) {
     notes.push("cache_creation_input_tokens priced as a 5-minute cache write; the response had no 5m/1h split.");
@@ -433,7 +520,9 @@ export const nightlyCapCeiling = ({ includeShare = false, env = {} } = {}) => {
   let outputKnown = true;
   for (const id of jobs) {
     const model = modelForJob(id, env);
-    const rates = MODEL_PRICES[model];
+    /* A ceiling, so a model with a long-prompt card is priced on it. */
+    const base = MODEL_PRICES[model];
+    const rates = base && base.longPrompt ? base.longPrompt : base;
     const uses = SEARCH_MAX_USES[id];
     const maxTokens = JOB_MAX_TOKENS[id];
     const outputTokens = uses * maxTokens;
@@ -562,11 +651,13 @@ export const postAnthropicMessage = async ({
   attempt,
   continuation = 0,
   messages = null,
+  effort,
   signal,
   usageLog,
   now = Date.now,
 }) => {
   const started = now();
+  const shape = modelRequestFields(model, { effort });
   const wireMessages = Array.isArray(messages) && messages.length
     ? messages
     : [{ role: "user", content: prompt }];
@@ -621,12 +712,14 @@ export const postAnthropicMessage = async ({
         "Content-Type": "application/json",
         "x-api-key": apiKey,
         "anthropic-version": "2023-06-01",
+        ...shape.headers,
       },
       body: JSON.stringify({
         model,
         max_tokens: maxTokens,
         messages: wireMessages,
         ...(tool ? { tools: [tool] } : {}),
+        ...shape.fields,
       }),
     });
   } catch (e) {

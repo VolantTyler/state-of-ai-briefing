@@ -14,8 +14,11 @@ export const WEB_SEARCH_TOOL = "web_search_20260318";
    filtering is the default `allowed_callers` on `web_search_20260209` and
    later, and Haiku 4.5 does not support programmatic tool calling. Leaving
    the default on makes the API return a 400 that says to set `direct`.
-   The dated id is the snapshot; the alias is what an override often sends. */
+   The dated id is the snapshot; the alias is what an override often sends.
+   Haiku 5.5 is not on the docs' list of models with dynamic filtering, so
+   it is sent as a direct caller too. Direct works on every model. */
 export const DIRECT_WEB_SEARCH_MODELS = new Set([
+  "claude-haiku-5-5",
   "claude-haiku-4-5",
   "claude-haiku-4-5-20251001",
 ]);
