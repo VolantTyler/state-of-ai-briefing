@@ -15,8 +15,11 @@ concurrency:
   group: state-of-ai-news-scan
   cancel-in-progress: false
 
+# actions: write lets the built-in token dispatch refresh.yml for a
+# materiality-3 event (src/news-escalate.js). Data commits use the App token.
 permissions:
   contents: read
+  actions: write
 
 jobs:
   scan:
@@ -55,3 +58,5 @@ jobs:
           GITHUB_BRANCH: main
           NEWS_USER_AGENT: ${{ vars.NEWS_USER_AGENT }}
           NEWS_SCAN_MAX_USD: ${{ vars.NEWS_SCAN_MAX_USD }}
+          REFRESH_MONTHLY_MAX_USD: ${{ vars.REFRESH_MONTHLY_MAX_USD }}
+          DISPATCH_TOKEN: ${{ github.token }}

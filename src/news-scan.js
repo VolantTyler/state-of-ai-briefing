@@ -13,7 +13,9 @@ import { NEWS_SOURCES, DEFAULT_USER_AGENT, fetchSource } from "./news-sources.js
 import {
   mergeEvents, parseTriage, pruneSeen, selectForTriage, toEvents, triagePrompt,
 } from "./news-triage.js";
+import { dispatchRefresh, planEscalation } from "./news-escalate.js";
 import { extractJSON } from "./refresh-run.js";
+import { LEDGER_PATH, monthSpend, monthlyMaxUsd, recordSpend } from "./spend-ledger.js";
 import { HAIKU_MODEL, createUsageLog, postAnthropicMessage } from "./refresh-usage.js";
 
 export const EVENTS_PATH = "public/data/events.json";
@@ -116,6 +118,36 @@ export async function runNewsScan({
   const eventsChanged = events.length !== priorEvents.length
     || events.some((e, i) => !priorEvents[i] || priorEvents[i].id !== e.id);
   const usd = usageLog.estimatedUsd();
+
+  /* Escalation: materiality-3 events dispatch their panel's refresh. */
+  const ledger = await contents.readJson(LEDGER_PATH, { months: {} });
+  const ceilingUsd = monthlyMaxUsd(env);
+  const priorEscalations = ((stateDoc && stateDoc.escalations) || [])
+    .filter((h) => startedMs - Date.parse(h.at) < 7 * 86_400_000);
+  const plan = planEscalation({
+    events: incoming, history: priorEscalations, nowMs: startedMs,
+    monthUsd: monthSpend(ledger, startedMs) + usd, ceilingUsd,
+  });
+  const escalation = { jobs: [], skipped: plan.skipped, error: null };
+  if (plan.jobs.length) {
+    try {
+      await dispatchRefresh({ jobs: plan.jobs, context: plan.context, env, fetchImpl });
+      escalation.jobs = plan.jobs;
+      for (const job of plan.jobs) {
+        priorEscalations.push({ at: scannedAt, job, urls: plan.context[job].map((h) => h.url) });
+      }
+    } catch (error) {
+      escalation.error = String(error && error.message || error).slice(0, 300);
+    }
+  }
+  log(JSON.stringify({ event: "news_escalation", ...escalation }));
+  if (usd > 0) {
+    await recordSpend({
+      readFile: () => contents.read(LEDGER_PATH),
+      put: (text, sha) => contents.put(LEDGER_PATH, text, sha, `data: spend ledger ${scannedAt.slice(0, 10)} (news)`),
+      usd, atMs: startedMs, source: "news", log,
+    });
+  }
   const scan = {
     at: scannedAt,
     fetched: items.length,
@@ -125,6 +157,9 @@ export async function runNewsScan({
     estimatedUsd: usd,
     model: candidates.length && !triageError ? HAIKU_MODEL : null,
     error: triageError,
+    escalated: escalation.jobs,
+    escalationSkipped: escalation.skipped,
+    escalationError: escalation.error,
     sources: statuses,
   };
 
@@ -132,8 +167,8 @@ export async function runNewsScan({
     const doc = { updatedAt: scannedAt, events };
     await contents.write(EVENTS_PATH, JSON.stringify(doc, null, 2) + "\n", `data: news events ${scannedAt.slice(0, 16)}Z (+${incoming.length})`);
   }
-  await contents.write(STATE_PATH, JSON.stringify({ lastScan: scan, seen: nextSeen }, null, 1) + "\n", `data: news scan ${scannedAt.slice(0, 16)}Z`);
+  await contents.write(STATE_PATH, JSON.stringify({ lastScan: scan, escalations: priorEscalations, seen: nextSeen }, null, 1) + "\n", `data: news scan ${scannedAt.slice(0, 16)}Z`);
 
   log(JSON.stringify({ event: "news_scan", ...scan, sources: undefined }));
-  return { ok: !triageError, scan, events: incoming, eventsChanged };
+  return { ok: !triageError, scan, events: incoming, eventsChanged, escalated: escalation.jobs };
 }

@@ -136,6 +136,8 @@ const fakeContents = (files = {}) => {
     writes,
     readJson: async (path, fallback) => (files[path] ? JSON.parse(files[path]) : fallback),
     write: async (path, text) => { writes.push({ path, text }); files[path] = text; },
+    read: async (path) => ({ sha: files[path] ? "s" : null, text: files[path] || null }),
+    put: async (path, text) => { writes.push({ path, text }); files[path] = text; },
   };
 };
 

@@ -65,5 +65,7 @@ export const createContentsClient = ({ env = process.env, fetchImpl = fetch } = 
     write: (sha) => put(path, text, sha, message),
   });
 
-  return { read, readJson, write };
+  /* `put` writes against a sha the caller read itself, for read-modify-write
+     callers that must not overwrite a concurrent change (src/spend-ledger.js). */
+  return { read, readJson, write, put: (path, text, sha, message) => put(path, text, sha, message) };
 };
