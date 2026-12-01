@@ -1,4 +1,369 @@
 {
-  "updatedAt": null,
-  "events": []
+  "updatedAt": "2026-12-01T07:16:32.614Z",
+  "events": [
+    {
+      "id": "982309a3e4fe7829",
+      "title": "SpaceX Bloom Fuel Cells: 4.3 GW for Texas AI Site",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMU9NcUY4VlFzYjNCSnRYc3NQMnZtTjJiaVZVc01BVE12eGFJN09yWlRFRno4aS1fbkpNNUFnR0dVejQzYkRQRlVJV0dIQzRTUWVKdkJOc3pHeWd6MzZSVHBWbDJnQjJtYWJibmpvXzlzSTdBNWNsVDZnSlhTeGl0dzlxZzE4bGlYSHc?oc=5",
+      "outlet": "shattered.io",
+      "sources": [
+        {
+          "outlet": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMU9NcUY4VlFzYjNCSnRYc3NQMnZtTjJiaVZVc01BVE12eGFJN09yWlRFRno4aS1fbkpNNUFnR0dVejQzYkRQRlVJV0dIQzRTUWVKdkJOc3pHeWd6MzZSVHBWbDJnQjJtYWJibmpvXzlzSTdBNWNsVDZnSlhTeGl0dzlxZzE4bGlYSHc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-01T06:50:28.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "62a40247622815ee",
+      "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
+      "outlet": "Reuters",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-01T05:12:00.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "f068d9e6edc48f70",
+      "title": "SpaceX picks Bloom Energy fuel cells to power a 4.3-gigawatt AI data center in Texas",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaUnJwcjRIOVh6ZDdHRkZFcTJ1MU5fODBuYTMtOFhwa2pkd1pzd1NGSG9WRHl4ZUl5RDllVGhZLXBQVHE4bHVmSEVWUVEwZkdPYTJvdGhMVlhuX1Z2THR6ZnpvY3hNWGk2SVk4TmtWVVBIblVDTnc?oc=5",
+      "outlet": "Crypto Briefing",
+      "sources": [
+        {
+          "outlet": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaUnJwcjRIOVh6ZDdHRkZFcTJ1MU5fODBuYTMtOFhwa2pkd1pzd1NGSG9WRHl4ZUl5RDllVGhZLXBQVHE4bHVmSEVWUVEwZkdPYTJvdGhMVlhuX1Z2THR6ZnpvY3hNWGk2SVk4TmtWVVBIblVDTnc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-01T01:34:18.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "425cffd51b3790e1",
+      "title": "Moody's Warns: Six Major US Cloud Providers' AI Capex to Top $1 Trillion Next Year, Shifting Financing Risk to Banks",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KS25Uakk2cHlJNHhfd21jLWVnN0U3RmlmN2c2RUhzX3dxOG9lcEpGak91MmJqM2dLNFpLMFE4SGpJVEZTRlgzWXZKLVktMDkyU1VOcWlyQ3pQUHF6ckJSTy1XTlVlSzl2UWQ5Y2NNR3o5TnhOSVE?oc=5",
+      "outlet": "BigGo Finance",
+      "sources": [
+        {
+          "outlet": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KS25Uakk2cHlJNHhfd21jLWVnN0U3RmlmN2c2RUhzX3dxOG9lcEpGak91MmJqM2dLNFpLMFE4SGpJVEZTRlgzWXZKLVktMDkyU1VOcWlyQ3pQUHF6ckJSTy1XTlVlSzl2UWQ5Y2NNR3o5TnhOSVE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-01T01:05:00.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "32e9ae4be5703aa1",
+      "title": "Arizona AG seeks to delay SpaceX's $50 billion data center",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmFCTUoxZ1hycjBHV19sdDdtT2VFX2RWOEJDLUN4N19ZckNMWklTdzRkQnY5N01Sc0dlUjdxVlNCRTlwTTZ1ck9udU1EZDFVRDd3Y1BTZ19KR1pOcXVsRUtVU3hEaDYwOHFwaV91NkZqWmVfVDBQYUE2Z3IzSVdsQnR6TDg0UmpfNEhsUXZ4M29kR2vSAZgBQVVfeXFMTlZ1TmNKRzNBSlBHUE9wVGprQmxmT1FNVV9sSkZ4YlZwbzNZNU5FVERXM21FNTFueExObVZiQk9YNE16NmlUUTFXOE1RUS14b3JlU2EteHFHcXlxbzFYc2I0aWR4X3g0Z09RQy1hdjlMd3B1UDEzMHNFX2JrbU16ZFhJUVNEN2FaZW1hLUdMTnYyOUlyS0hmSE0?oc=5",
+      "outlet": "The Center Square",
+      "sources": [
+        {
+          "outlet": "The Center Square",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmFCTUoxZ1hycjBHV19sdDdtT2VFX2RWOEJDLUN4N19ZckNMWklTdzRkQnY5N01Sc0dlUjdxVlNCRTlwTTZ1ck9udU1EZDFVRDd3Y1BTZ19KR1pOcXVsRUtVU3hEaDYwOHFwaV91NkZqWmVfVDBQYUE2Z3IzSVdsQnR6TDg0UmpfNEhsUXZ4M29kR2vSAZgBQVVfeXFMTlZ1TmNKRzNBSlBHUE9wVGprQmxmT1FNVV9sSkZ4YlZwbzNZNU5FVERXM21FNTFueExObVZiQk9YNE16NmlUUTFXOE1RUS14b3JlU2EteHFHcXlxbzFYc2I0aWR4X3g0Z09RQy1hdjlMd3B1UDEzMHNFX2JrbU16ZFhJUVNEN2FaZW1hLUdMTnYyOUlyS0hmSE0?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T23:40:00.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "1ad6c93af7871293",
+      "title": "Donghae Data Center: $20.5bn Construction Targets Asia’s Largest Campus as Anthropic Talks Advance",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNamtvUl9yMkNsZDVHNTFfREJYMk4yLUpPVnJVSDJfX0FyREhhbGxwbW9tVUNzQUNtYkxhbTVjYnhJZi1wTkVXdjFtRDNfamwxQ1psbWVPV3NtdTJPd2I2Y3lJTFpmN002c0VPcjZJZXd5NVVvNENNT3BNODdXVFUzUE03NVd4N3F4OXNCTDdETDluak9WQ2RQdFo1REJncDFlQ2tKNWxiaHpwNzZ1bEpta0o5MlJTZGtrWFZ5aFFhc0N6M2lYQUU3ZjI2Wkh0UQ?oc=5",
+      "outlet": "Construction Review",
+      "sources": [
+        {
+          "outlet": "Construction Review",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNamtvUl9yMkNsZDVHNTFfREJYMk4yLUpPVnJVSDJfX0FyREhhbGxwbW9tVUNzQUNtYkxhbTVjYnhJZi1wTkVXdjFtRDNfamwxQ1psbWVPV3NtdTJPd2I2Y3lJTFpmN002c0VPcjZJZXd5NVVvNENNT3BNODdXVFUzUE03NVd4N3F4OXNCTDdETDluak9WQ2RQdFo1REJncDFlQ2tKNWxiaHpwNzZ1bEpta0o5MlJTZGtrWFZ5aFFhc0N6M2lYQUU3ZjI2Wkh0UQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T23:03:34.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "7305102d8154daa6",
+      "title": "Elon Musk’s mega data center in West Tennessee connects to TVA power grid",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnEwTDE0SEJPS0ZDTDhUMFNHQnh2M2pHb1hMdVNQUi1MbFlGZGVXQjgtUXhtV3lPWDNKX0d1bmxFSkJEekU3SmtqbXpVa19xR1BuMXE4U0NROW5MamJyX3lyWE9VUWJXejl1cFFtOWhGSzdzWkFQakhxR2VfSTNqV0xJQ1dJLVV0bktVdkRPb3ZoalRLQmVkS2czRVBhajZN?oc=5",
+      "outlet": "WSMV",
+      "sources": [
+        {
+          "outlet": "WSMV",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnEwTDE0SEJPS0ZDTDhUMFNHQnh2M2pHb1hMdVNQUi1MbFlGZGVXQjgtUXhtV3lPWDNKX0d1bmxFSkJEekU3SmtqbXpVa19xR1BuMXE4U0NROW5MamJyX3lyWE9VUWJXejl1cFFtOWhGSzdzWkFQakhxR2VfSTNqV0xJQ1dJLVV0bktVdkRPb3ZoalRLQmVkS2czRVBhajZN?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T18:31:00.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 3
+    },
+    {
+      "id": "a715166f141f6d5f",
+      "title": "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWZ0Yk9pYVkwcEtkdmluR3E4NTZqWlE1Y0RoQ21fUWdxSnhaeHNMbFViNlozY1hJVjBsbDR3NFdXSGhRYXJOQUlHbmVxM0RyQ3dZd19UT2JTb2xTSDZ5ckFHNzRUZWJqZm9Bb1R2WnVYTVU1UFlQVk5KWjhGVDdSWEItblZ5LU03NmFka0RoUHBMYXPSAZgBQVVfeXFMT3NxQTZXeHpwNUVnbUdGdFN6am9zTGE5U0dXb1pIUmRvZ1gxclFEbGkybVZsS1F5djZTbXFUTEl0bEhVOEdKUld4cWFNLTNYSEE5dFlvdkJOU2R0X3BpbXRxRjl3aEFqYVltQmpib0hXUTExSG13RGc2WFlZb29KaEluR3F1eVJFWFlTM0FfQUotVDVORU1tcU0?oc=5",
+      "outlet": "Fox Business",
+      "sources": [
+        {
+          "outlet": "Fox Business",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWZ0Yk9pYVkwcEtkdmluR3E4NTZqWlE1Y0RoQ21fUWdxSnhaeHNMbFViNlozY1hJVjBsbDR3NFdXSGhRYXJOQUlHbmVxM0RyQ3dZd19UT2JTb2xTSDZ5ckFHNzRUZWJqZm9Bb1R2WnVYTVU1UFlQVk5KWjhGVDdSWEItblZ5LU03NmFka0RoUHBMYXPSAZgBQVVfeXFMT3NxQTZXeHpwNUVnbUdGdFN6am9zTGE5U0dXb1pIUmRvZ1gxclFEbGkybVZsS1F5djZTbXFUTEl0bEhVOEdKUld4cWFNLTNYSEE5dFlvdkJOU2R0X3BpbXRxRjl3aEFqYVltQmpib0hXUTExSG13RGc2WFlZb29KaEluR3F1eVJFWFlTM0FfQUotVDVORU1tcU0?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T18:01:00.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "markets",
+      "materiality": 2
+    },
+    {
+      "id": "39a86e72edfc88d0",
+      "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "outlet": "NVIDIA Newsroom",
+      "sources": [
+        {
+          "outlet": "NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout"
+        }
+      ],
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "7c4af85e5130b282",
+      "title": "Core Scientific closes $1 billion+ credit agreement",
+      "url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+      "outlet": "Datacenter Dynamics",
+      "sources": [
+        {
+          "outlet": "Datacenter Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/"
+        }
+      ],
+      "publishedAt": "2026-11-30T16:38:29.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "bed6adc593b156df",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "outlet": "TechCrunch AI",
+      "sources": [
+        {
+          "outlet": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        }
+      ],
+      "publishedAt": "2026-11-30T16:15:45.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "53dff0125dc4e16d",
+      "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
+      "outlet": "Reuters",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T15:01:00.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "a37e6857c334759e",
+      "title": "Keppel Breaks Ground on Its First South Korean AI Data Center",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXNYZlV2cEdCa04zQS1HQVdtMkQwdkRRamZMVUl6dmItN1J5SWtsRE1SQ3c4OS02bXJya3NZRFdBekxZanJPSGM4cm9XOVBkbGRVQXZKVFBZOEFPZUs0UVJlVVpDQlIweXNZR3MwSlg5Yk94T3NxRk1jYkoxREVTOFZJc0JBNFJjcjdB?oc=5",
+      "outlet": "Unite.AI",
+      "sources": [
+        {
+          "outlet": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXNYZlV2cEdCa04zQS1HQVdtMkQwdkRRamZMVUl6dmItN1J5SWtsRE1SQ3c4OS02bXJya3NZRFdBekxZanJPSGM4cm9XOVBkbGRVQXZKVFBZOEFPZUs0UVJlVVpDQlIweXNZR3MwSlg5Yk94T3NxRk1jYkoxREVTOFZJc0JBNFJjcjdB?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T13:27:04.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "73683a1cf3a38958",
+      "title": "Iron Mountain breaks ground on second data center at Chennai campus, India",
+      "url": "https://www.datacenterdynamics.com/en/news/iron-mountain-breaks-ground-on-second-data-center-at-chennai-campus-india/",
+      "outlet": "Datacenter Dynamics",
+      "sources": [
+        {
+          "outlet": "Datacenter Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/iron-mountain-breaks-ground-on-second-data-center-at-chennai-campus-india/"
+        },
+        {
+          "outlet": "Data Center Dynamics",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZXRESDZoSXpiYjRjZ2tjQTYwREdBQW9vcUlSNmFJUDVaN3I2U2t2bE9hVDRWZW1kRUxIY0wtdHNTbGdJeFdaYXBtOWNETy1WUGpPUXZXQkpzUjZOQ0hjUmhKY1lxY3JfNldnU0J6ZHpqS1pSM2V3UFNfOUY1WkE2SVRTdUJSUDd3LWU3STRDMGlncGhBQ2UzMmh6VXBQSllRcWhpel8xWUpucndvVFNDZERwX2Vjc3RP?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T12:58:38.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "ab7c369096c89939",
+      "title": "Keppel breaks ground on 60MW data center outside Seoul, South Korea",
+      "url": "https://www.datacenterdynamics.com/en/news/keppel-breaks-ground-on-60mw-data-center-outside-seoul-south-korea/",
+      "outlet": "Datacenter Dynamics",
+      "sources": [
+        {
+          "outlet": "Datacenter Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/keppel-breaks-ground-on-60mw-data-center-outside-seoul-south-korea/"
+        },
+        {
+          "outlet": "Data Center Dynamics",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeDFIQk9IRV9tOFQwVHFGVTJhTWM3ekJwMF90MlNkdldjNjlLZFZtMlFqMm1xUEVLQWJZeEtpMTJzXzVNN2ZxZkY5cDl3Z0RTRGllaGFqTXd2MURLRXJmYlRiUmhrblFFVFBQSTNSUjVGaENhTDhTQ0hud0d3TUJPTUhxUUs4UDVwdllMM3YyTkh4b2RoQVAtR3cxVThDRkZIMkctUl9mQm52SEhjZE1F?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T12:56:45.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "e8cbe3134bcfb43d",
+      "title": "JPMorgan Sees Meta’s 2027 Capex Hitting $255 Billion, Up 78%. That’s a Big Problem for Its Free Cash Flow",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbWRSMnB0RlhoeTZmdzlVM2t3OGY3WXAtWFJvX21GdnJicXdocVNRNkpBVEZkQ2VzSUEzcWhic2pjc2c3MlNWel9QeWRYR3k5bUJaWjhOVVFBcEpTX0s1ZHhJNU43S0k2bFN2c05qbldtcFYtbWFLdWwtVEgwYUV2WVFuNXpvLVN4MDNfaHNzUlJFbF9BTFg0aUNuZlhucVktS2xBaEphSmdJelBQbGhCWndmWUpXUFVCN3h2eWYzYlpaOW8?oc=5",
+      "outlet": "TIKR.com",
+      "sources": [
+        {
+          "outlet": "TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbWRSMnB0RlhoeTZmdzlVM2t3OGY3WXAtWFJvX21GdnJicXdocVNRNkpBVEZkQ2VzSUEzcWhic2pjc2c3MlNWel9QeWRYR3k5bUJaWjhOVVFBcEpTX0s1ZHhJNU43S0k2bFN2c05qbldtcFYtbWFLdWwtVEgwYUV2WVFuNXpvLVN4MDNfaHNzUlJFbF9BTFg0aUNuZlhucVktS2xBaEphSmdJelBQbGhCWndmWUpXUFVCN3h2eWYzYlpaOW8?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T12:56:15.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "0809556afd1e7c9d",
+      "title": "Korea AI Data Center Breaks Ground Beside Coal Plant That Grid Limits Leave Underused",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGtPRVB0Y1lMTmRLRi1YYTdpaVRreE9vbVZTVVhsaUk5Q2hCSkNDUFMwUXViMkZrNVVfNWZ2LWRVU2ZVaERxTWJnWFJyaXQ0Ym9DM0drc3A0RUNHbHNKY3l4QWZnNkNZcU8taEtkZ1BvU2N4TzZFZ211anZRSTdlY0pMYXIzamUyRnc0VTFJbXAxUGVjNHJCY2JpcWVNTHFqT09WdXJEd3ppbTFCdVhHMFZSTmR6d0VUVXBLcjFVZGxWU2FhV2lrZjhtbWlKb1JKd20zbzJXaw?oc=5",
+      "outlet": "Tech Times",
+      "sources": [
+        {
+          "outlet": "Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGtPRVB0Y1lMTmRLRi1YYTdpaVRreE9vbVZTVVhsaUk5Q2hCSkNDUFMwUXViMkZrNVVfNWZ2LWRVU2ZVaERxTWJnWFJyaXQ0Ym9DM0drc3A0RUNHbHNKY3l4QWZnNkNZcU8taEtkZ1BvU2N4TzZFZ211anZRSTdlY0pMYXIzamUyRnc0VTFJbXAxUGVjNHJCY2JpcWVNTHFqT09WdXJEd3ppbTFCdVhHMFZSTmR6d0VUVXBLcjFVZGxWU2FhV2lrZjhtbWlKb1JKd20zbzJXaw?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T11:08:32.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "0e2fa4d9a0f13185",
+      "title": "Anthropic in talks to anchor GS Group’s 2.4 GW AI data center in South Korea",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51cUctaFg2M0NXV1FlZnQwd01tOEpfMjdQQ2xPNWN4dFNDMy10cm9PV004UVZuQkNkOVZySkhEaHpVMkdqRXliRWZNRGlqOVVjVVB6UC1FTzBjdENqaWQyTy00T1lEc2JKS01FVmhDWTBuUVExZ1E?oc=5",
+      "outlet": "Crypto Briefing",
+      "sources": [
+        {
+          "outlet": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51cUctaFg2M0NXV1FlZnQwd01tOEpfMjdQQ2xPNWN4dFNDMy10cm9PV004UVZuQkNkOVZySkhEaHpVMkdqRXliRWZNRGlqOVVjVVB6UC1FTzBjdENqaWQyTy00T1lEc2JKS01FVmhDWTBuUVExZ1E?oc=5"
+        },
+        {
+          "outlet": "TheEnergyMag",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVm1tVWJNLWowblhfS2RRTmdyU28yVkFvTnYwMkV3RlcxTmdLU3JKN1U1QmtxTjZhYlZ0bVNwS3pnWEM3WGkwQmdWamlMQVBHQUxhcG9KemptcHdtcFl6Qm9zWmF1WEdYMWU0d1hnSUlCUk11Wk5USG16eWVpYUlqOW5jOFI4cjZS?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-30T09:41:13.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "455bbb0295a6980f",
+      "title": "GS Group Breaks Ground on 1.2 GW Donghae AI Data Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPallIbWV4Z2VReEVmdWJwN1pSM25FV2o5OU9BaFZIbkdCZlB2Mi00b3JjalYxZ1JPWk8tMU9XQnJkVTN4R0wxSGRUbjdvYTV4UFVOUWtiallqR1FxTGtfTFFSUVpUNGdrc0ZuR2gyekZRaTRkaVAzUEF6TnVUR3hoM3U0ZFJpYzJuR2c?oc=5",
+      "outlet": "shattered.io",
+      "sources": [
+        {
+          "outlet": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPallIbWV4Z2VReEVmdWJwN1pSM25FV2o5OU9BaFZIbkdCZlB2Mi00b3JjalYxZ1JPWk8tMU9XQnJkVTN4R0wxSGRUbjdvYTV4UFVOUWtiallqR1FxTGtfTFFSUVpUNGdrc0ZuR2gyekZRaTRkaVAzUEF6TnVUR3hoM3U0ZFJpYzJuR2c?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-29T19:00:27.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "933cf41e4d489cb6",
+      "title": "Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15%",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3ZBWnNicHhiTHRWNWRqdGlvU1dvaTh5WldIZE1DcmN5SHc3TVRDLS0xaE8tOWlRMHJBeHhhbl9IMTRaSW55RWtjYlBuaUJGTENzQlUxdWg4OWVRZ0w2SlRqOEJQbFkxZkZpYWJyWnUwUDhaenBxakxnYWt4U0dsdmF5eVpVeXp4N21oTlBNLVk5QXphOFF0RFRQQk1KUVo2bjVJSXJhSTIwNHdWdnJYVVByVl95cGpiUHA0cUE4b25ZaGFSaVUxUFQ5WnNaSUtE?oc=5",
+      "outlet": "TradingKey",
+      "sources": [
+        {
+          "outlet": "TradingKey",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3ZBWnNicHhiTHRWNWRqdGlvU1dvaTh5WldIZE1DcmN5SHc3TVRDLS0xaE8tOWlRMHJBeHhhbl9IMTRaSW55RWtjYlBuaUJGTENzQlUxdWg4OWVRZ0w2SlRqOEJQbFkxZkZpYWJyWnUwUDhaenBxakxnYWt4U0dsdmF5eVpVeXp4N21oTlBNLVk5QXphOFF0RFRQQk1KUVo2bjVJSXJhSTIwNHdWdnJYVVByVl95cGpiUHA0cUE4b25ZaGFSaVUxUFQ5WnNaSUtE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-11-29T15:31:42.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "markets",
+      "materiality": 3
+    },
+    {
+      "id": "94305b427e5aac0a",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "outlet": "TechCrunch AI",
+      "sources": [
+        {
+          "outlet": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+        }
+      ],
+      "publishedAt": "2026-11-26T20:03:54.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "4faa980a30277cf4",
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "outlet": "NVIDIA Newsroom",
+      "sources": [
+        {
+          "outlet": "NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+        }
+      ],
+      "publishedAt": "2026-11-17T21:20:00.000Z",
+      "seenAt": "2026-12-01T07:16:32.614Z",
+      "panel": "markets",
+      "materiality": 3
+    }
+  ]
 }
