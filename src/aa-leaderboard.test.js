@@ -100,3 +100,30 @@ test("a leaderboard fetch reads both public pages and does not invent a short bo
   });
   await assert.rejects(fetchAaLeaderboard(shortFetch), /too few rows: 2/);
 });
+
+test("parses the Nov 2026 shape: id first, slug nested under release", () => {
+  const m = (id, slug, name, lab, score, extra = {}) => ({
+    id, release: { slug, name }, name, modelCreatorName: lab, deprecated: false,
+    intelligenceIndex: score, scores: { critpt: 0.1 }, ...extra,
+  });
+  const models = [
+    m("a1", "claude-fable-5-2", "Claude Fable 5.2 (Max, Default Fallback)", "Anthropic", 64.8),
+    m("a2", "claude-fable-5-2", "Claude Fable 5.2 (Xhigh, Default Fallback)", "Anthropic", 62),
+    m("b1", "gpt-6-2-astra", "GPT-6.2 Astra (Max)", "OpenAI", 62.2),
+    m("c1", "gemini-4-neon", "Gemini 4 Neon (Xhigh)", "Google", 61.5),
+    m("c2", "gemini-4-carbon", "Gemini 4 Carbon (High)", "Google", 60.1),
+    m("d1", "claude-opus-5-5", "Claude Opus 5.5 (Max, Default Fallback)", "Anthropic", 59.1),
+    m("e1", "gpt-6-2-sol", "GPT-6.2 Sol (Max)", "OpenAI", 57.3),
+    m("f1", "tencent-hy4", "Tencent Hy4", "Tencent", 34.6),
+    m("g1", "jt-35b-flash", "JT-35B-Flash", "China Mobile", null),
+  ];
+  const payload = `44:["$","div",null,{"initialModels":${JSON.stringify(models)}}]`;
+  const html = `<script>self.__next_f.push([1,${JSON.stringify(payload)}])</script>`;
+  const rows = parseLeaderboardModels(html);
+  assert.deepEqual(rows.map((r) => r.model).slice(0, 6), [
+    "Claude Fable 5.2 (Max, Default Fallback)", "GPT-6.2 Astra (Max)", "Gemini 4 Neon (Xhigh)",
+    "Gemini 4 Carbon (High)", "Claude Opus 5.5 (Max, Default Fallback)", "GPT-6.2 Sol (Max)",
+  ]);
+  assert.equal(rows.find((r) => r.lab === "Tencent").cn, true);
+  assert.ok(rows.length >= MIN_AA_ROWS);
+});

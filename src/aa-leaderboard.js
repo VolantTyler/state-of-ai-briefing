@@ -26,6 +26,8 @@ export const AA_TOP_FAMILIES = 8;
    Institute of Foundation Models is Abu Dhabi, not this set. */
 const CHINESE_LABS = new Set([
   "alibaba",
+  "bytedance",
+  "tencent",
   "deepseek",
   "kimi",
   "minimax",
@@ -135,19 +137,27 @@ const labOf = (obj) => {
 export const parseLeaderboardModels = (html) => {
   const text = decodeLeaderboardText(html);
   const bySlug = new Map();
-  const needle = "{\"slug\":";
-  let from = 0;
-  while (from < text.length) {
-    const start = text.indexOf(needle, from);
-    if (start < 0) break;
-    from = start + needle.length;
+  /* Until mid-Nov 2026 each model object opened with `"slug"`. AA now opens
+     it with `"id"` and nests the slug under `release`, so a `{"slug":`
+     search lands on `{"slug":…,"name":…}` with no score or creator and every
+     row was skipped (0 rows → Haiku fallback since 2026-11-14). Scan both. */
+  const starts = [];
+  for (const needle of ["{\"slug\":", "{\"id\":"]) {
+    let at = text.indexOf(needle);
+    while (at >= 0) { starts.push(at); at = text.indexOf(needle, at + needle.length); }
+  }
+  starts.sort((a, b) => a - b);
+  for (const start of starts) {
     const blob = extractJsonObject(text, start);
     if (!blob) continue;
     let obj;
     try { obj = JSON.parse(blob); } catch (e) { continue; }
     const score = Number(obj.intelligenceIndex);
     const name = typeof obj.name === "string" ? obj.name.trim() : "";
-    const slug = typeof obj.slug === "string" ? obj.slug.trim() : "";
+    const rawSlug = typeof obj.slug === "string" ? obj.slug
+      : obj.release && typeof obj.release.slug === "string" ? `${obj.release.slug}#${obj.id || name}`
+      : typeof obj.id === "string" ? obj.id : "";
+    const slug = rawSlug.trim();
     const lab = labOf(obj);
     if (!slug || !name || !lab || !(score > 0)) continue;
     if (obj.intelligenceIndexIsEstimated || obj.deprecated) continue;
