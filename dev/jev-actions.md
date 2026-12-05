@@ -38,60 +38,79 @@ Code flags the chosen amount when its snippet shows a round size beside a higher
 
 ## Latest run
 
-Ran 2026-12-04T08:09:42.288Z.
+Ran 2026-12-05T02:40:32.589Z.
 
 Cited passages: 9.
 
 ### Anthropic
 
-Kept $1270B. No cited amount named this company, so Jev was not asked.
+Flagged $1500B. Choice selected c2. The figure moved. A second source checks it before it is published.
+
+Model jev-1.14.0. 948 input tokens, 78 output tokens.
+
+Candidates code found:
+
+- `c1` $107 billion → 107 billion USD · Noul 0.15 · https://cryptobriefing.com/anthropic-ipo-reshapes-ai-race-openai-google/
+  Anthropic's record IPO raised about $107 billion at a **roughly $1.5 trillion valuation**, raising the stakes for OpenAI and Google in AI.
+- `c2` $1.5 trillion → 1500 billion USD · Noul 0.68 · https://cryptobriefing.com/anthropic-ipo-reshapes-ai-race-openai-google/
+  Anthropic's record IPO raised about $107 billion at a **roughly $1.5 trillion valuation**, raising the stakes for OpenAI and Google in AI.
+
+Choice: c2 (confidence 0.49). Probabilities: c2 0.66, none 0.31, c1 0.03.
 
 ### OpenAI
 
-Wrote $852B. Choice selected c2, so code copied the amount the regex had parsed.
+Kept $852B. Choice selected none, so code did not copy an amount.
 
-Model jev-1.14.0. 937 input tokens, 78 output tokens.
+Model jev-1.14.0. 1494 input tokens, 129 output tokens.
 
 Candidates code found:
 
-- `c1` $122B → 122 billion USD · Noul 0.06 · https://newmarketpitch.com/blogs/news/frontier-ai-labs-openai-worth
-  OpenAI announced on March 31, 2026, that it closed a $122B round at an $852B post-money valuation.
-- `c2` $852B → 852 billion USD · Noul 0.94 · https://newmarketpitch.com/blogs/news/frontier-ai-labs-openai-worth
-  OpenAI announced on March 31, 2026, that it closed a $122B round at an $852B post-money valuation.
+- `c1` $107 billion → 107 billion USD · Noul 0.02 · https://cryptobriefing.com/anthropic-ipo-reshapes-ai-race-openai-google/
+  Anthropic's record IPO raised about $107 billion at a **roughly $1.5 trillion valuation**, raising the stakes for OpenAI and Google in AI.
+- `c2` $1.5 trillion → 1500 billion USD · Noul 0.03 · https://cryptobriefing.com/anthropic-ipo-reshapes-ai-race-openai-google/
+  Anthropic's record IPO raised about $107 billion at a **roughly $1.5 trillion valuation**, raising the stakes for OpenAI and Google in AI.
+- `c3` $20 billion → 20 billion USD · Noul 0.08 · https://www.archynewsy.com/anthropic-ipo-rewrites-ai-valuation-benchmark-openai-struggles/
+  - OpenAI cut its fundraising target to $20 billion at a $1.25 trillion valuation after weak demand.
+- `c4` $1.25 trillion → 1250 billion USD · Noul 0.22 · https://www.archynewsy.com/anthropic-ipo-rewrites-ai-valuation-benchmark-openai-struggles/
+  - OpenAI cut its fundraising target to $20 billion at a $1.25 trillion valuation after weak demand.
 
-Choice: c2 (confidence 0.97). Probabilities: c2 0.98, none 0.02, c1 0.00.
+Choice: none (confidence 0.50). Probabilities: none 0.60, c4 0.38, c3 0.02, c1 0.00, c2 0.00.
 
 ### xAI
 
-Wrote $250B. Choice selected c1, so code copied the amount the regex had parsed.
+Kept $250B. Choice selected none, so code did not copy an amount.
 
-Model jev-1.14.0. 652 input tokens, 52 output tokens.
+Model jev-1.14.0. 1006 input tokens, 77 output tokens.
 
 Candidates code found:
 
-- `c1` $250 billion → 250 billion USD · Noul 0.36 · https://www.sentisight.ai/xai-vs-openai-vs-anthropic-who-wins/
-  xAI, valued at $250 billion when SpaceX acquired it, generates only about $500 million in standalone AI revenue but moves faster than any rival.
+- `c1` $2 billion → 2 billion USD · Noul 0.04 · https://www.bearbull.io/blog/Deep-Dive/AI-IPO-Race-2026
+  ## xAI / SpaceX - The Musk gambit xAI's ~$500 million in 2025 revenue (projected to reach >$2 billion in 2026) cannot sustain a $250 billion valuatio...
+- `c2` $250 billion → 250 billion USD · Noul 0.26 · https://www.bearbull.io/blog/Deep-Dive/AI-IPO-Race-2026
+  ## xAI / SpaceX - The Musk gambit xAI's ~$500 million in 2025 revenue (projected to reach >$2 billion in 2026) cannot sustain a $250 billion valuatio...
 
-Choice: c1 (confidence 0.18). Probabilities: c1 0.59, none 0.41.
+Choice: none (confidence 0.55). Probabilities: none 0.70, c2 0.24, c1 0.06.
 
 ### Databricks
 
 Kept $190B. Choice selected none, so code did not copy an amount.
 
-Model jev-1.14.0. 651 input tokens, 51 output tokens.
+Model jev-1.14.0. 989 input tokens, 77 output tokens.
 
 Candidates code found:
 
-- `c1` $232 billion → 232 billion USD · Noul 0.04 · https://news.sulat.com/2026/12/03/databricks-funding-round/
-  Databricks is in talks for a new round at a US$232 billion valuation, not counting the money raised, Bloomberg reports, citing people familiar with th...
+- `c1` $232 Billion → 232 billion USD · Noul 0.02 · https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding
+  # Databricks in Talks for $232 Billion Value With New Funding Databricks Inc. is in talks for a fresh round of funding at a $232 billion valuation, no...
+- `c2` $232 billion → 232 billion USD · Noul 0.02 · https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding
+  # Databricks in Talks for $232 Billion Value With New Funding Databricks Inc. is in talks for a fresh round of funding at a $232 billion valuation, no...
 
-Choice: none (confidence 0.98). Probabilities: none 0.99, c1 0.01.
+Choice: none (confidence 1.00). Probabilities: none 1.00, c1 0.00, c2 0.00.
 
 ### DeepSeek
 
-Flagged $71B. Choice selected c3. The figure moved. A second source checks it before it is published.
+Wrote $71B. Choice selected c3, so code copied the amount the regex had parsed.
 
-Model jev-1.14.0. 1289 input tokens, 104 output tokens.
+Model jev-1.14.0. 1903 input tokens, 156 output tokens.
 
 Candidates code found:
 
@@ -101,8 +120,33 @@ Candidates code found:
   At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
 - `c3` $71 billion → 71 billion USD · Noul 0.47 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
   At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
+- `c4` $71 billion → 71 billion USD · Noul 0.17 · https://valueaddvc.com/blog/deepseek-1-5b-raise-71b-valuation-and-the-2027-ipo-plan-explained
+  At a targeted $71 billion, DeepSeek would rank alongside Zhipu AI, which trades in Hong Kong at a market cap of roughly $70-80 billion, and well ahead...
+- `c5` 80 billion → 80 billion USD · Noul 0.03 · https://valueaddvc.com/blog/deepseek-1-5b-raise-71b-valuation-and-the-2027-ipo-plan-explained
+  At a targeted $71 billion, DeepSeek would rank alongside Zhipu AI, which trades in Hong Kong at a market cap of roughly $70-80 billion, and well ahead...
 
-Choice: c3 (confidence 0.73). Probabilities: c3 0.80, none 0.20, c1 0.00, c2 0.00.
+Choice: c3 (confidence 0.47). Probabilities: c3 0.56, none 0.40, c4 0.04, c1 0.00, c2 0.00, c5 0.00.
+
+### Z.ai (Zhipu)
+
+Flagged $67B. Choice selected c1. The figure moved. A second source checks it before it is published.
+
+Model jev-1.14.0. 1907 input tokens, 156 output tokens.
+
+Candidates code found:
+
+- `c1` $67 billion → 67 billion USD · Noul 0.91 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
+  At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
+- `c2` $15 billion → 15 billion USD · Noul 0.04 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
+  At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
+- `c3` $71 billion → 71 billion USD · Noul 0.05 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
+  At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
+- `c4` $71 billion → 71 billion USD · Noul 0.63 · https://valueaddvc.com/blog/deepseek-1-5b-raise-71b-valuation-and-the-2027-ipo-plan-explained
+  At a targeted $71 billion, DeepSeek would rank alongside Zhipu AI, which trades in Hong Kong at a market cap of roughly $70-80 billion, and well ahead...
+- `c5` 80 billion → 80 billion USD · Noul 0.73 · https://valueaddvc.com/blog/deepseek-1-5b-raise-71b-valuation-and-the-2027-ipo-plan-explained
+  At a targeted $71 billion, DeepSeek would rank alongside Zhipu AI, which trades in Hong Kong at a market cap of roughly $70-80 billion, and well ahead...
+
+Choice: c1 (confidence 0.78). Probabilities: c1 0.82, c5 0.13, c4 0.03, none 0.02, c2 0.00, c3 0.00.
 
 ### Anduril
 
@@ -112,33 +156,12 @@ Model jev-1.14.0. 982 input tokens, 78 output tokens.
 
 Candidates code found:
 
-- `c1` $61 billion → 61 billion USD · Noul 0.94 · https://www.bloomberg.com/news/articles/2026-05-13/anduril-valued-at-61-billion-in-round-led-by-thrive-andreessen
+- `c1` $61 billion → 61 billion USD · Noul 0.95 · https://www.bloomberg.com/news/articles/2026-05-13/anduril-valued-at-61-billion-in-round-led-by-thrive-andreessen
   Anduril Industries Inc. **doubled its valuation to $61 billion in a fresh $5 billion funding round** led by Thrive Capital and Andreessen Horowitz, a ...
-- `c2` $5 billion → 5 billion USD · Noul 0.05 · https://www.bloomberg.com/news/articles/2026-05-13/anduril-valued-at-61-billion-in-round-led-by-thrive-andreessen
+- `c2` $5 billion → 5 billion USD · Noul 0.06 · https://www.bloomberg.com/news/articles/2026-05-13/anduril-valued-at-61-billion-in-round-led-by-thrive-andreessen
   Anduril Industries Inc. **doubled its valuation to $61 billion in a fresh $5 billion funding round** led by Thrive Capital and Andreessen Horowitz, a ...
 
-Choice: c1 (confidence 0.98). Probabilities: c1 0.99, none 0.01, c2 0.00.
-
-### Z.ai (Zhipu)
-
-Flagged $70.7B. Choice selected c2. The figure moved. A second source checks it before it is published.
-
-Model jev-1.14.0. 1936 input tokens, 156 output tokens.
-
-Candidates code found:
-
-- `c1` $554.6 billion → 554.6 billion USD · Noul 0.81 · https://finance.biggo.com/news/eee8707e-bad2-4464-a5fd-ed89557ae3a9
-  As of press time, **Zhipu AI's market cap stands at HK$554.6 billion (approximately $70.7 billion), while MiniMax's Hong Kong-listed market cap is HK$...
-- `c2` $70.7 billion → 70.7 billion USD · Noul 0.89 · https://finance.biggo.com/news/eee8707e-bad2-4464-a5fd-ed89557ae3a9
-  As of press time, **Zhipu AI's market cap stands at HK$554.6 billion (approximately $70.7 billion), while MiniMax's Hong Kong-listed market cap is HK$...
-- `c3` $67 billion → 67 billion USD · Noul 0.88 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
-  At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
-- `c4` $15 billion → 15 billion USD · Noul 0.04 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
-  At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
-- `c5` $71 billion → 71 billion USD · Noul 0.07 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
-  At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
-
-Choice: c2 (confidence 0.66). Probabilities: c2 0.72, c3 0.14, none 0.08, c1 0.06, c4 0.00, c5 0.00.
+Choice: c1 (confidence 0.97). Probabilities: c1 0.98, none 0.01, c2 0.01.
 
 ### Moonshot AI
 
@@ -148,7 +171,7 @@ Model jev-1.14.0. 1901 input tokens, 156 output tokens.
 
 Candidates code found:
 
-- `c1` $67 billion → 67 billion USD · Noul 0.05 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
+- `c1` $67 billion → 67 billion USD · Noul 0.06 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
   At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
 - `c2` $15 billion → 15 billion USD · Noul 0.03 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
   At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
@@ -156,31 +179,25 @@ Candidates code found:
   At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
 - `c4` $50 billion → 50 billion USD · Noul 0.75 · https://www.trendingtopics.eu/deepseek-moonshot-ai-ipo/
   ## Moonshot AI: Hong Kong in the First Quarter of 2027 Moonshot AI was valued at nearly $50 billion (about 42.7 billion euros) in its latest funding r...
-- `c5` 42.7 billion → 42.7 billion USD · Noul 0.61 · https://www.trendingtopics.eu/deepseek-moonshot-ai-ipo/
+- `c5` 42.7 billion → 42.7 billion USD · Noul 0.51 · https://www.trendingtopics.eu/deepseek-moonshot-ai-ipo/
   ## Moonshot AI: Hong Kong in the First Quarter of 2027 Moonshot AI was valued at nearly $50 billion (about 42.7 billion euros) in its latest funding r...
 
 Choice: c4 (confidence 0.95). Probabilities: c4 0.96, none 0.02, c5 0.02, c1 0.00, c2 0.00, c3 0.00.
 
 ### MiniMax
 
-Flagged $16B. Choice selected c6. The figure fell to half or less of the stored mark. The previous mark stays; a second source does not publish this drop.
+Flagged $15B. Choice selected c2. The figure fell to half or less of the stored mark. The previous mark stays; a second source does not publish this drop.
 
-Model jev-1.14.0. 2276 input tokens, 182 output tokens.
+Model jev-1.14.0. 1288 input tokens, 104 output tokens.
 
 Candidates code found:
 
-- `c1` $554.6 billion → 554.6 billion USD · Noul 0.20 · https://finance.biggo.com/news/eee8707e-bad2-4464-a5fd-ed89557ae3a9
-  As of press time, **Zhipu AI's market cap stands at HK$554.6 billion (approximately $70.7 billion), while MiniMax's Hong Kong-listed market cap is HK$...
-- `c2` $70.7 billion → 70.7 billion USD · Noul 0.10 · https://finance.biggo.com/news/eee8707e-bad2-4464-a5fd-ed89557ae3a9
-  As of press time, **Zhipu AI's market cap stands at HK$554.6 billion (approximately $70.7 billion), while MiniMax's Hong Kong-listed market cap is HK$...
-- `c3` $67 billion → 67 billion USD · Noul 0.65 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
+- `c1` $67 billion → 67 billion USD · Noul 0.04 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
   At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
-- `c4` $15 billion → 15 billion USD · Noul 0.88 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
+- `c2` $15 billion → 15 billion USD · Noul 0.65 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
   At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
-- `c5` $71 billion → 71 billion USD · Noul 0.03 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
+- `c3` $71 billion → 71 billion USD · Noul 0.03 · https://weijinresearch.substack.com/p/deepseek-zhipu-and-kimi-competing
   At present, **Zhipu's market cap is about $67 billion, MiniMax about $15 billion; DeepSeek's valuation is $71 billion, and Moonshot AI's about $50 bil...
-- `c6` $16 billion → 16 billion USD · Noul 0.91 · https://andrew.ooo/answers/deepseek-vs-moonshot-vs-z-ai-vs-minimax-chinese-ai-ipo-race-september-2026/
-  - **MiniMax:** ~$117 million H1 2026 revenue; market cap about **$16 billion**; up ~5% in 2026 and roughly **three-quarters below its March 2026 high*...
 
-Choice: c6 (confidence 0.87). Probabilities: c6 0.89, c4 0.05, none 0.02, c1 0.02, c2 0.02, c3 0.00, c5 0.00.
+Choice: c2 (confidence 0.75). Probabilities: c2 0.81, none 0.18, c3 0.01, c1 0.00.
 
