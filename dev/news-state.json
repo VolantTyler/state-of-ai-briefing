@@ -1,81 +1,27 @@
 {
  "lastScan": {
-  "at": "2026-12-04T17:24:38.836Z",
+  "at": "2026-12-05T02:39:33.150Z",
   "fetched": 330,
-  "considered": 60,
-  "triaged": 60,
-  "added": 38,
-  "estimatedUsd": 0.002376,
+  "considered": 49,
+  "triaged": 49,
+  "added": 21,
+  "estimatedUsd": 0.00245,
   "model": "claude-haiku-5-5",
   "error": null,
-  "escalated": [],
+  "escalated": [
+   "valuations"
+  ],
   "escalationSkipped": [
    {
-    "id": "aa57ecb29a54d1de",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "dd3afa9f19fc973e",
-    "reason": "markets refreshed under 12h ago"
-   },
-   {
-    "id": "dbeeb9c26caa308b",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "9f110d485aa92fc2",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "805f4429125ed07f",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "ddf7e9516683cf8e",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "71aa3af7f64112fe",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "5dc0ef55bf50e8ae",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "d80a5eface61b401",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "f7349cd81a41c420",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "e7f3afcb02b747d1",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "087786cf8d6a274d",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "5d2cbe2ab2407522",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "08ad5f130e05458e",
-    "reason": "valuations refreshed under 12h ago"
-   },
-   {
-    "id": "5dc0ba471410c594",
-    "reason": "valuations refreshed under 12h ago"
+    "id": "afae7e21673e87fc",
+    "reason": "daily limit 3"
    }
   ],
   "escalationError": null,
   "proposals": [
    {
-    "id": "fortune-500-ai-buyer-share",
-    "issue": 44
+    "id": "ai-solved-famous-problems",
+    "issue": 45
    }
   ],
   "proposalError": null,
@@ -84,85 +30,85 @@
     "id": "openai",
     "ok": true,
     "count": 40,
-    "ms": 99
+    "ms": 86
    },
    {
     "id": "techcrunch-ai",
     "ok": true,
     "count": 20,
-    "ms": 55
+    "ms": 46
    },
    {
     "id": "dcd",
     "ok": true,
     "count": 20,
-    "ms": 88
+    "ms": 93
    },
    {
     "id": "dcf",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 280
+    "ms": 252
    },
    {
     "id": "register-dc",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 295
+    "ms": 290
    },
    {
     "id": "nvidia",
     "ok": true,
     "count": 20,
-    "ms": 308
+    "ms": 189
    },
    {
     "id": "gn-labs",
     "ok": true,
     "count": 40,
-    "ms": 595
+    "ms": 618
    },
    {
     "id": "gn-ipo",
     "ok": true,
     "count": 40,
-    "ms": 545
+    "ms": 612
    },
    {
     "id": "gn-dc",
     "ok": true,
     "count": 40,
-    "ms": 527
+    "ms": 757
    },
    {
     "id": "gn-capex",
     "ok": true,
-    "count": 36,
-    "ms": 433
+    "count": 33,
+    "ms": 449
    },
    {
     "id": "gn-milestones",
     "ok": true,
-    "count": 28,
-    "ms": 408
+    "count": 33,
+    "ms": 504
    },
    {
     "id": "hn",
     "ok": true,
     "count": 40,
-    "ms": 467
+    "ms": 639
    },
    {
     "id": "gdelt",
     "ok": false,
     "error": "HTTP 429",
-    "ms": 11430
+    "ms": 11183
    },
    {
     "id": "edgar",
     "ok": true,
-    "count": 6,
-    "ms": 988
+    "count": 4,
+    "ms": 613
    }
   ]
  },
@@ -202,10 +148,18 @@
    "urls": [
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQmdqeFRlZ0NGZnE5ZHhUQTdpbm9xbTdMakt3SmlTdER3Z3dQeDhmREVnNF9ZazctZ3FOdjcwZURhRkZ1aGNKWG0zWFlQUnRsZU1TNzhjTEtvS2FqNHMtU0N0c0hobHRRaEZpeF81NW15UGQ4ZWRLTGJRTl9KbUFrZkM5LWMtSFFaQ3h4bm10cnBrc2VXZzBycG1FbllmMFZkd21KYy1ybkFkZ3lzcmFvcFFROVhGT1Y0M21JWXBTZ1lYTGoxWHJmN21ZQ2hhekpUSEVUekZVLWRaSEQzRkZrYVJtZjl4Zk93bE5yZHp3bXlGZw?oc=5"
    ]
+  },
+  {
+   "at": "2026-12-05T02:39:33.150Z",
+   "job": "valuations",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNak9wZ3FCZThJZnJNbVZHRUd6MWZzQXBUS1V1QkIzcUFvUGdxTHhodjBMcWNuRUtXWWE4RFBVREZ6RFFocXZlNXlyNjVFbzhLdkF2ZFFEcVNxbFQ5WHVoZnUyZnBtWmltS0xzcDFQVXprdHBGVHAwb3o0eWdEWC1ZRlJ2NnhWMXF4X3dnODQ2djdNWEhyLUhLZGRVN01OdVJYbzhFQ0R2MmlERlBMSWVLOXdoNzZNTDMtU3dVZTkyekE3X01fcmQ5cFlHZlkyNThta0E?oc=5"
+   ]
   }
  ],
  "proposed": {
-  "fortune-500-ai-buyer-share": "2026-12-04T17:24:38.836Z"
+  "fortune-500-ai-buyer-share": "2026-12-04T17:24:38.836Z",
+  "ai-solved-famous-problems": "2026-12-05T02:39:33.150Z"
  },
  "seen": {
   "56ed04547c658dca": "2026-12-01T07:16:32.614Z",
@@ -1110,6 +1064,138 @@
   "99191ef9b6fb865b": "2026-12-04T17:24:38.836Z",
   "e8eb4d7ff315b8cd": "2026-12-04T17:24:38.836Z",
   "e157b4578f4e6d1d": "2026-12-04T17:24:38.836Z",
-  "77bfbfc03c4e6366": "2026-12-04T17:24:38.836Z"
+  "77bfbfc03c4e6366": "2026-12-04T17:24:38.836Z",
+  "6c7d117aaa8ba0fc": "2026-12-05T02:39:33.150Z",
+  "b60826091ad0e17e": "2026-12-05T02:39:33.150Z",
+  "a37aed59ac67f88c": "2026-12-05T02:39:33.150Z",
+  "9f212d36a8cb048a": "2026-12-05T02:39:33.150Z",
+  "2ba749acad512608": "2026-12-05T02:39:33.150Z",
+  "2064fd82e76cc710": "2026-12-05T02:39:33.150Z",
+  "3536938d38493d29": "2026-12-05T02:39:33.150Z",
+  "e435d6070fdae66b": "2026-12-05T02:39:33.150Z",
+  "c7ff75a7da919ae8": "2026-12-05T02:39:33.150Z",
+  "c594a0f508ecea7f": "2026-12-05T02:39:33.150Z",
+  "266a02eb5e939002": "2026-12-05T02:39:33.150Z",
+  "d147ad58045d4679": "2026-12-05T02:39:33.150Z",
+  "de4e247179a2241e": "2026-12-05T02:39:33.150Z",
+  "67e493ee14a89d91": "2026-12-05T02:39:33.150Z",
+  "d0b041a6b88a74fb": "2026-12-05T02:39:33.150Z",
+  "e213b1fb534e3820": "2026-12-05T02:39:33.150Z",
+  "d916ec4a9dee83ea": "2026-12-05T02:39:33.150Z",
+  "b88bbca770570fb7": "2026-12-05T02:39:33.150Z",
+  "7ca987afe5d43e7c": "2026-12-05T02:39:33.150Z",
+  "193142c99fb94505": "2026-12-05T02:39:33.150Z",
+  "6f64e639d75ba364": "2026-12-05T02:39:33.150Z",
+  "c4aa3ea0d93d32b1": "2026-12-05T02:39:33.150Z",
+  "de6f730e08547203": "2026-12-05T02:39:33.150Z",
+  "cf9f2ee8cce3d7d6": "2026-12-05T02:39:33.150Z",
+  "328a7939b7cdab0d": "2026-12-05T02:39:33.150Z",
+  "bb0bcc8cbf477d67": "2026-12-05T02:39:33.150Z",
+  "ae438f83e36a75df": "2026-12-05T02:39:33.150Z",
+  "64b59ba3c2e1950c": "2026-12-05T02:39:33.150Z",
+  "450446ade4150493": "2026-12-05T02:39:33.150Z",
+  "1a4a64275e6cd56d": "2026-12-05T02:39:33.150Z",
+  "de45a64fd55fa7f3": "2026-12-05T02:39:33.150Z",
+  "52e0ac5791775af8": "2026-12-05T02:39:33.150Z",
+  "272c6eb8ba3d5554": "2026-12-05T02:39:33.150Z",
+  "d8d27f9c204f21d6": "2026-12-05T02:39:33.150Z",
+  "a281c7b4466f70c2": "2026-12-05T02:39:33.150Z",
+  "ed26e97bb272b007": "2026-12-05T02:39:33.150Z",
+  "12d7c3c29ff39c2a": "2026-12-05T02:39:33.150Z",
+  "f0e85a928f7730c8": "2026-12-05T02:39:33.150Z",
+  "a661a6363aa420f4": "2026-12-05T02:39:33.150Z",
+  "22d007eabee433a9": "2026-12-05T02:39:33.150Z",
+  "d03e6585d18c09a9": "2026-12-05T02:39:33.150Z",
+  "a3ea8065a3312446": "2026-12-05T02:39:33.150Z",
+  "faafbd5bc79f0c76": "2026-12-05T02:39:33.150Z",
+  "bd6addd0b50da9a3": "2026-12-05T02:39:33.150Z",
+  "81a864d4700f04f3": "2026-12-05T02:39:33.150Z",
+  "4407ba402ee91640": "2026-12-05T02:39:33.150Z",
+  "0ce6fb05f5832cfa": "2026-12-05T02:39:33.150Z",
+  "3103aec294c75070": "2026-12-05T02:39:33.150Z",
+  "c3b576ae5db29933": "2026-12-05T02:39:33.150Z",
+  "dd880120a71329d0": "2026-12-05T02:39:33.150Z",
+  "8a018d13d60d31f2": "2026-12-05T02:39:33.150Z",
+  "eba90345b4875aac": "2026-12-05T02:39:33.150Z",
+  "6ef46af2b01e03d5": "2026-12-05T02:39:33.150Z",
+  "bf96ca7fa3c316ba": "2026-12-05T02:39:33.150Z",
+  "5dc8ea0c0dee0ec3": "2026-12-05T02:39:33.150Z",
+  "9f49451ba690e863": "2026-12-05T02:39:33.150Z",
+  "3d0e6855aec9f4c0": "2026-12-05T02:39:33.150Z",
+  "0193bec2fea1f7c2": "2026-12-05T02:39:33.150Z",
+  "406b53607d9c26db": "2026-12-05T02:39:33.150Z",
+  "c50013076c12a40a": "2026-12-05T02:39:33.150Z",
+  "20a946a3e82c084d": "2026-12-05T02:39:33.150Z",
+  "6a4bbccc9c66020e": "2026-12-05T02:39:33.150Z",
+  "19e3d95b5653195c": "2026-12-05T02:39:33.150Z",
+  "b83392d9c0888d9a": "2026-12-05T02:39:33.150Z",
+  "b78086cec6a0a716": "2026-12-05T02:39:33.150Z",
+  "f85323e6db35d933": "2026-12-05T02:39:33.150Z",
+  "384b94efe2a98450": "2026-12-05T02:39:33.150Z",
+  "c92c9aa6930d0c39": "2026-12-05T02:39:33.150Z",
+  "977b13d55e777f24": "2026-12-05T02:39:33.150Z",
+  "d5621efc9913a329": "2026-12-05T02:39:33.150Z",
+  "feb46bcae4230a36": "2026-12-05T02:39:33.150Z",
+  "783244f6f0975db5": "2026-12-05T02:39:33.150Z",
+  "e1d8ee8439b6d34c": "2026-12-05T02:39:33.150Z",
+  "13935a87102cd763": "2026-12-05T02:39:33.150Z",
+  "7dc5810cf054e031": "2026-12-05T02:39:33.150Z",
+  "f4d0cf5080bc98bf": "2026-12-05T02:39:33.150Z",
+  "fbd1252b924c300f": "2026-12-05T02:39:33.150Z",
+  "60fd698706f79c4b": "2026-12-05T02:39:33.150Z",
+  "9c501f13f3bcb746": "2026-12-05T02:39:33.150Z",
+  "a28114fbe2fa2936": "2026-12-05T02:39:33.150Z",
+  "81d39ed2d216131c": "2026-12-05T02:39:33.150Z",
+  "81d7bb3613d60c5d": "2026-12-05T02:39:33.150Z",
+  "0e8759300aa8b9e3": "2026-12-05T02:39:33.150Z",
+  "a42fb02c4646211e": "2026-12-05T02:39:33.150Z",
+  "80ba0335d5f8375e": "2026-12-05T02:39:33.150Z",
+  "6d0cebd83352f481": "2026-12-05T02:39:33.150Z",
+  "6856ec359c01bca8": "2026-12-05T02:39:33.150Z",
+  "57915f84066e36de": "2026-12-05T02:39:33.150Z",
+  "204fa60a3fa007b1": "2026-12-05T02:39:33.150Z",
+  "7c6a640554619ae5": "2026-12-05T02:39:33.150Z",
+  "62c89ae9a863371c": "2026-12-05T02:39:33.150Z",
+  "24807871df1525fd": "2026-12-05T02:39:33.150Z",
+  "c7b3a0c2b7b41035": "2026-12-05T02:39:33.150Z",
+  "73f73396618c6e87": "2026-12-05T02:39:33.150Z",
+  "34e505ff993b29bb": "2026-12-05T02:39:33.150Z",
+  "8f9d0c93a683e2d5": "2026-12-05T02:39:33.150Z",
+  "dde2fffd59d46fa3": "2026-12-05T02:39:33.150Z",
+  "1640baaaa99ad2b0": "2026-12-05T02:39:33.150Z",
+  "b8ef15878878f62a": "2026-12-05T02:39:33.150Z",
+  "cd888e2070b82098": "2026-12-05T02:39:33.150Z",
+  "b3850f9d703df5d3": "2026-12-05T02:39:33.150Z",
+  "217c92e534ef9ffe": "2026-12-05T02:39:33.150Z",
+  "654c79c142754811": "2026-12-05T02:39:33.150Z",
+  "f9cef52f7337f6d4": "2026-12-05T02:39:33.150Z",
+  "a9455ad8dc99a4c1": "2026-12-05T02:39:33.150Z",
+  "b09db2ce38daa272": "2026-12-05T02:39:33.150Z",
+  "d0d25c5da4c8d783": "2026-12-05T02:39:33.150Z",
+  "afae7e21673e87fc": "2026-12-05T02:39:33.150Z",
+  "0ad6faa75a1fd5b0": "2026-12-05T02:39:33.150Z",
+  "455d5472db57db5e": "2026-12-05T02:39:33.150Z",
+  "4b77b14ede2c5d0f": "2026-12-05T02:39:33.150Z",
+  "09d5e949cd1fd762": "2026-12-05T02:39:33.150Z",
+  "91fdd3e96e6a2dfc": "2026-12-05T02:39:33.150Z",
+  "cbf22f7cac1cf3d0": "2026-12-05T02:39:33.150Z",
+  "db68bbe845028a71": "2026-12-05T02:39:33.150Z",
+  "21bf772e81f10f3a": "2026-12-05T02:39:33.150Z",
+  "d0aff327599d6da7": "2026-12-05T02:39:33.150Z",
+  "b7b0910e1263a37d": "2026-12-05T02:39:33.150Z",
+  "22b127afda0d2ab0": "2026-12-05T02:39:33.150Z",
+  "e8e899aceb8b9176": "2026-12-05T02:39:33.150Z",
+  "d56225019a548065": "2026-12-05T02:39:33.150Z",
+  "46dc740f1687af48": "2026-12-05T02:39:33.150Z",
+  "319ded929fb204da": "2026-12-05T02:39:33.150Z",
+  "553e903fd08a17e4": "2026-12-05T02:39:33.150Z",
+  "519d5390e96c80b9": "2026-12-05T02:39:33.150Z",
+  "fa2002bd6c51edab": "2026-12-05T02:39:33.150Z",
+  "b78bec08b277198f": "2026-12-05T02:39:33.150Z",
+  "0a59ecf9254c3889": "2026-12-05T02:39:33.150Z",
+  "423c1f82ba0a13bb": "2026-12-05T02:39:33.150Z",
+  "92914f40fa5767ec": "2026-12-05T02:39:33.150Z",
+  "39c2dd52930daa79": "2026-12-05T02:39:33.150Z",
+  "4f5bd0c1e5526ea4": "2026-12-05T02:39:33.150Z"
  }
 }
