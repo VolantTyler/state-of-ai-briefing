@@ -1,16 +1,14 @@
 {
  "lastScan": {
-  "at": "2026-12-05T22:50:11.099Z",
-  "fetched": 327,
-  "considered": 23,
-  "triaged": 23,
-  "added": 12,
-  "estimatedUsd": 0.001118,
-  "model": "claude-haiku-5-5",
+  "at": "2026-12-06T08:08:15.832Z",
+  "fetched": 142,
+  "considered": 0,
+  "triaged": 0,
+  "added": 0,
+  "estimatedUsd": 0,
+  "model": null,
   "error": null,
-  "escalated": [
-   "valuations"
-  ],
+  "escalated": [],
   "escalationSkipped": [],
   "escalationError": null,
   "proposals": [],
@@ -20,85 +18,85 @@
     "id": "openai",
     "ok": true,
     "count": 40,
-    "ms": 89
+    "ms": 192
    },
    {
     "id": "techcrunch-ai",
     "ok": true,
     "count": 20,
-    "ms": 56
+    "ms": 55
    },
    {
     "id": "dcd",
     "ok": true,
     "count": 20,
-    "ms": 103
+    "ms": 72
    },
    {
     "id": "dcf",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 204
+    "ms": 225
    },
    {
     "id": "register-dc",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 247
+    "ms": 227
    },
    {
     "id": "nvidia",
     "ok": true,
     "count": 20,
-    "ms": 165
+    "ms": 132
    },
    {
     "id": "gn-labs",
-    "ok": true,
-    "count": 40,
-    "ms": 545
+    "ok": false,
+    "error": "HTTP 503",
+    "ms": 9120
    },
    {
     "id": "gn-ipo",
-    "ok": true,
-    "count": 40,
-    "ms": 650
+    "ok": false,
+    "error": "HTTP 503",
+    "ms": 8922
    },
    {
     "id": "gn-dc",
-    "ok": true,
-    "count": 40,
-    "ms": 521
+    "ok": false,
+    "error": "HTTP 503",
+    "ms": 5649
    },
    {
     "id": "gn-capex",
-    "ok": true,
-    "count": 38,
-    "ms": 432
+    "ok": false,
+    "error": "HTTP 503",
+    "ms": 9275
    },
    {
     "id": "gn-milestones",
-    "ok": true,
-    "count": 25,
-    "ms": 419
+    "ok": false,
+    "error": "HTTP 503",
+    "ms": 7427
    },
    {
     "id": "hn",
     "ok": true,
     "count": 40,
-    "ms": 441
+    "ms": 349
    },
    {
     "id": "gdelt",
     "ok": false,
     "error": "HTTP 429",
-    "ms": 12006
+    "ms": 11732
    },
    {
     "id": "edgar",
     "ok": true,
-    "count": 4,
-    "ms": 518
+    "count": 2,
+    "ms": 328
    }
   ]
  },
@@ -1360,6 +1358,15 @@
   "230b7e37fd18c56f": "2026-12-05T22:50:11.099Z",
   "b2a169ecebb063c0": "2026-12-05T22:50:11.099Z",
   "677573845f748836": "2026-12-05T22:50:11.099Z",
-  "9cbefc7feba0adb4": "2026-12-05T22:50:11.099Z"
+  "9cbefc7feba0adb4": "2026-12-05T22:50:11.099Z",
+  "a7a4aabf90b2de93": "2026-12-06T08:08:15.832Z",
+  "25ccf90f4c6eb2a6": "2026-12-06T08:08:15.832Z",
+  "4067f4c7924d40bf": "2026-12-06T08:08:15.832Z",
+  "fdc93f0e96f0fdc3": "2026-12-06T08:08:15.832Z",
+  "a80877ee852980ad": "2026-12-06T08:08:15.832Z",
+  "041cd0e431e32eb6": "2026-12-06T08:08:15.832Z",
+  "29d579945f5fe752": "2026-12-06T08:08:15.832Z",
+  "0be79c41bea71b3d": "2026-12-06T08:08:15.832Z",
+  "063580fd709b7ba4": "2026-12-06T08:08:15.832Z"
  }
 }
