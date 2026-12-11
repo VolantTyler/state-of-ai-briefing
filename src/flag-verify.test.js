@@ -383,9 +383,11 @@ test("checks pack and unpack, and confirmed values stay off the stamp", () => {
   assert.deepEqual(visibleCheckRows(hidden).map(([name]) => name), ["Grok"]);
   assert.equal(JSON.stringify(hidden.xAI).includes("250"), true);
 
-  const oldFile = unpackValues(BASELINE, { val: { Anthropic: 100 } });
+  /* OpenAI, not Anthropic: a listed company's value is derived from its close
+     and ignores the stored number (see src/listed-caps.test.js). */
+  const oldFile = unpackValues(BASELINE, { val: { OpenAI: 100 } });
   assert.equal(oldFile.checks, undefined);
-  assert.equal(oldFile.valuations.find((row) => row.name === "Anthropic").value, 100);
+  assert.equal(oldFile.valuations.find((row) => row.name === "OpenAI").value, 100);
   assert.deepEqual(readChecks(null), {});
   assert.deepEqual(readChecks({ users: { Grok: { status: "bogus", value: 1 } } }), {});
 });

@@ -235,7 +235,7 @@ export const aaIndexVersion = (d) => {
 /* ——— Baseline dataset, researched 2026-08-21/22, refreshed 2026-08-26 ——— */
 export const BASELINE = {
   valuations: [
-    { name: "Anthropic", value: 1270, note: "Nasdaq: ANT · mkt cap at Nov 19 ’26 close; IPO priced Nov 18 ’26" },
+    { name: "Anthropic", value: 1270, note: "Nasdaq: ANT · market cap at latest close; IPO priced Nov 18 ’26" },
     { name: "OpenAI", value: 852, note: "Nov ’26 round, $11B first close" },
     { name: "xAI", value: 250, note: "last standalone mark; now inside public SpaceX ($1.87T)" },
     { name: "Databricks", value: 190, note: "$5B round, Aug ’26" },
@@ -399,6 +399,44 @@ export const packDataCenters = (dc) => ({
   campuses: ((dc && dc.campuses) || []).map((c) => [c.name, c.owner, c.location, c.gw, c.status, c.url || ""]),
 });
 
+/* ——— Exchange-listed companies ———
+   Once a company trades, §01 shows what the market says it is worth — the
+   latest close times shares outstanding — and never a funding round. The
+   weekly valuations search keeps finding Anthropic's $965B Series H (May ’26),
+   and the judgment gate correctly calls that "a completed price", so on
+   2026-12-05 it replaced the market cap with the old private mark. A listed
+   name is therefore derived from the markets panel's close and kept out of the
+   search-and-flag path entirely.
+
+   sharesBillions is all share classes after the offering and the strategic
+   placement, from the final prospectus (13,219,642,276). It leaves out the
+   underwriters' over-allotment option (about 1%). Change it when a 10-Q cover
+   page reports a new count. */
+export const LISTED_COMPANIES = {
+  Anthropic: { ticker: "ANT", sharesBillions: 13.219642276 },
+};
+
+export const isListed = (name) => Object.prototype.hasOwnProperty.call(LISTED_COMPANIES, name);
+
+export const withListedCaps = (d) => {
+  let changed = false;
+  const valuations = d.valuations.map((x) => {
+    const listing = isListed(x.name) ? LISTED_COMPANIES[x.name] : null;
+    const stock = listing && d.stocks.find((s) => s.ticker === listing.ticker);
+    if (!stock || !(stock.price > 0)) return x;
+    const value = Math.round(stock.price * listing.sharesBillions);
+    if (value === x.value) return x;
+    changed = true;
+    return { ...x, value };
+  });
+  if (!changed) return d;
+  valuations.sort((a, b) => b.value - a.value);
+  const race = [...d.race];
+  const a = valuations.find((x) => x.name === "Anthropic"), o = valuations.find((x) => x.name === "OpenAI");
+  race[race.length - 1] = { ...race[race.length - 1], Anthropic: a ? a.value : null, OpenAI: o ? o.value : null };
+  return { ...d, valuations, race };
+};
+
 /* ——— Refresh jobs, one per panel ———
    Unchanged from the artifact edition. These now run server-side in
    src/refresh-run.js on a schedule; nothing in the browser ever calls the API.
@@ -420,6 +458,8 @@ export const JOBS = {
       const panelNotes = [];
       let next = d;
       const v = d.valuations.map((x) => {
+        /* A listed company's figure comes from its close, not this search. */
+        if (isListed(x.name)) return x;
         const flagged = flaggedByName.get(x.name);
         if (flagged && Number(flagged.billions) > 0) {
           panelFlags.push({
@@ -460,13 +500,13 @@ export const JOBS = {
       const race = [...d.race];
       const a = v.find((x) => x.name === "Anthropic"), o = v.find((x) => x.name === "OpenAI");
       race[race.length - 1] = { ...race[race.length - 1], Anthropic: a ? a.value : null, OpenAI: o ? o.value : null };
-      return {
+      return withListedCaps({
         ...next,
         valuations: v,
         race,
         ...(panelFlags.length ? { panelFlags } : {}),
         ...(panelNotes.length ? { panelNotes } : {}),
-      };
+      });
     },
   },
   markets: {
@@ -475,10 +515,10 @@ export const JOBS = {
        closes directly (src/market-quotes.js) and passes `{ stocks }` keyed
        by ticker. A missing or non-positive price keeps that ticker's prior
        close — a price is never filled in. */
-    apply: (d, j) => (!j.stocks ? d : { ...d, stocks: d.stocks.map((s) => {
+    apply: (d, j) => (!j.stocks ? d : withListedCaps({ ...d, stocks: d.stocks.map((s) => {
       const p = Number(j.stocks[s.ticker]);
       return p > 0 ? { ...s, price: Math.round(p * 100) / 100 } : s;
-    }) }),
+    }) })),
   },
   models: {
     keys: ["aa", "aaVersion"],
@@ -807,7 +847,7 @@ export const unpackValues = (d, p) => {
   const a = n.valuations.find((x) => x.name === "Anthropic"), o = n.valuations.find((x) => x.name === "OpenAI");
   race[race.length - 1] = { ...race[race.length - 1], Anthropic: a ? a.value : null, OpenAI: o ? o.value : null };
   n.race = race;
-  return n;
+  return withListedCaps(n);
 };
 
 export const snapshot = (d) => {
