@@ -8,7 +8,7 @@ const { sharesBillions } = LISTED_COMPANIES.Anthropic;
 test("a listed company's value is its close times shares, not a funding round", () => {
   const next = JOBS.markets.apply(BASELINE, { stocks: { ANT: 118.47 } });
   assert.equal(value(next, "Anthropic"), Math.round(118.47 * sharesBillions));
-  assert.equal(next.race[next.race.length - 1].Anthropic, value(next, "Anthropic"));
+  assert.equal(next.race[next.race.length - 1].Anthropic, 1270, "the race chart is not a ticker");
 });
 
 test("a stored private-round mark is replaced when values.json is read", () => {
@@ -16,7 +16,6 @@ test("a stored private-round mark is replaced when values.json is read", () => {
   stored.val.Anthropic = 965; // what the Dec 5 refresh wrote
   const read = unpackValues(BASELINE, stored);
   assert.equal(value(read, "Anthropic"), Math.round(118.47 * sharesBillions));
-  assert.equal(read.race[read.race.length - 1].Anthropic, value(read, "Anthropic"));
 });
 
 test("the valuations search cannot move or flag a listed company", () => {
@@ -34,7 +33,6 @@ test("the valuations search cannot move or flag a listed company", () => {
     kept: [{ company: "Anthropic", reason: "none" }],
   });
   assert.equal(value(applied, "Anthropic"), cap);
-  assert.equal(applied.race[applied.race.length - 1].Anthropic, cap);
   const touchesAnthropic = (rows) => (rows || []).some((row) => row.name === "Anthropic");
   assert.equal(touchesAnthropic(applied.panelFlags), false);
   assert.equal(touchesAnthropic(applied.panelNotes), false);

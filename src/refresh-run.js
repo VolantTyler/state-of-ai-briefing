@@ -2,7 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { TypeSafeClient } from "@typesafe-ai/sdk";
 import {
   BASELINE, JOBS, packValues, unpackValues, panelDigest,
-  historyToCSV, csvToHistory, logHistory,
+  historyToCSV, csvToHistory, logHistory, recordRaceEvent,
 } from "./briefing-data.js";
 import { appendStoreRankDay, fetchStoreRanks } from "./store-ranks.js";
 import { fetchMarketQuotes } from "./market-quotes.js";
@@ -824,6 +824,7 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
         prevMeta = parsed.meta && typeof parsed.meta === "object" ? parsed.meta : {};
       } catch (e) { /* corrupt file — fall through to baseline */ }
     }
+    const dataAtStart = data;
     history = tFile.text ? csvToHistory(tFile.text) : [];
     rankFile = await ghRead(STORE_RANKS_PATH);
 
@@ -1248,6 +1249,9 @@ async function runRefreshWithEnv({ jobs, budget: budgetOverride, now, startedAt 
         };
       }
     }
+    /* A new OpenAI mark, from the search or from a second source, adds a point
+       to the race chart. Both write paths are finished by here. */
+    data = recordRaceEvent(dataAtStart, data, runAt);
     const summary = publishUsage({ timedOut });
 
     const outcome = partitionRefreshJobs({ ids, refreshed, failures, skipped });

@@ -942,10 +942,11 @@ export default function App() {
             </ResponsiveContainer>
           </div>
           <Commentary writtenOn={PROSE_WRITTEN.race}>
-            Historical record — the final point tracks whatever the valuations panel last pulled. Anthropic repriced
-            from $380B to $965B in about three months, then to about $1.27T at the close of its first day of public
-            trading on 2026-11-19. That last point is a market capitalization, not a funding round, so unlike the
-            earlier points it moves with the stock between the weekly valuation checks.
+            Historical record — points are fixed once written. Anthropic repriced from $380B to $965B in about three
+            months, then to about $1.27T at the close of its first day of public trading on 2026-11-19; that last
+            point is a market capitalization, not a funding round. A new point is added only when OpenAI's mark moves
+            to a new round (or OpenAI lists), pairing it with Anthropic's market cap at the latest close — so the
+            bar chart above can drift with the stock while this one does not.
           </Commentary>
         </Panel>
         <BackToTop />

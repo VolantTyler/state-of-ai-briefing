@@ -88,6 +88,20 @@ export function isAbsurdDrop(flag) {
   return Boolean(flag) && (flag.gate === "absurd-drop" || flag.reason === "absurd-drop");
 }
 
+/* User counts have two holds of their own. A second source cannot release
+   either one, because the failure they catch is the second source repeating
+   it: three assistants all reported as "over 1 billion" (so three pages agree
+   on 1000), or a figure that is a fraction of the stored one. */
+const USER_HOLDS = {
+  "identical-users": "it ties with other assistants at the same rounded count",
+  "users-drop": "it is a fraction of the stored count",
+};
+
+export function heldGate(flag) {
+  if (isAbsurdDrop(flag)) return "absurd-drop";
+  return flag && USER_HOLDS[flag.gate] ? flag.gate : null;
+}
+
 /* `outcome` is supports, contradicts, says_nothing, or skipped.
    A skip (spend cap, time budget, error, no passage) publishes the
    candidate and marks it single source. says_nothing does the same.
@@ -98,7 +112,8 @@ export function resolveFlag(flag, outcome = {}) {
   const secondUrl = outcome.secondUrl || "";
   const sources = [firstUrl, secondUrl].filter(Boolean);
   const trigger = flag.reason && flag.reason !== "absurd-drop" ? `${flag.reason} ` : "";
-  if (isAbsurdDrop(flag) && outcome.outcome !== RELATION_CONTRADICTS) {
+  const held = heldGate(flag);
+  if (held && outcome.outcome !== RELATION_CONTRADICTS) {
     const why = outcome.outcome === RELATION_SUPPORTS
       ? "a second source states the same figure"
       : outcome.outcome === RELATION_NOTHING
@@ -107,6 +122,10 @@ export function resolveFlag(flag, outcome = {}) {
     const consulted = outcome.outcome === "skipped" || !secondUrl
       ? (firstUrl ? [firstUrl] : [])
       : sources;
+    const lead = held === "absurd-drop" ? trigger : "";
+    const because = held === "absurd-drop"
+      ? "fell to half or less of the stored mark"
+      : USER_HOLDS[held];
     return {
       field: flag.field,
       name: flag.name,
@@ -115,7 +134,7 @@ export function resolveFlag(flag, outcome = {}) {
         status: "unconfirmed",
         value: flag.prior,
         candidate: flag.candidate,
-        reason: `${trigger}Kept ${figureText(flag.prior, flag.unit)}. Candidate ${figureText(flag.candidate, flag.unit)} fell to half or less of the stored mark and was not published (${why}).`,
+        reason: `${lead}Kept ${figureText(flag.prior, flag.unit)}. Candidate ${figureText(flag.candidate, flag.unit)} ${held === "absurd-drop" ? `${because} and was not published` : `was not published: ${because}`} (${why}).`,
         sources: consulted,
       },
     };
@@ -194,6 +213,11 @@ export async function judgeSecondSource({ flag, passage, ask }) {
 export async function verifyFlags(flags, { canStart, lookup, judge }) {
   const resolutions = [];
   for (const flag of flags) {
+    /* A user-count hold is not released by a second source, so skip the lookup. */
+    if (USER_HOLDS[flag.gate]) {
+      resolutions.push(resolveFlag(flag, { outcome: "skipped", skipReason: "held without a lookup" }));
+      continue;
+    }
     const gate = canStart ? canStart() : { ok: true };
     if (!gate || gate.ok === false) {
       resolutions.push(resolveFlag(flag, {
@@ -252,18 +276,6 @@ function writeNamed(data, field, name, value) {
   return next;
 }
 
-function syncRace(data) {
-  const race = [...data.race];
-  const a = data.valuations.find((x) => x.name === "Anthropic");
-  const o = data.valuations.find((x) => x.name === "OpenAI");
-  race[race.length - 1] = {
-    ...race[race.length - 1],
-    Anthropic: a ? a.value : null,
-    OpenAI: o ? o.value : null,
-  };
-  return { ...data, race };
-}
-
 /* Named shares that already add up are allowed a residual Others slice.
    A total outside 90–110 is left alone so Others is not clamped over it. */
 export function rebalanceShareOthers(data, { min = 90, max = 110 } = {}) {
@@ -280,7 +292,6 @@ export function rebalanceShareOthers(data, { min = 90, max = 110 } = {}) {
 export function commitResolutions(data, resolutions) {
   let next = { ...data, checks: { ...(data.checks || {}) } };
   let share = false;
-  let valuations = false;
   for (const res of resolutions || []) {
     const group = { ...(next.checks[res.field] || {}) };
     group[res.name] = res.check;
@@ -290,9 +301,7 @@ export function commitResolutions(data, resolutions) {
     };
     next = writeNamed(next, res.field, res.name, res.publish);
     if (res.field === "share") share = true;
-    if (res.field === "val") valuations = true;
   }
-  if (valuations) next = syncRace(next);
   if (share) next = rebalanceShareOthers(next);
   return next;
 }

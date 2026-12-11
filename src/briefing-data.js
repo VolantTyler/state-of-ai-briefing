@@ -116,6 +116,9 @@ export const formatUserMillions = (value) => {
    pair. User counts use three, so a long-standing pair can still publish. */
 export const IDENTICAL_USERS_MIN = 3;
 
+/* A reading this many times below the stored user count is held, not verified. */
+export const USERS_DROP_HOLD = 4;
+
 export const identicalCompanyGroups = (incoming, min = 2) => {
   const groups = new Map();
   for (const [name, raw] of Object.entries(incoming || {})) {
@@ -431,10 +434,51 @@ export const withListedCaps = (d) => {
   });
   if (!changed) return d;
   valuations.sort((a, b) => b.value - a.value);
-  const race = [...d.race];
-  const a = valuations.find((x) => x.name === "Anthropic"), o = valuations.find((x) => x.name === "OpenAI");
-  race[race.length - 1] = { ...race[race.length - 1], Anthropic: a ? a.value : null, OpenAI: o ? o.value : null };
-  return { ...d, valuations, race };
+  return { ...d, valuations };
+};
+
+/* ——— The race chart is a record of events, not a ticker ———
+   Its points are fixed. The baseline ends at Anthropic's IPO-day close (Nov ’26).
+   After that a point is added only when OpenAI's published mark moves — a new
+   round — and it pairs the new OpenAI mark with Anthropic's market cap from the
+   latest close in that run. When OpenAI lists, add it to LISTED_COMPANIES; its
+   point is then both companies' market caps. Points live in values.json as
+   `raceAdded` because the baseline cannot hold them.
+
+   OpenAI's mark has flipped 852 → 1250 → 852 inside four days before, so a mark
+   that returns to the value of the point before the newest one, within two
+   weeks, retracts that newest point instead of adding another. */
+const MONTH_ABBR = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const RETRACT_WINDOW_DAYS = 14;
+
+export const readRaceAdded = (raw) => (Array.isArray(raw) ? raw : [])
+  .filter((r) => r && typeof r.t === "string" && r.t && Number.isFinite(Date.parse(r.date)) && Number(r.OpenAI) > 0 && Number(r.Anthropic) > 0)
+  .slice(0, 24)
+  .map((r) => ({ t: r.t, date: String(r.date).slice(0, 10), OpenAI: Number(r.OpenAI), Anthropic: Number(r.Anthropic) }));
+
+export const recordRaceEvent = (prev, next, atIso) => {
+  const valueOf = (d, name) => { const row = d.valuations.find((x) => x.name === name); return row ? row.value : null; };
+  const before = valueOf(prev, "OpenAI"), after = valueOf(next, "OpenAI"), cap = valueOf(next, "Anthropic");
+  if (!(before > 0) || !(after > 0) || before === after || !(cap > 0)) return next;
+  const added = [...(next.raceAdded || [])];
+  const race = [...next.race];
+  const last = added[added.length - 1];
+  const ageDays = last ? (Date.parse(atIso) - Date.parse(last.date)) / 864e5 : Infinity;
+  const pointBefore = race[race.length - 2];
+  if (last && ageDays <= RETRACT_WINDOW_DAYS && pointBefore && pointBefore.OpenAI === after) {
+    added.pop();
+    race.pop();
+    return { ...next, race, raceAdded: added };
+  }
+  const at = new Date(atIso);
+  const yy = String(at.getUTCFullYear()).slice(2);
+  let t = `${MONTH_ABBR[at.getUTCMonth()]} ’${yy}`;
+  if (race.some((r) => r.t === t)) t = `${MONTH_ABBR[at.getUTCMonth()]} ${at.getUTCDate()} ’${yy}`;
+  return {
+    ...next,
+    race: [...race, { t, OpenAI: after, Anthropic: cap }],
+    raceAdded: [...added, { t, date: atIso.slice(0, 10), OpenAI: after, Anthropic: cap }],
+  };
 };
 
 /* ——— Refresh jobs, one per panel ———
@@ -497,13 +541,9 @@ export const JOBS = {
         next = dropCheck(next, "val", x.name);
         return { ...x, value: n };
       }).sort((a, b) => b.value - a.value);
-      const race = [...d.race];
-      const a = v.find((x) => x.name === "Anthropic"), o = v.find((x) => x.name === "OpenAI");
-      race[race.length - 1] = { ...race[race.length - 1], Anthropic: a ? a.value : null, OpenAI: o ? o.value : null };
       return withListedCaps({
         ...next,
         valuations: v,
-        race,
         ...(panelFlags.length ? { panelFlags } : {}),
         ...(panelNotes.length ? { panelNotes } : {}),
       });
@@ -548,7 +588,7 @@ export const JOBS = {
   },
   users: {
     keys: ["users"],
-    prompt: 'Search the web for the latest monthly active users in millions for AI assistants: Meta AI, ChatGPT, Gemini, Copilot, Claude, Grok. Every number is millions of people: 1.2 billion monthly users is 1200, not 1200000000 and not 1.2. Stop when each assistant has a monthly-active figure. Do not search again to confirm a number you already have. Your final text block must be a single JSON object and no other characters: {"users":{"Meta AI":0,"ChatGPT":0,"Gemini":0,"Copilot":0,"Claude":0,"Grok":0}}',
+    prompt: 'Search the web for the latest monthly active users in millions for AI assistants: Meta AI, ChatGPT, Gemini, Copilot, Claude, Grok. Every number is millions of people: 1.2 billion monthly users is 1200, not 1200000000 and not 1.2. Use the latest official disclosure or a named analyst estimate. If a source only says "over 1 billion", do not copy 1000 to several assistants: find a more specific figure for each, or leave that assistant out. Stop when each assistant has a monthly-active figure. Do not search again to confirm a number you already have. Your final text block must be a single JSON object and no other characters: {"users":{"Meta AI":0,"ChatGPT":0,"Gemini":0,"Copilot":0,"Claude":0,"Grok":0}}',
     apply: (d, j) => {
       if (!j.users) return d;
       const panelFlags = [];
@@ -576,6 +616,24 @@ export const JOBS = {
             prior: u.users,
             candidate: n,
             reason: note,
+            gate: "identical-users",
+            quantity: "monthly active users in millions",
+            unit: "million",
+            firstSource: null,
+          });
+          return u;
+        }
+        /* Claude read 245, then 20, then 245 again. A fall to a quarter or less of
+           the stored count is a bad read far more often than a real collapse. */
+        if (u.users > 0 && n * USERS_DROP_HOLD <= u.users) {
+          panelFlags.push({
+            field: "users",
+            panel: "users",
+            name: u.name,
+            prior: u.users,
+            candidate: n,
+            reason: `${n} million is ${USERS_DROP_HOLD}× or more below the stored ${u.users} million.`,
+            gate: "users-drop",
             quantity: "monthly active users in millions",
             unit: "million",
             firstSource: null,
@@ -758,6 +816,7 @@ export const packValues = (d, meta, lastRunAt) => ({
   aa: d.aaIndex.map((m) => [m.model, m.lab, m.score, m.cn ? 1 : 0]),
   ...(d.aaVersion ? { aaVersion: d.aaVersion } : {}),
   ...(d.checks && Object.keys(d.checks).length ? { checks: d.checks } : {}),
+  ...(d.raceAdded && d.raceAdded.length ? { raceAdded: d.raceAdded } : {}),
   ranks: {
     ios: (d.storeRanks && d.storeRanks.ios) || {},
     android: (d.storeRanks && d.storeRanks.android) || {},
@@ -843,10 +902,9 @@ export const unpackValues = (d, p) => {
     };
     n.storeRanks = { ios: keep(p.ranks.ios), android: keep(p.ranks.android) };
   }
-  const race = [...n.race];
-  const a = n.valuations.find((x) => x.name === "Anthropic"), o = n.valuations.find((x) => x.name === "OpenAI");
-  race[race.length - 1] = { ...race[race.length - 1], Anthropic: a ? a.value : null, OpenAI: o ? o.value : null };
-  n.race = race;
+  const raceAdded = readRaceAdded(p.raceAdded);
+  n.race = [...d.race, ...raceAdded.map(({ t, OpenAI, Anthropic }) => ({ t, OpenAI, Anthropic }))];
+  n.raceAdded = raceAdded;
   return withListedCaps(n);
 };
 
@@ -913,7 +971,7 @@ export const logHistory = (d, h) => {
    some of that prose is older. The 2026-11-23 notes were edited in v2.7. */
 export const PROSE_WRITTEN = {
   valuations: "2026-11-23",
-  race: "2026-11-23",
+  race: "2026-12-11",
   markets: "2026-11-23",
   models: "2026-11-18",
   users: "2026-11-18",

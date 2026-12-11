@@ -73,12 +73,12 @@
     "TSM": 341.43
   },
   "users": {
-    "Meta AI": 1000,
-    "ChatGPT": 1000,
+    "Meta AI": 1500,
+    "ChatGPT": 1200,
     "Gemini": 1000,
     "Grok": 117,
     "Copilot": 115,
-    "Claude": 20
+    "Claude": 245
   },
   "share": {
     "ChatGPT": 55.7,
@@ -247,35 +247,6 @@
         "candidate": null,
         "reason": "No cited passage was a completed price, so the previous mark stays.",
         "sources": []
-      }
-    },
-    "users": {
-      "Meta AI": {
-        "status": "confirmed",
-        "value": 1000,
-        "candidate": 1000,
-        "reason": "identical users rejected: Meta AI, ChatGPT, and Gemini all 1000; previous values kept A second source agrees with 1000 million.",
-        "sources": [
-          "https://www.aboutchromebooks.com/meta-ai-usage-statistics/"
-        ]
-      },
-      "ChatGPT": {
-        "status": "confirmed",
-        "value": 1000,
-        "candidate": 1000,
-        "reason": "identical users rejected: Meta AI, ChatGPT, and Gemini all 1000; previous values kept A second source agrees with 1000 million.",
-        "sources": [
-          "https://doit.software/blog/chatgpt-statistics"
-        ]
-      },
-      "Gemini": {
-        "status": "confirmed",
-        "value": 1000,
-        "candidate": 1000,
-        "reason": "identical users rejected: Meta AI, ChatGPT, and Gemini all 1000; previous values kept A second source agrees with 1000 million.",
-        "sources": [
-          "https://www.babylovegrowth.ai/en/blog/gemini-statistics"
-        ]
       }
     }
   },
