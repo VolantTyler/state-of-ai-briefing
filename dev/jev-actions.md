@@ -38,7 +38,7 @@ Code flags the chosen amount when its snippet shows a round size beside a higher
 
 ## Latest run
 
-Ran 2026-12-13T00:32:07.271Z.
+Ran 2026-12-13T13:52:46.648Z.
 
 Cited passages: 9.
 
@@ -50,16 +50,16 @@ Model jev-1.14.0. 1542 input tokens, 130 output tokens.
 
 Candidates code found:
 
-- `c1` $65 billion → 65 billion USD · Noul 0.08 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
+- `c1` $65 billion → 65 billion USD · Noul 0.10 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
   **Anthropic announced a $65 billion Series H financing at a $965 billion valuation**, a round led by Altimeter Capital, Dragoneer, Greenoaks and Sequo...
-- `c2` $965 billion → 965 billion USD · Noul 0.84 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
+- `c2` $965 billion → 965 billion USD · Noul 0.86 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
   **Anthropic announced a $65 billion Series H financing at a $965 billion valuation**, a round led by Altimeter Capital, Dragoneer, Greenoaks and Sequo...
 - `c3` $852 billion → 852 billion USD · Noul 0.03 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
   Anthropic's biggest competitor OpenAI was valued at $852 billion in late March after closing a record-breaking $122 billion funding round.
 - `c4` $122 billion → 122 billion USD · Noul 0.03 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
   Anthropic's biggest competitor OpenAI was valued at $852 billion in late March after closing a record-breaking $122 billion funding round.
 
-Choice: c2 (confidence 0.62). Probabilities: c2 0.70, none 0.28, c1 0.02, c3 0.00, c4 0.00.
+Choice: c2 (confidence 0.79). Probabilities: c2 0.83, none 0.15, c1 0.02, c3 0.00, c4 0.00.
 
 ### OpenAI
 
@@ -69,12 +69,12 @@ Model jev-1.14.0. 935 input tokens, 78 output tokens.
 
 Candidates code found:
 
-- `c1` $852 billion → 852 billion USD · Noul 0.89 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
+- `c1` $852 billion → 852 billion USD · Noul 0.91 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
   Anthropic's biggest competitor OpenAI was valued at $852 billion in late March after closing a record-breaking $122 billion funding round.
-- `c2` $122 billion → 122 billion USD · Noul 0.05 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
+- `c2` $122 billion → 122 billion USD · Noul 0.04 · https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html
   Anthropic's biggest competitor OpenAI was valued at $852 billion in late March after closing a record-breaking $122 billion funding round.
 
-Choice: c1 (confidence 0.91). Probabilities: c1 0.94, none 0.03, c2 0.03.
+Choice: c1 (confidence 0.91). Probabilities: c1 0.94, none 0.04, c2 0.02.
 
 ### xAI
 
@@ -84,48 +84,54 @@ Model jev-1.14.0. 1279 input tokens, 104 output tokens.
 
 Candidates code found:
 
-- `c1` $20 billion → 20 billion USD · Noul 0.24 · https://www.siliconreport.com/biggest-ai-funding-rounds-2026-ranked-9d1bc3e0
+- `c1` $20 billion → 20 billion USD · Noul 0.22 · https://www.siliconreport.com/biggest-ai-funding-rounds-2026-ranked-9d1bc3e0
   **xAI closed a $20 billion Series E in January at a $230 billion valuation**, upsized from an initial $15 billion target, per [the company's announcem...
-- `c2` $230 billion → 230 billion USD · Noul 0.92 · https://www.siliconreport.com/biggest-ai-funding-rounds-2026-ranked-9d1bc3e0
+- `c2` $230 billion → 230 billion USD · Noul 0.93 · https://www.siliconreport.com/biggest-ai-funding-rounds-2026-ranked-9d1bc3e0
   **xAI closed a $20 billion Series E in January at a $230 billion valuation**, upsized from an initial $15 billion target, per [the company's announcem...
-- `c3` $15 billion → 15 billion USD · Noul 0.05 · https://www.siliconreport.com/biggest-ai-funding-rounds-2026-ranked-9d1bc3e0
+- `c3` $15 billion → 15 billion USD · Noul 0.06 · https://www.siliconreport.com/biggest-ai-funding-rounds-2026-ranked-9d1bc3e0
   **xAI closed a $20 billion Series E in January at a $230 billion valuation**, upsized from an initial $15 billion target, per [the company's announcem...
 
 Choice: c2 (confidence 0.99). Probabilities: c2 0.99, none 0.01, c1 0.00, c3 0.00.
 
 ### Databricks
 
-Wrote $190B. Choice selected c2, so code copied the amount the regex had parsed.
+Kept $190B. Choice selected none, so code did not copy an amount.
 
-Model jev-1.14.0. 901 input tokens, 78 output tokens.
+Model jev-1.14.0. 1247 input tokens, 103 output tokens.
 
 Candidates code found:
 
-- `c1` $5 billion → 5 billion USD · Noul 0.14 · https://www.cnbc.com/2026/08/13/databricks-funding-round-190-billion-valuation.html
-  Databricks on Thursday wrapped a $5 billion funding round at a **$190 billion valuation**.
-- `c2` $190 billion → 190 billion USD · Noul 0.93 · https://www.cnbc.com/2026/08/13/databricks-funding-round-190-billion-valuation.html
-  Databricks on Thursday wrapped a $5 billion funding round at a **$190 billion valuation**.
+- `c1` $2 billion → 2 billion USD · Noul 0.02 · https://qz.com/databricks-funding-talks-232-billion-valuation-tpg-120326
+  Databricks is in talks to raise between $2 billion and $3 billion in a new funding round that would value the data and AI software **company at $232 b...
+- `c2` $3 billion → 3 billion USD · Noul 0.02 · https://qz.com/databricks-funding-talks-232-billion-valuation-tpg-120326
+  Databricks is in talks to raise between $2 billion and $3 billion in a new funding round that would value the data and AI software **company at $232 b...
+- `c3` $232 b → 232 billion USD · Noul 0.05 · https://qz.com/databricks-funding-talks-232-billion-valuation-tpg-120326
+  Databricks is in talks to raise between $2 billion and $3 billion in a new funding round that would value the data and AI software **company at $232 b...
 
-Choice: c2 (confidence 0.97). Probabilities: c2 0.98, none 0.02, c1 0.00.
+Choice: none (confidence 0.80). Probabilities: none 0.85, c3 0.15, c1 0.00, c2 0.00.
 
 ### DeepSeek
 
 Kept $71B. Choice selected none, so code did not copy an amount.
 
-Model jev-1.14.0. 1660 input tokens, 129 output tokens.
+Model jev-1.14.0. 2261 input tokens, 181 output tokens.
 
 Candidates code found:
 
-- `c1` $203.5 billion → 203.5 billion USD · Noul 0.06 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
+- `c1` $203.5 billion → 203.5 billion USD · Noul 0.07 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
   ## 1 DeepSeek ≈ 10 Zhipu As of the time of writing, Zhipu's market cap is about HK$203.5 billion, equivalent to roughly $26 billion, exactly about one...
-- `c2` $26 billion → 26 billion USD · Noul 0.06 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
+- `c2` $26 billion → 26 billion USD · Noul 0.05 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
   ## 1 DeepSeek ≈ 10 Zhipu As of the time of writing, Zhipu's market cap is about HK$203.5 billion, equivalent to roughly $26 billion, exactly about one...
-- `c3` $80 billion → 80 billion USD · Noul 0.06 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
+- `c3` $250 billion → 250 billion USD · Noul 0.04 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
+  DeepSeek reportedly plans to file for an IPO in February next year, targeting a $250 billion valuation — nearly 3x the $90 billion valuation from Octo...
+- `c4` $90 billion → 90 billion USD · Noul 0.42 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
+  DeepSeek reportedly plans to file for an IPO in February next year, targeting a $250 billion valuation — nearly 3x the $90 billion valuation from Octo...
+- `c5` $80 billion → 80 billion USD · Noul 0.04 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
   ## 1 DeepSeek ≈ 25 MiniMax As of the time of writing, MiniMax's market cap is about HK$80 billion, equivalent to roughly $10.2 billion; its market cap...
-- `c4` $10.2 billion → 10.2 billion USD · Noul 0.04 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
+- `c6` $10.2 billion → 10.2 billion USD · Noul 0.04 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
   ## 1 DeepSeek ≈ 25 MiniMax As of the time of writing, MiniMax's market cap is about HK$80 billion, equivalent to roughly $10.2 billion; its market cap...
 
-Choice: none (confidence 0.84). Probabilities: none 0.87, c1 0.08, c2 0.04, c4 0.01, c3 0.00.
+Choice: none (confidence 0.40). Probabilities: none 0.49, c4 0.47, c1 0.02, c2 0.01, c3 0.01, c5 0.00, c6 0.00.
 
 ### Z.ai (Zhipu)
 
@@ -135,12 +141,12 @@ Model jev-1.14.0. 1024 input tokens, 78 output tokens.
 
 Candidates code found:
 
-- `c1` $203.5 billion → 203.5 billion USD · Noul 0.57 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
+- `c1` $203.5 billion → 203.5 billion USD · Noul 0.60 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
   ## 1 DeepSeek ≈ 10 Zhipu As of the time of writing, Zhipu's market cap is about HK$203.5 billion, equivalent to roughly $26 billion, exactly about one...
-- `c2` $26 billion → 26 billion USD · Noul 0.91 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
+- `c2` $26 billion → 26 billion USD · Noul 0.89 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
   ## 1 DeepSeek ≈ 10 Zhipu As of the time of writing, Zhipu's market cap is about HK$203.5 billion, equivalent to roughly $26 billion, exactly about one...
 
-Choice: c2 (confidence 0.76). Probabilities: c2 0.84, none 0.09, c1 0.07.
+Choice: c2 (confidence 0.80). Probabilities: c2 0.87, none 0.08, c1 0.05.
 
 ### Anduril
 
@@ -155,7 +161,7 @@ Candidates code found:
 - `c2` $5 billion → 5 billion USD · Noul 0.05 · https://www.bloomberg.com/news/articles/2026-05-13/anduril-valued-at-61-billion-in-round-led-by-thrive-andreessen
   Anduril Industries Inc. **doubled its valuation to $61 billion in a fresh $5 billion funding round** led by Thrive Capital and Andreessen Horowitz, a ...
 
-Choice: c1 (confidence 0.98). Probabilities: c1 0.99, none 0.01, c2 0.00.
+Choice: c1 (confidence 0.97). Probabilities: c1 0.98, none 0.01, c2 0.01.
 
 ### Moonshot AI
 
@@ -165,12 +171,12 @@ Model jev-1.14.0. 977 input tokens, 78 output tokens.
 
 Candidates code found:
 
-- `c1` $50 billion → 50 billion USD · Noul 0.57 · https://www.trendingtopics.eu/deepseek-moonshot-ai-ipo/
+- `c1` $50 billion → 50 billion USD · Noul 0.60 · https://www.trendingtopics.eu/deepseek-moonshot-ai-ipo/
   ## Moonshot AI: Hong Kong in the First Quarter of 2027 Moonshot AI was valued at nearly $50 billion (about 42.7 billion euros) in its latest funding r...
-- `c2` 42.7 billion → 42.7 billion USD · Noul 0.47 · https://www.trendingtopics.eu/deepseek-moonshot-ai-ipo/
+- `c2` 42.7 billion → 42.7 billion USD · Noul 0.48 · https://www.trendingtopics.eu/deepseek-moonshot-ai-ipo/
   ## Moonshot AI: Hong Kong in the First Quarter of 2027 Moonshot AI was valued at nearly $50 billion (about 42.7 billion euros) in its latest funding r...
 
-Choice: c1 (confidence 0.72). Probabilities: c1 0.81, none 0.15, c2 0.04.
+Choice: c1 (confidence 0.67). Probabilities: c1 0.78, none 0.18, c2 0.04.
 
 ### MiniMax
 
@@ -180,10 +186,10 @@ Model jev-1.14.0. 1004 input tokens, 78 output tokens.
 
 Candidates code found:
 
-- `c1` $80 billion → 80 billion USD · Noul 0.49 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
+- `c1` $80 billion → 80 billion USD · Noul 0.43 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
   ## 1 DeepSeek ≈ 25 MiniMax As of the time of writing, MiniMax's market cap is about HK$80 billion, equivalent to roughly $10.2 billion; its market cap...
 - `c2` $10.2 billion → 10.2 billion USD · Noul 0.82 · https://panews.io/articles/01a269fc-cb1c-7517-a339-d83ac52c3efd
   ## 1 DeepSeek ≈ 25 MiniMax As of the time of writing, MiniMax's market cap is about HK$80 billion, equivalent to roughly $10.2 billion; its market cap...
 
-Choice: c2 (confidence 0.52). Probabilities: c2 0.68, none 0.30, c1 0.02.
+Choice: c2 (confidence 0.58). Probabilities: c2 0.72, none 0.26, c1 0.02.
 
