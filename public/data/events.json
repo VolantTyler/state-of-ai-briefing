@@ -1,6 +1,474 @@
 {
-  "updatedAt": "2026-12-11T10:36:58.352Z",
+  "updatedAt": "2026-12-13T00:31:19.143Z",
   "events": [
+    {
+      "id": "879cfc63c0e48a1d",
+      "title": "OpenAI’s Pre-IPO Perp Rose 8.4% Since Astra, to About $1.42T",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUp4WUVmYnp2bmQ0Zk1FZjBkM0dEdjd1ekZpcGlmUFBoSV9vYUJnUUtXeU9NNmltbGNvV28tTlZWX295U2NORjc4R04wS2FGaWR3Qk56cDZraFR2UHhhcEtvMnh2NndZLTRGZnpydUVqa0l5TU1vbFRySjd5YmNvU1JRNEJrdVk0WHkzVQ?oc=5",
+      "outlet": "FourWeekMBA",
+      "sources": [
+        {
+          "outlet": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUp4WUVmYnp2bmQ0Zk1FZjBkM0dEdjd1ekZpcGlmUFBoSV9vYUJnUUtXeU9NNmltbGNvV28tTlZWX295U2NORjc4R04wS2FGaWR3Qk56cDZraFR2UHhhcEtvMnh2NndZLTRGZnpydUVqa0l5TU1vbFRySjd5YmNvU1JRNEJrdVk0WHkzVQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T21:15:19.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "77edadc1211cf3ff",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "outlet": "TechCrunch AI",
+      "sources": [
+        {
+          "outlet": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ],
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "ac3be745cf8a79e5",
+      "title": "DeepSeek Targets $250B IPO on STAR Market",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IQTVkTDJZVEhSVnpGSDJGSnlwOVFoVFQxR0Q3dkR4YWZ3WWd1eGx2OHlZYVBBVUtFUlFPWEJ0MnBtbkN4d05lMTBDWDEyNFNPSVYwdlhEMnE1eDQ0RXl4VGRwcW1FR2JlcnpEM0JYbkFNVjdzeVE?oc=5",
+      "outlet": "Briefs Finance",
+      "sources": [
+        {
+          "outlet": "Briefs Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IQTVkTDJZVEhSVnpGSDJGSnlwOVFoVFQxR0Q3dkR4YWZ3WWd1eGx2OHlZYVBBVUtFUlFPWEJ0MnBtbkN4d05lMTBDWDEyNFNPSVYwdlhEMnE1eDQ0RXl4VGRwcW1FR2JlcnpEM0JYbkFNVjdzeVE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T15:45:00.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "3888b2c336fc170a",
+      "title": "Hawley Wants a One-Year Data Center Moratorium. So Far, Local Bans Have Stalled Just 2.3 GW. Good News for Vertiv",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeFBRd3BSZmNmTEdybEJRWFVLRDBua25oU3NxLVB5RmMxQnFWRXpIS1NaUlFkTGZEY2RHVGRqdjU4Vm9JWHcwN3BGR2FIeE8yNTFVU25TcGZlcnVyRG1pRkxpZFZkem1LUi1uTk52LUJMVmVtOTZqTGhCZ2IwWl92dXdNRG1RN2dKQ25zLWFpWGtPcDdIcjF0XzNSUUp1c0xHVmhLWWx3MHJYYlp0b2xQWlhLSXVpbDNqZEdCbHRYMWRZRVRrVmh6dTh1Q3QtODlPekE?oc=5",
+      "outlet": "TIKR.com",
+      "sources": [
+        {
+          "outlet": "TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeFBRd3BSZmNmTEdybEJRWFVLRDBua25oU3NxLVB5RmMxQnFWRXpIS1NaUlFkTGZEY2RHVGRqdjU4Vm9JWHcwN3BGR2FIeE8yNTFVU25TcGZlcnVyRG1pRkxpZFZkem1LUi1uTk52LUJMVmVtOTZqTGhCZ2IwWl92dXdNRG1RN2dKQ25zLWFpWGtPcDdIcjF0XzNSUUp1c0xHVmhLWWx3MHJYYlp0b2xQWlhLSXVpbDNqZEdCbHRYMWRZRVRrVmh6dTh1Q3QtODlPekE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T13:41:15.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "8b64ee57940fb950",
+      "title": "DeepSeek Plans an IPO at About $250 Billion, More Than Alibaba’s Entire Market Cap. So Where Does That Leave Alibaba?",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOG1YUG4zeV80U1dkcTV0Yk92XzdzX0lHUUtuM3VCQkRBWXJ5cEM5cDNRdHktdXQ4SGZsOTc1VVlhSGNiaUJFdVRHeWFKRl82c2VTczVDMDdIdFhJaVRaWFJ4UXhlc0l1ODh1cDg1Z2lQSGRhS1BhS2RxdHh2MTU5RlF3VVB3dEF0OWZ4Ym9TM1Y1dUN2aG5PUW5reFRjd0RJTXg3bGpkMUtweXQwUS1TNFJZU19FQ3cyMWxVT1EtaTF5bDVuRFJxbWx6ZV9BTTlyVVhrTWJoVWlBLUwyTUpURzJzbkZJUQ?oc=5",
+      "outlet": "TIKR.com",
+      "sources": [
+        {
+          "outlet": "TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOG1YUG4zeV80U1dkcTV0Yk92XzdzX0lHUUtuM3VCQkRBWXJ5cEM5cDNRdHktdXQ4SGZsOTc1VVlhSGNiaUJFdVRHeWFKRl82c2VTczVDMDdIdFhJaVRaWFJ4UXhlc0l1ODh1cDg1Z2lQSGRhS1BhS2RxdHh2MTU5RlF3VVB3dEF0OWZ4Ym9TM1Y1dUN2aG5PUW5reFRjd0RJTXg3bGpkMUtweXQwUS1TNFJZU19FQ3cyMWxVT1EtaTF5bDVuRFJxbWx6ZV9BTTlyVVhrTWJoVWlBLUwyTUpURzJzbkZJUQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T11:37:30.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "fb0d5f4747431758",
+      "title": "DeepSeek Races Toward a $250 Billion IPO as AI Giants Face a 'Cash Crunch'",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vMERfN0hpT1RUalRsQU11MUg4bnM0ZW9MUndHc2tONXNiMndZNkdTQkVfdGFUQ3VPeEo0bmNRQmtNSHJDN1Y0dTAyZlpPY3hjNTNnU3VJQ2pTaDZYRVlsS1RfOE04SER3cUhCRVhSWVROQVV2UkxmV0dQNVBucmc?oc=5",
+      "outlet": "PANews",
+      "sources": [
+        {
+          "outlet": "PANews",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vMERfN0hpT1RUalRsQU11MUg4bnM0ZW9MUndHc2tONXNiMndZNkdTQkVfdGFUQ3VPeEo0bmNRQmtNSHJDN1Y0dTAyZlpPY3hjNTNnU3VJQ2pTaDZYRVlsS1RfOE04SER3cUhCRVhSWVROQVV2UkxmV0dQNVBucmc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T11:21:44.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "bfdbabff5059bfa3",
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDJZcWhWSG1GSmNoa1JhSWZWelgtR09RQm82RGFST2szSXlyYWFISDBITlFiRGNCNTFHOTVRUmpmMXFjVmtDMlFTbW9FZXJuYWdpZ2d2cGRqV2JPblNBV095SFFtbXA2djJDVUt4NnRFOHR5YXdobGtlNU9MRFZsSjFHM2huX0hGSnpUQmRtZ0RBT0l2TUowdDFVS1Jta3BLM1k0NE9PU3N3anM?oc=5",
+      "outlet": "The Decoder",
+      "sources": [
+        {
+          "outlet": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDJZcWhWSG1GSmNoa1JhSWZWelgtR09RQm82RGFST2szSXlyYWFISDBITlFiRGNCNTFHOTVRUmpmMXFjVmtDMlFTbW9FZXJuYWdpZ2d2cGRqV2JPblNBV095SFFtbXA2djJDVUt4NnRFOHR5YXdobGtlNU9MRFZsSjFHM2huX0hGSnpUQmRtZ0RBT0l2TUowdDFVS1Jta3BLM1k0NE9PU3N3anM?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T11:01:38.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "639579a3c964116a",
+      "title": "Karman Industries Raises $320m at $1.6bn Valuation After Pivot to AI Data Centre Cooling",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRjFLWWtnVmxRb0pPTmFQbnM0VzRzUjFkV29rejBhZ3lPZkt4M0ptQTZaUk80QnJYWmRwWnh1dVdYU2s2SC1rcE1kenFpcXhTdER2S20zOGVuRGh5WjVKb3JXVG9tbmhSQ0JhQy13dmpBeXRYR3NhVGFzNTJmVlVRNWxHR0J1QU1sc2ZjMml6cDh2MUVPQ1JQVS1xRXdUTTJEcTI4d09QbXRJV2RkWWRTbw?oc=5",
+      "outlet": "Tekedia",
+      "sources": [
+        {
+          "outlet": "Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRjFLWWtnVmxRb0pPTmFQbnM0VzRzUjFkV29rejBhZ3lPZkt4M0ptQTZaUk80QnJYWmRwWnh1dVdYU2s2SC1rcE1kenFpcXhTdER2S20zOGVuRGh5WjVKb3JXVG9tbmhSQ0JhQy13dmpBeXRYR3NhVGFzNTJmVlVRNWxHR0J1QU1sc2ZjMml6cDh2MUVPQ1JQVS1xRXdUTTJEcTI4d09QbXRJV2RkWWRTbw?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T10:50:37.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
+    {
+      "id": "c54cd21751161cda",
+      "title": "Latin America data center capacity reaches 12.7 GW amid power limits",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT1IySzJEM0plbGhudnBTVUtjZS1ReDhESHFyblBWbnNkWFhzZHhjUXBPRXZfZGJKOUdSUmVtWDR1eXlvTHk0OGNfcVUza252My1sUXZNTkVFejJMN1lzdHBXVHEzWXNSVC0weWRBLW10Z01EWWVWYXNSSWNGeDFmdmxzNDRCcXl4bGI4NU5Kbkt5Y3pHaHB4V3ROSUxmV2U5bTN6MFo3V1owRjR1YWFnc3ZNdlRDRWo4VllmTGVYMml2cUdsdnFmZlpLbVZzelZ4Y0xhX0x6X21MU2EzLVBiYTVzcWVtNHFoTmNFMnd30gHzAUFVX3lxTE5OVFRnbG5RTk5yM3IyN1YxMU9mUFpjTVF0WUJmcnRiSVQ1VnlncXpmUnNVSE5MWVFKYkEyUnNxQjBjY2hlcTYyQncybU92azR0TkxoY285TlZLbnZtTERkNnZqUGM5RVdNbWJvMTBsdTVlUGZuMHNMb3BBZEZ1ci04TVZoT0FvUmVQNUpVQnZjek1MTTNNVFE3Mmtva2ZfUGFyZGZXVXVYdTVKQnZyeEduMk5GZExUU09TazlLb0FBX3JEYjRvOXBtZWtuQXJ2LU5maXFETnA1NDRPXzkwX0Q4ZThWR2cwT3NERi1zNHZaN2pZQQ?oc=5",
+      "outlet": "ET Datacenters",
+      "sources": [
+        {
+          "outlet": "ET Datacenters",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT1IySzJEM0plbGhudnBTVUtjZS1ReDhESHFyblBWbnNkWFhzZHhjUXBPRXZfZGJKOUdSUmVtWDR1eXlvTHk0OGNfcVUza252My1sUXZNTkVFejJMN1lzdHBXVHEzWXNSVC0weWRBLW10Z01EWWVWYXNSSWNGeDFmdmxzNDRCcXl4bGI4NU5Kbkt5Y3pHaHB4V3ROSUxmV2U5bTN6MFo3V1owRjR1YWFnc3ZNdlRDRWo4VllmTGVYMml2cUdsdnFmZlpLbVZzelZ4Y0xhX0x6X21MU2EzLVBiYTVzcWVtNHFoTmNFMnd30gHzAUFVX3lxTE5OVFRnbG5RTk5yM3IyN1YxMU9mUFpjTVF0WUJmcnRiSVQ1VnlncXpmUnNVSE5MWVFKYkEyUnNxQjBjY2hlcTYyQncybU92azR0TkxoY285TlZLbnZtTERkNnZqUGM5RVdNbWJvMTBsdTVlUGZuMHNMb3BBZEZ1ci04TVZoT0FvUmVQNUpVQnZjek1MTTNNVFE3Mmtva2ZfUGFyZGZXVXVYdTVKQnZyeEduMk5GZExUU09TazlLb0FBX3JEYjRvOXBtZWtuQXJ2LU5maXFETnA1NDRPXzkwX0Q4ZThWR2cwT3NERi1zNHZaN2pZQQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T03:47:46.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "2b2ecaa6cdf8133b",
+      "title": "OpenAI Targets Early 2027 IPO, Simultaneously Strengthens Executive Team and Safety Capabilities",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXJmNnNsT0xodlhLM2VfSjJwcDk0akx3V25yanR5NV82Wkk2dW01ZFktRTFiMml3NnFJZnd1U3NoV0FSUkw1WTljMENSbVY2bm44S3FkZFlSMzZadnRDNk5Ldi1QaUNGblNCdEdPaUdJdU5MQlM2aUVqLTNkZzNtUjFGbnM5Wmt0RnlzVVk4NXJPcGFQcU9oUl9zdm8yYk5VSVRtZXRnck1vakZjT1ZhNmptdXRDUzNESG15a0J4bWQwdUQ3ZkJN?oc=5",
+      "outlet": "NAI500",
+      "sources": [
+        {
+          "outlet": "NAI500",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXJmNnNsT0xodlhLM2VfSjJwcDk0akx3V25yanR5NV82Wkk2dW01ZFktRTFiMml3NnFJZnd1U3NoV0FSUkw1WTljMENSbVY2bm44S3FkZFlSMzZadnRDNk5Ldi1QaUNGblNCdEdPaUdJdU5MQlM2aUVqLTNkZzNtUjFGbnM5Wmt0RnlzVVk4NXJPcGFQcU9oUl9zdm8yYk5VSVRtZXRnck1vakZjT1ZhNmptdXRDUzNESG15a0J4bWQwdUQ3ZkJN?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T02:25:07.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "0461e3764b85d895",
+      "title": "BI: OpenAI tells IPO bankers it aims to list in H1 2027 using Anthropic's $1.5T market cap as comparable",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTJBMGN4YVEwZWZMZ1didnlQSE1jNHBxczlTZEN6SHgtaTlrNm5GbjBwZW82bGtNbE9MZXFFZmVoUWYxd1NJTXROcWE2a3pJN2xYU1Q0d0R3LWJyMGpkRVp4cF9TSF9YS3VTbnp4MUlLeUZ3UUJQTXFGcUVBcXJzM3BydTBEU3ZoYjVDbWhIdTJHTlNzVG8yUVhMLUVxTWlqTHFxVQ?oc=5",
+      "outlet": "AI Weekly",
+      "sources": [
+        {
+          "outlet": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTJBMGN4YVEwZWZMZ1didnlQSE1jNHBxczlTZEN6SHgtaTlrNm5GbjBwZW82bGtNbE9MZXFFZmVoUWYxd1NJTXROcWE2a3pJN2xYU1Q0d0R3LWJyMGpkRVp4cF9TSF9YS3VTbnp4MUlLeUZ3UUJQTXFGcUVBcXJzM3BydTBEU3ZoYjVDbWhIdTJHTlNzVG8yUVhMLUVxTWlqTHFxVQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T01:58:09.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "2eadb69732252a62",
+      "title": "OpenAI Reportedly Eyes IPO In First Half Of 2027",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPazZRMjlYLTJyVEhyY0ZESDdJT0szc3FKUWhJNTN3QWU1MUl4NHliYVB3SUc4RGJpd1hWb1hvUlk5YVkzVDZVcEp3dXhBS0VoRm5BUjVHVlFRQ2NMZTlSTkVQMHVKeWR4Wm1yMEpwTlMtTTQxRWx3a3VKYWJXZ3ZxRktOQ1hodklVeVRnVFNWVy1mQ2pwNmdKLUQ0QUIySlJidW0ybzgzNHV4NUxxSUE?oc=5",
+      "outlet": "TradingView",
+      "sources": [
+        {
+          "outlet": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPazZRMjlYLTJyVEhyY0ZESDdJT0szc3FKUWhJNTN3QWU1MUl4NHliYVB3SUc4RGJpd1hWb1hvUlk5YVkzVDZVcEp3dXhBS0VoRm5BUjVHVlFRQ2NMZTlSTkVQMHVKeWR4Wm1yMEpwTlMtTTQxRWx3a3VKYWJXZ3ZxRktOQ1hodklVeVRnVFNWVy1mQ2pwNmdKLUQ0QUIySlJidW0ybzgzNHV4NUxxSUE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-12T00:50:00.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "0fb2d08718014125",
+      "title": "Arista Networks posts its fastest revenue growth since IPO, driven by AI networking demand",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYV9mR0hCMDluR3VNQVgyNHh5M3l5SXRQREJfMnhoM0VTRnNnaFFndnI3bXY3M0xmUS03dWlsQi01RjBYV19FRlVxVUhCTzBNNnJ0STJWQ2JKbDFBY3JOdHZ3UHdTdF9MSUNYR096QnU1OXJtaHp4blY0N0dzWWlWMmNR?oc=5",
+      "outlet": "Crypto Briefing",
+      "sources": [
+        {
+          "outlet": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYV9mR0hCMDluR3VNQVgyNHh5M3l5SXRQREJfMnhoM0VTRnNnaFFndnI3bXY3M0xmUS03dWlsQi01RjBYV19FRlVxVUhCTzBNNnJ0STJWQ2JKbDFBY3JOdHZ3UHdTdF9MSUNYR096QnU1OXJtaHp4blY0N0dzWWlWMmNR?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T22:19:09.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "markets",
+      "materiality": 3
+    },
+    {
+      "id": "08c4f45aecc17023",
+      "title": "Exa Raises $500M Series D at $7B Valuation to Build Search for AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd0otUnU1ZHQ2WXJoNldFMjc3eE5uenFwbndUNUJJS1p2a2FOUjFWNWRwNm9aSU9XWUdJVlUtd1FMYk84SGRTSnFHRzNTcE1RTGlN?oc=5",
+      "outlet": "Wowtale",
+      "sources": [
+        {
+          "outlet": "Wowtale",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd0otUnU1ZHQ2WXJoNldFMjc3eE5uenFwbndUNUJJS1p2a2FOUjFWNWRwNm9aSU9XWUdJVlUtd1FMYk84SGRTSnFHRzNTcE1RTGlN?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T22:15:57.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
+    {
+      "id": "00e066c3af117920",
+      "title": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5",
+      "outlet": "Business Insider",
+      "sources": [
+        {
+          "outlet": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T22:01:00.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "8be7f858da345e17",
+      "title": "Rogo Raises a $400 Million Series E at a $3.75 Billion Valuation, Co-Led by Bessemer and General Catalyst, as AI for Finance Passes $100 Million ARR",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORENsN3NUSDdMMWlnZlZLaU1Lcl9YdjJkZ0xsRzVXemNUU1FlamFjODFDOUdvYnpoRXZ2SUc1Y2ltNXY0QlF4NkFRQ2tVLUdWcGNqNFJCRFBvc2ZGa3c4bWdXSmM3ZGJzNkhlS08zTDVtYkVtWGh5WWIycGJmMFRDd1l1OXlOb2poZ2FTNUxnOWlLcHFKaE1aSlpYRGJlT0FPUDZZWHgzTUlMMl95TlJuT3JhZEpLWEFjZHdmN0JDb3RENHpnVzZrU01yenJyM0toSXRuV2lTN1lmSTN1Z1A4cDdqcjR5WUpXd2puNUZCcEI5Mmp3RHJrNzJybVlzQ3k3WG9YT3Q1SC1fMFI3anc?oc=5",
+      "outlet": "HedgeCo.Net",
+      "sources": [
+        {
+          "outlet": "HedgeCo.Net",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORENsN3NUSDdMMWlnZlZLaU1Lcl9YdjJkZ0xsRzVXemNUU1FlamFjODFDOUdvYnpoRXZ2SUc1Y2ltNXY0QlF4NkFRQ2tVLUdWcGNqNFJCRFBvc2ZGa3c4bWdXSmM3ZGJzNkhlS08zTDVtYkVtWGh5WWIycGJmMFRDd1l1OXlOb2poZ2FTNUxnOWlLcHFKaE1aSlpYRGJlT0FPUDZZWHgzTUlMMl95TlJuT3JhZEpLWEFjZHdmN0JDb3RENHpnVzZrU01yenJyM0toSXRuV2lTN1lmSTN1Z1A4cDdqcjR5WUpXd2puNUZCcEI5Mmp3RHJrNzJybVlzQ3k3WG9YT3Q1SC1fMFI3anc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T21:52:15.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
+    {
+      "id": "b31ac19b9b36dae2",
+      "title": "DeepSeek Weighs $250 Billion IPO Valuation: Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEF2aVNjQ3NDa0hTdTFUOURhVnAzd18zYlBtUE5jUTNYTnRZcTVueEE2T3pQbXNZUUV2bEFYZXNSUGxvTnBGcDFPNXpnbldsOWg0ZE9CVTlPZEtkaHRCU25mVWRpSDdGdzVNaWpHMHFMa29FTzRFOUFpRUVBVVBqTXpldFJEcnE5cFhj?oc=5",
+      "outlet": "The Defiant",
+      "sources": [
+        {
+          "outlet": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEF2aVNjQ3NDa0hTdTFUOURhVnAzd18zYlBtUE5jUTNYTnRZcTVueEE2T3pQbXNZUUV2bEFYZXNSUGxvTnBGcDFPNXpnbldsOWg0ZE9CVTlPZEtkaHRCU25mVWRpSDdGdzVNaWpHMHFMa29FTzRFOUFpRUVBVVBqTXpldFJEcnE5cFhj?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T19:06:32.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "cdabe05c48c39fb5",
+      "title": "Texas power demand could triple over next six years on data center boom, grid operator says",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+      "outlet": "Reuters",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T18:22:15.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "286df0b80089e19f",
+      "title": "Data center project in Reșița, Romania, canceled",
+      "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
+      "outlet": "Datacenter Dynamics",
+      "sources": [
+        {
+          "outlet": "Datacenter Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/"
+        }
+      ],
+      "publishedAt": "2026-12-11T16:44:38.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "2ecb10937046807f",
+      "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+      "outlet": "Datacenter Dynamics",
+      "sources": [
+        {
+          "outlet": "Datacenter Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/"
+        }
+      ],
+      "publishedAt": "2026-12-11T16:37:24.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "b9242e79f00cad0c",
+      "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+      "outlet": "Datacenter Dynamics",
+      "sources": [
+        {
+          "outlet": "Datacenter Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
+        }
+      ],
+      "publishedAt": "2026-12-11T16:26:49.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "cae27a30d7f70750",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "outlet": "TechCrunch AI",
+      "sources": [
+        {
+          "outlet": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        }
+      ],
+      "publishedAt": "2026-12-11T16:10:27.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "454cc6d9998332cd",
+      "title": "Digital Realty breaks ground on Cyberjaya data center",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/",
+      "outlet": "Datacenter Dynamics",
+      "sources": [
+        {
+          "outlet": "Datacenter Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/"
+        },
+        {
+          "outlet": "Data Center Dynamics",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2R5cnZkRDkzTXBmcFpCV2szdEo2RGNBMTRNekdsVUQwUUpPbEtKYXZYbDJLMVlLcm5NSkllb3VtZFlOQVBFX2tHcHpIOF9wTHdkc29JcklZNl84aWNOVXpfR2lRZjNuMGtUMUR6RHMxOVlKeGFOc0JBWlNTR0FXcWhQaU1OOFQyRjhxa3NnRy1mbHg1M2ItaDJES3k0UQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T15:51:40.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "66c7ccc09858332f",
+      "title": "Mecka raises $126M at a $1.4B valuation for its robot data business",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdFBfOThJQzd0Si1FZ1N0anAyc0ZiUi1WVGxMSFhaNTNrSzRXYzhNNW5fWGJRQUNRS0NhZFd1dnJ1UlM5NjZqTnZmN2hHbHlPUE9meVhjblVzMjdOY2RBTDVuSDJNNFRZX3oxdWZYVkJBY0dWb0UzMFlBVFBfWVdSNjhn?oc=5",
+      "outlet": "The Rundown AI",
+      "sources": [
+        {
+          "outlet": "The Rundown AI",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdFBfOThJQzd0Si1FZ1N0anAyc0ZiUi1WVGxMSFhaNTNrSzRXYzhNNW5fWGJRQUNRS0NhZFd1dnJ1UlM5NjZqTnZmN2hHbHlPUE9meVhjblVzMjdOY2RBTDVuSDJNNFRZX3oxdWZYVkJBY0dWb0UzMFlBVFBfWVdSNjhn?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T15:25:44.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
+    {
+      "id": "cd82c773cb1f2f8d",
+      "title": "Apple eyes major expansion of Waukee data center campus",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzc5Y0JyQ1lkUVZSYWdSQlZlQUNCbzdSMVFPTU92SzM1dE9YN0x5M1AzVTQ1QV95aUlyVzN3X296MU12d0xFd2dla3NIbEVsWWFBNFAtNXo2WVo2T05TcDh0QmUzRnBsWDc3REVucHpmVVVCZkczaExuczNCcGl0Z0dfdkR4eXY5Nkh0SW4za0oyQ1lxYVE?oc=5",
+      "outlet": "Axios",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzc5Y0JyQ1lkUVZSYWdSQlZlQUNCbzdSMVFPTU92SzM1dE9YN0x5M1AzVTQ1QV95aUlyVzN3X296MU12d0xFd2dla3NIbEVsWWFBNFAtNXo2WVo2T05TcDh0QmUzRnBsWDc3REVucHpmVVVCZkczaExuczNCcGl0Z0dfdkR4eXY5Nkh0SW4za0oyQ1lxYVE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T14:55:00.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "e31ead0a998dfd4c",
+      "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection — operator complains of unfair ERCOT reclassification following Governor Abbot moratorium",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQU2tBMUhkSjZ2ZmtFUWVYR2ZkM3ZxdEJKTEJGQjhWUFIyejBJWi1QbDNCRlp3eFB5ei1HYktnN1lCdVJKNXdIREROOVVDWDd0TmE2aWFzeGJzRC1abXhEVlJuNXBvdjNSdzFpTUNSMHB0b2VkYzdXSFQxYmVvVGRBZDcwSENhRXZpTk10VHJtT0JMcU9YYm1vODZDV19lVHNJNGNYemlyNy1LalFPc1lnY29acWNQVVRLZnpxcE9BdUdTMHRWSW04NFFMeDJEcEpERThwRDV6ZmJMRnlQVDNKMy00WE9objBRWjlEdUNpVGJ2X2xGdV96aHA2LVlXdjV3Q19hYjFQUGpieDNua3ItVUNzT29KTU8zUVlNd2FwR2tRLVRZaXFtZzg1TGlRQWlSbVR5Tmc4MkVMMHJZZjBxMUhGUkdGSkwtY2k2MTl3MXhBZFVkOEFjNnJyTGhHSHFoVUVWV2NB?oc=5",
+      "outlet": "Tom's Hardware",
+      "sources": [
+        {
+          "outlet": "Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQU2tBMUhkSjZ2ZmtFUWVYR2ZkM3ZxdEJKTEJGQjhWUFIyejBJWi1QbDNCRlp3eFB5ei1HYktnN1lCdVJKNXdIREROOVVDWDd0TmE2aWFzeGJzRC1abXhEVlJuNXBvdjNSdzFpTUNSMHB0b2VkYzdXSFQxYmVvVGRBZDcwSENhRXZpTk10VHJtT0JMcU9YYm1vODZDV19lVHNJNGNYemlyNy1LalFPc1lnY29acWNQVVRLZnpxcE9BdUdTMHRWSW04NFFMeDJEcEpERThwRDV6ZmJMRnlQVDNKMy00WE9objBRWjlEdUNpVGJ2X2xGdV96aHA2LVlXdjV3Q19hYjFQUGpieDNua3ItVUNzT29KTU8zUVlNd2FwR2tRLVRZaXFtZzg1TGlRQWlSbVR5Tmc4MkVMMHJZZjBxMUhGUkdGSkwtY2k2MTl3MXhBZFVkOEFjNnJyTGhHSHFoVUVWV2NB?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T14:22:13.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "d5fe4164a9cf6111",
+      "title": "ERCOT Survey: Data Center Project Peaks Total 184 GW in 2032",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNVlKMDdPR3BYUkcwUHRpVVI0Q1VHcEpXWGJOQmhLdnJjdnktM1hXODRzMkRfdThENEFHQm5HSGJDLUtobS1NZ1NRZm9GN3RjZ1QxLTlCaDFtNnlmRUlJYkFDRk96aGhfT0Y0LUFDNWJsc3ZlRV9yMGtIOWF4VGczeW55a2g4b0JTQ29kZ0JacHpoajJ5ZDdSMk5UMGtzbzFBMVRnMUNNUTg?oc=5",
+      "outlet": "The Defiant",
+      "sources": [
+        {
+          "outlet": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNVlKMDdPR3BYUkcwUHRpVVI0Q1VHcEpXWGJOQmhLdnJjdnktM1hXODRzMkRfdThENEFHQm5HSGJDLUtobS1NZ1NRZm9GN3RjZ1QxLTlCaDFtNnlmRUlJYkFDRk96aGhfT0Y0LUFDNWJsc3ZlRV9yMGtIOWF4VGczeW55a2g4b0JTQ29kZ0JacHpoajJ5ZDdSMk5UMGtzbzFBMVRnMUNNUTg?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T12:26:26.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "c68995e854c80607",
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uTWNaSU1TYWZnOExsSWd6RjZBU1FhZzFwQ2Y0ZF82T1hVVlp0VnYzVUxWM0xhUkNlblVOaGxEbEdKWnRiZXpTOFgzbUNfQ280UDA2SXdLbzdYOGNVR1RKN0ZGNEdwaTNFR0RfTGljR1k5VXk1V3BTYzhuY9IBgAFBVV95cUxOVHlkX09IcHpZZ1Bhc0l5N3FSMnVpQTVSNjRIb3BHXzJCQU9DRFJHZDFXdmE2c1pNRU1QNnlGbGVPcUh0N1pub1NaLU5hbTNENlY2a3FWZVpyVld5cXE5N09yMVBMV2RKY1A2MmsyM0RsMXl1cG4xXzcxWkhucnZLTw?oc=5",
+      "outlet": "CNBC",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uTWNaSU1TYWZnOExsSWd6RjZBU1FhZzFwQ2Y0ZF82T1hVVlp0VnYzVUxWM0xhUkNlblVOaGxEbEdKWnRiZXpTOFgzbUNfQ280UDA2SXdLbzdYOGNVR1RKN0ZGNEdwaTNFR0RfTGljR1k5VXk1V3BTYzhuY9IBgAFBVV95cUxOVHlkX09IcHpZZ1Bhc0l5N3FSMnVpQTVSNjRIb3BHXzJCQU9DRFJHZDFXdmE2c1pNRU1QNnlGbGVPcUh0N1pub1NaLU5hbTNENlY2a3FWZVpyVld5cXE5N09yMVBMV2RKY1A2MmsyM0RsMXl1cG4xXzcxWkhucnZLTw?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T11:56:01.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "3895a60d5f2cf99e",
+      "title": "Is CoreWeave Facing an “AI Winter”? Why Its $9.5 Billion Funding Round Failed to Impress Bernstein",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTzltRU9paGxGUHNvQ3RHV3J5eDJnYVZDS1dzaU9HNVY0eUxIWm11bHJuWFZ6ZGo3cW84RjFlM2ZMUWRyZFdPYWNOMF93Q2h3aUZmVjIwNVU5Z0lQeDhzYjNRNHVCNFYxczZfRnFUa2lQOXRBc29XTEJpNFV6Y0x4U2FFOTl0T0E0dmQwUlhGcEcwekJYa0xjV2xXc09VbHVpakNmXzEwcnl4OW5QQ1lDU3VuYzJGSGJFWVhMS3E5Y0k2Q1ph?oc=5",
+      "outlet": "Oninvest",
+      "sources": [
+        {
+          "outlet": "Oninvest",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTzltRU9paGxGUHNvQ3RHV3J5eDJnYVZDS1dzaU9HNVY0eUxIWm11bHJuWFZ6ZGo3cW84RjFlM2ZMUWRyZFdPYWNOMF93Q2h3aUZmVjIwNVU5Z0lQeDhzYjNRNHVCNFYxczZfRnFUa2lQOXRBc29XTEJpNFV6Y0x4U2FFOTl0T0E0dmQwUlhGcEcwekJYa0xjV2xXc09VbHVpakNmXzEwcnl4OW5QQ1lDU3VuYzJGSGJFWVhMS3E5Y0k2Q1ph?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-11T11:02:11.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "capital",
+      "materiality": 2
+    },
     {
       "id": "5456847b6f8b2aaa",
       "title": "CDC plans 480MW data center campus outside Melbourne, Australia",
@@ -216,6 +684,22 @@
       "seenAt": "2026-12-11T10:36:58.352Z",
       "panel": "valuations",
       "materiality": 3
+    },
+    {
+      "id": "e9e709dd7903baff",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "outlet": "OpenAI News",
+      "sources": [
+        {
+          "outlet": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ],
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "seenAt": "2026-12-13T00:31:19.143Z",
+      "panel": "other",
+      "materiality": 2
     },
     {
       "id": "bb2401c68ebf1248",
@@ -493,502 +977,6 @@
         }
       ],
       "publishedAt": "2026-12-10T16:59:14.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "eb74afcc33d649b6",
-      "title": "Runlayer raises $90M at an $850M valuation to keep AI agents in check",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVpoWGNjSXFXSVp0bUtJS01SaDJUZ0pPbzZjS3UzYjJuWE03TnJ0OEtBa1B3QkRVeklGc2M3U09jMzlBRERzZmpMUGw1VDBpdWVGc0JwUUp1TkpfVGMtRzdnSlFjOGpiQ3pDSmRHU24tcEpYRkZyVGZ2Z2c4cGFKVzNxdFExNm8z?oc=5",
-      "outlet": "The Next Web",
-      "sources": [
-        {
-          "outlet": "The Next Web",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVpoWGNjSXFXSVp0bUtJS01SaDJUZ0pPbzZjS3UzYjJuWE03TnJ0OEtBa1B3QkRVeklGc2M3U09jMzlBRERzZmpMUGw1VDBpdWVGc0JwUUp1TkpfVGMtRzdnSlFjOGpiQ3pDSmRHU24tcEpYRkZyVGZ2Z2c4cGFKVzNxdFExNm8z?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T16:55:03.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "29842e1f436867d5",
-      "title": "Scotland opens consultation on rules to limit large-scale data centers",
-      "url": "https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/",
-      "outlet": "Datacenter Dynamics",
-      "sources": [
-        {
-          "outlet": "Datacenter Dynamics",
-          "url": "https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/"
-        }
-      ],
-      "publishedAt": "2026-12-10T16:54:14.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "other",
-      "materiality": 2
-    },
-    {
-      "id": "1ddc093991d02afd",
-      "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamJmTzRjcFNIOHI5TENJOHN5NV8zVDVJZWVoRWEzOHZFNG1zTHEzV0xwaWZCSGpoU0tmNU1NblpUWXk5alVTNjBSS1o2V29nNFJDbTNqaGZtbjJ5Qm52RTRodndrdF91UFhvbkpzalRGem9ReWpkcHdXemFONXE2bi1WZUl4MTkwdVpEMXhIUERfT3BXaXM0YXNSLUtRMlpuVkdEYldqN0V4VVlvNmplQXBiQQ?oc=5",
-      "outlet": "Bloomberg.com",
-      "sources": [
-        {
-          "outlet": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamJmTzRjcFNIOHI5TENJOHN5NV8zVDVJZWVoRWEzOHZFNG1zTHEzV0xwaWZCSGpoU0tmNU1NblpUWXk5alVTNjBSS1o2V29nNFJDbTNqaGZtbjJ5Qm52RTRodndrdF91UFhvbkpzalRGem9ReWpkcHdXemFONXE2bi1WZUl4MTkwdVpEMXhIUERfT3BXaXM0YXNSLUtRMlpuVkdEYldqN0V4VVlvNmplQXBiQQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T16:40:37.000Z",
-      "seenAt": "2026-12-11T10:36:58.352Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "a129bcbf369a33be",
-      "title": "DeepSeek Weighs $250 Billion Valuation Ahead of Potential IPO",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHFYWVVZTUQtZXhsSktRazJlaFhCam9ia2hSSXd1OUY1aGZ5dGdCOFRlQnFCVUFGd3VPdTBWeGNsZURNajFjcnhLbU4xZExTS1lqRFZxd2E0bzRzRlRId1gzUGROX0REdHVNRVM5LVYyWnpBaElfSjNjNFM4M0pzNkpIWTMxeWxJMmlDNUxISnh5WUZtQWVuZEwyR3pwdEM5?oc=5",
-      "outlet": "Modern Diplomacy",
-      "sources": [
-        {
-          "outlet": "Modern Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHFYWVVZTUQtZXhsSktRazJlaFhCam9ia2hSSXd1OUY1aGZ5dGdCOFRlQnFCVUFGd3VPdTBWeGNsZURNajFjcnhLbU4xZExTS1lqRFZxd2E0bzRzRlRId1gzUGROX0REdHVNRVM5LVYyWnpBaElfSjNjNFM4M0pzNkpIWTMxeWxJMmlDNUxISnh5WUZtQWVuZEwyR3pwdEM5?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T16:40:00.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "a9831faae9218d49",
-      "title": "AI health insurer Antidote Health banks $200M funding round, hits $1.2B valuation",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3lkb3dRRVhldUVJM0cxNERydnFWRU5BRTRSZU5aMzBjY3NfbFdnRkVRejBoTDg4aVdWRjNaR0lxSWI1OFVRRnE4eFluOHI0QmRhMmk1OWtKb3RXZkhmUkxzTWJ6TTAwNkFjVHBGRTFwUElxT0xOYnlGMXJ3alc0ZTFyd3BXeDJTLVktQjR1MGJPdjNQNTJiSEI2MTY4akR1RzdCTzAySUh1Wk0ycnd5ZEZOdTEyQQ?oc=5",
-      "outlet": "Fierce Healthcare",
-      "sources": [
-        {
-          "outlet": "Fierce Healthcare",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3lkb3dRRVhldUVJM0cxNERydnFWRU5BRTRSZU5aMzBjY3NfbFdnRkVRejBoTDg4aVdWRjNaR0lxSWI1OFVRRnE4eFluOHI0QmRhMmk1OWtKb3RXZkhmUkxzTWJ6TTAwNkFjVHBGRTFwUElxT0xOYnlGMXJ3alc0ZTFyd3BXeDJTLVktQjR1MGJPdjNQNTJiSEI2MTY4akR1RzdCTzAySUh1Wk0ycnd5ZEZOdTEyQQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T16:15:00.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "27ddc8873cf4a78c",
-      "title": "CoreWeave Plans AI Data Center Campus in Indiantown",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZXeU1OLUEtYTkxUlhHemVPbDUtLWZfM0sySDJCTTlJcjBIbENiZzBPWVpya1FnVnpaMS1HR1ZOUkZMZUU3bXBIQlR3dXkyZmFJa0lDY2t1b2phVjBFU1BWa2kwU3lCTjB1MW02Z3ZxRmJwU3BmUEZYODNjR0RFaHZjMjRpbG80cWpDMUh0cjZhcTVTdkx4YlZvSzFYaDhwNzdGa1JVcm9pYjVpNkhmQlBJTkNYZmJ3WHJDNU9Rbk9fTEJyWlBKSA?oc=5",
-      "outlet": "CoreWeave",
-      "sources": [
-        {
-          "outlet": "CoreWeave",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZXeU1OLUEtYTkxUlhHemVPbDUtLWZfM0sySDJCTTlJcjBIbENiZzBPWVpya1FnVnpaMS1HR1ZOUkZMZUU3bXBIQlR3dXkyZmFJa0lDY2t1b2phVjBFU1BWa2kwU3lCTjB1MW02Z3ZxRmJwU3BmUEZYODNjR0RFaHZjMjRpbG80cWpDMUh0cjZhcTVTdkx4YlZvSzFYaDhwNzdGa1JVcm9pYjVpNkhmQlBJTkNYZmJ3WHJDNU9Rbk9fTEJyWlBKSA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T15:51:41.000Z",
-      "seenAt": "2026-12-11T10:36:58.352Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "3e4a53e34cd82019",
-      "title": "DeepSeek Plans to Nearly Triple Valuation to $250 Billion in Shanghai IPO",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU1NFNC1ZQUJzUXZxVE41MXMwY3Ztc2k1dDNKbE5NNTc2M1IwdnhNblNtNU84M0RINkF0M1N4TWdTR0UxTnhOYnVCUDcwTTBTakpwdXI3LWktRkZzZUtTalBkYWN0dC1FSE5Tb3Y4Uk14ODE0UkNpRkdOMERHTWVIajYxS0VKYzB4Q2VaSEMtQVp3cEdFOU9HSncwV3N5MlNmVDFrT19iallBNUQyd25wdDN3eVhySTk2M0xMQV9iazRjUEdIYXM3eFJ3?oc=5",
-      "outlet": "PYMNTS.com",
-      "sources": [
-        {
-          "outlet": "PYMNTS.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU1NFNC1ZQUJzUXZxVE41MXMwY3Ztc2k1dDNKbE5NNTc2M1IwdnhNblNtNU84M0RINkF0M1N4TWdTR0UxTnhOYnVCUDcwTTBTakpwdXI3LWktRkZzZUtTalBkYWN0dC1FSE5Tb3Y4Uk14ODE0UkNpRkdOMERHTWVIajYxS0VKYzB4Q2VaSEMtQVp3cEdFOU9HSncwV3N5MlNmVDFrT19iallBNUQyd25wdDN3eVhySTk2M0xMQV9iazRjUEdIYXM3eFJ3?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T15:31:34.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "98e8bf0ebf6363f8",
-      "title": "DeepSeek Targets $250 Billion IPO Valuation as AI Listing Race Intensifies",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkFDMmxVckVYRUk0cl9nQ1FLYnVQZ01SbHFfT1NjVk1DcEJNeVBfWGRRbG8tWFJDTmdheUg1aFRlZjNlSjVBZ0tibTVjQ3RyaXotazZhdkZYdDhTbGFRdWRhVWxQZnFTelBNWlRJeGdsZUNBbjlQa0FnWmV6bGR0TFJCTkFQUG5jZjN5YzhTc0JtNDJHSkJGOTNSazNCMkQ4?oc=5",
-      "outlet": "FinanceFeeds",
-      "sources": [
-        {
-          "outlet": "FinanceFeeds",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkFDMmxVckVYRUk0cl9nQ1FLYnVQZ01SbHFfT1NjVk1DcEJNeVBfWGRRbG8tWFJDTmdheUg1aFRlZjNlSjVBZ0tibTVjQ3RyaXotazZhdkZYdDhTbGFRdWRhVWxQZnFTelBNWlRJeGdsZUNBbjlQa0FnWmV6bGR0TFJCTkFQUG5jZjN5YzhTc0JtNDJHSkJGOTNSazNCMkQ4?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T15:27:59.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "92f5f0fdaff9d279",
-      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0dSUl82eEN2UnQ1VFBTOUVGV3o5ZHh1cjZWOGMxbzJVQ3hXTzczWEllZ1NWVzZ1NEU4OUtiZmJFWTlMbFdOV1Fzbi1yN0RzcVg1N21BSW92VHVlTVlHQkVRbHlBaVloX3ZDaTdZTGtYcENLSmdyRGU4b1FYZS13Ujh5MXc3YWhzNDdWdVRFY1Z4LTJtZl8wQmZ5enlCa3hNQVVWVy1IMllKMUl5cGI3enNZcFdRZnVUOTZxNmdkSzFqUC1MeGhzaDZrRnVzSlppLVEwUFk4MzdXUkVkRUVMbXBVMTIyZw?oc=5",
-      "outlet": "MarketWatch",
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd0dSUl82eEN2UnQ1VFBTOUVGV3o5ZHh1cjZWOGMxbzJVQ3hXTzczWEllZ1NWVzZ1NEU4OUtiZmJFWTlMbFdOV1Fzbi1yN0RzcVg1N21BSW92VHVlTVlHQkVRbHlBaVloX3ZDaTdZTGtYcENLSmdyRGU4b1FYZS13Ujh5MXc3YWhzNDdWdVRFY1Z4LTJtZl8wQmZ5enlCa3hNQVVWVy1IMllKMUl5cGI3enNZcFdRZnVUOTZxNmdkSzFqUC1MeGhzaDZrRnVzSlppLVEwUFk4MzdXUkVkRUVMbXBVMTIyZw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T15:23:00.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "b6652095d71e5f46",
-      "title": "ZaiNar Raises $190 Million at $3.5 Billion Valuation to Scale Physical AI Infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEtFMVl2R3RadjBFeE4tR0pQdk1GUW50eG1GZFdpUmE0UnZIRlROdXp5ZGxkRWdnckdoQ0NvZy1LU2N2emVZLVRBa1U4azIyaS02NGRJSmQ0S0lPR29jX25EYTVtaURvazZhZFh4LWdWZVBpbVBMRkZBbHB6c3dQWlJSNDhrbHJRMkE5LXV1bnh4QWVvdHdUeU9qSFdWOVJ4LVhnNHNzWmo1Sy1oU19Pb3FEVE4zZWF0RzQwR2V3WG11bTA?oc=5",
-      "outlet": "citybiz",
-      "sources": [
-        {
-          "outlet": "citybiz",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEtFMVl2R3RadjBFeE4tR0pQdk1GUW50eG1GZFdpUmE0UnZIRlROdXp5ZGxkRWdnckdoQ0NvZy1LU2N2emVZLVRBa1U4azIyaS02NGRJSmQ0S0lPR29jX25EYTVtaURvazZhZFh4LWdWZVBpbVBMRkZBbHB6c3dQWlJSNDhrbHJRMkE5LXV1bnh4QWVvdHdUeU9qSFdWOVJ4LVhnNHNzWmo1Sy1oU19Pb3FEVE4zZWF0RzQwR2V3WG11bTA?oc=5"
-        },
-        {
-          "outlet": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNXNxM3FKSWQ1Y0pDb0lobzNoUS0zYTlLY1MxTGZhTTVqUnhBLTFWOEpPNV9Xdjczb2dCZnFQVl90c0JBZjdPcXJaNTZJTF93MEIyNDIwYmtKM2x2VlhHcHlpTm9HS0pIS1dadHdLOXV6YUxkazhWb1hVcGF5aDJ0R1NR?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T15:03:35.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "2b2068e6c7a2498c",
-      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-      "outlet": "Reuters",
-      "sources": [
-        {
-          "outlet": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T14:43:13.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "6ca75fb1b5fd50f0",
-      "title": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
-      "outlet": "Reuters",
-      "sources": [
-        {
-          "outlet": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T14:34:41.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "943f5ad97e68183d",
-      "title": "DeepSeek targets $250 billion valuation in planned Shanghai IPO",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44NkFGcGMybnFtYlRhR1dmYmlodmlPbHBEbnNKVU9rczhhWW81dlp3Y2hFaGt3MU9kRVBVemJROGVTcFNZNldSajA5UG10bWRsRi1fdWZ5SmQ3eGoxNmVsSlowdzNoc0U?oc=5",
-      "outlet": "www.calcalistech.com",
-      "sources": [
-        {
-          "outlet": "www.calcalistech.com",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44NkFGcGMybnFtYlRhR1dmYmlodmlPbHBEbnNKVU9rczhhWW81dlp3Y2hFaGt3MU9kRVBVemJROGVTcFNZNldSajA5UG10bWRsRi1fdWZ5SmQ3eGoxNmVsSlowdzNoc0U?oc=5"
-        },
-        {
-          "outlet": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzZIdDBFMG1QVkI3S3NIMkNYS0VhRlU3SHNaby1mM3puOGxDQW9wUjNYTGhkOUxDUkFZRnBvQ2F6aFpIQ0lOR2JXZ3k1SDE5b0dYUVBIRnVKZ2FlUXdBYkJzN0cwTnhTbEpZYWlHUGIya1RoTTdUbjNPbVdxVXB1VWtYX2dIYkM2OF9Edl9KeUI?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T14:12:00.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "8d8fa23dc964643d",
-      "title": "ZaiNar raises $190M at $3.5B valuation to power physical AI",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXpmdWRmUGt4MmI3bHQ2WFJaUDlNZnVxdWc0b3QxR0FBak5NamFwMlhxdFVPaF9BRXVDaTY5NlJTLVU1dVdPdWdWaEpheVNkNkE5OEpoVXVQbnlpWGphVXd5YjdYSzA5SGd5OHhleHZ4NmlVbGxVcmpiZUZDZzY4elB4UkVyaXBFZ29MUXpkTE1GZ3hNelE?oc=5",
-      "outlet": "Dealroom",
-      "sources": [
-        {
-          "outlet": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXpmdWRmUGt4MmI3bHQ2WFJaUDlNZnVxdWc0b3QxR0FBak5NamFwMlhxdFVPaF9BRXVDaTY5NlJTLVU1dVdPdWdWaEpheVNkNkE5OEpoVXVQbnlpWGphVXd5YjdYSzA5SGd5OHhleHZ4NmlVbGxVcmpiZUZDZzY4elB4UkVyaXBFZ29MUXpkTE1GZ3hNelE?oc=5"
-        },
-        {
-          "outlet": "Axios",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWFQRzBOXzY5NU5GdU9BT0FEVVV3VlNTb2tnRUh4YXNBcXpxZkM4dVZuM04zZHBpVklnWVZ3bVlZTU9IaDhjNGVSbzNOSkplOGptcXJtZDQyOHdlUTViTm9sajhVWVdfOFhib09nLWJnQkN3UnY0T092NFgyRlk4dndRaWlnb0FFT2RtYlRDT1RWNVE?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T13:48:11.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "63dc61a317ccda40",
-      "title": "DeepSeek is weighing a valuation of around $250 billion for its Shanghai IPO",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tNWNXWFFKUG5aQm5TVnRVUGxlMzlITlR4U2lWcHhIMUZBOHZaa2NEaU5GQzdBWEtadFZURXRqTWs5VVhpVndjMzkxZFJKOFIxSDk5YWZTYkNuZ0JlUHlUcWUwY2poLWNOWTVOSjNXTmtDZjg?oc=5",
-      "outlet": "Quartz",
-      "sources": [
-        {
-          "outlet": "Quartz",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tNWNXWFFKUG5aQm5TVnRVUGxlMzlITlR4U2lWcHhIMUZBOHZaa2NEaU5GQzdBWEtadFZURXRqTWs5VVhpVndjMzkxZFJKOFIxSDk5YWZTYkNuZ0JlUHlUcWUwY2poLWNOWTVOSjNXTmtDZjg?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T13:25:31.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "e02f7192b69cf5c1",
-      "title": "DeepSeek Wants a $250 Billion I.P.O. Z.ai Is Worth a Tenth of That.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XMjY4QXcwdUVuT3Qzakt4Mmp3bm9sX3piNGxoVFRkZkgtOVVCS19PNkRXREZ0WnVJWHBRWm4zQk9NS25xS1pkZzZRckZ0YzJKcF9Fc195UGxCT2F6ckJzWGwtcE55Qk55bHlQSTFXYUFKeUk?oc=5",
-      "outlet": "www.trendingtopics.eu",
-      "sources": [
-        {
-          "outlet": "www.trendingtopics.eu",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XMjY4QXcwdUVuT3Qzakt4Mmp3bm9sX3piNGxoVFRkZkgtOVVCS19PNkRXREZ0WnVJWHBRWm4zQk9NS25xS1pkZzZRckZ0YzJKcF9Fc195UGxCT2F6ckJzWGwtcE55Qk55bHlQSTFXYUFKeUk?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T13:16:58.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "china",
-      "materiality": 2
-    },
-    {
-      "id": "c970768b143cf0ee",
-      "title": "UBS Estimates 2028 AI Capital Expenditures at $1.5 Trillion, $600 Billion Below Sell-Side Forecasts",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6U2JIUzdYdDZSN0ZJRkg1UE9qTElkc0xzLXlESDdDTklTRlF4ZHc2Q3E4M1JMMHFUYXcwRHNWMmMzVGRYejhDVXQtLVdIYWU2czZoLU0tbUNtWjlZM0YxR2hfajNjbzBudjRtNTlXelo1ZHhfOGc?oc=5",
-      "outlet": "BigGo Finance",
-      "sources": [
-        {
-          "outlet": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6U2JIUzdYdDZSN0ZJRkg1UE9qTElkc0xzLXlESDdDTklTRlF4ZHc2Q3E4M1JMMHFUYXcwRHNWMmMzVGRYejhDVXQtLVdIYWU2czZoLU0tbUNtWjlZM0YxR2hfajNjbzBudjRtNTlXelo1ZHhfOGc?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T13:05:00.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "ca0942850b1f5b0d",
-      "title": "DeepSeek stock listing could happen in Shanghai as AI startup eyes February IPO filing date: report",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFlxSkM2SUdsSy04cFdwNmxJQ1B1U2dZMGxjZzFpVmFCRkttSDZ4dndmWUs4UC1oTksxRllERk53OWFjXzU0b3pGZUN0UTNQQmh6d1ZjOWdGYnFaTE03eWg3RXg5Y1l1M3h2RHdMWWt6Vi1KWEJ5S04tLUlySWpQY2ktOS12QWxnQzd2a21vWWM2OHRBWDVaTlRMZm1PaElPM3E0?oc=5",
-      "outlet": "Fast Company",
-      "sources": [
-        {
-          "outlet": "Fast Company",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFlxSkM2SUdsSy04cFdwNmxJQ1B1U2dZMGxjZzFpVmFCRkttSDZ4dndmWUs4UC1oTksxRllERk53OWFjXzU0b3pGZUN0UTNQQmh6d1ZjOWdGYnFaTE03eWg3RXg5Y1l1M3h2RHdMWWt6Vi1KWEJ5S04tLUlySWpQY2ktOS12QWxnQzd2a21vWWM2OHRBWDVaTlRMZm1PaElPM3E0?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T13:03:41.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "29a981084ba67e7b",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "outlet": "TechCrunch AI",
-      "sources": [
-        {
-          "outlet": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
-        },
-        {
-          "outlet": "TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWhYRkUwRVYweHRpbk1uVlNCb3luZ1dnRUYwU0c2OG00RUlJNHdqTGJKM2o2UzJ4bzlzcmdwMU9PMllGN1pISW1UZDgzOW5KWVI0Y2lfNmdwZldiRGdHRy1RaUdqLVEyS1dIcG1vVmszUjYyOURYU2hUdzJqeHhrSkluNHlBU0N3RERoeEVmZHpOZ2ZUaHFWcGQwS2loaTRyOVZETjJ2V1dBdw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "6a58979e97ff82f9",
-      "title": "SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition — residents boo approval after nearly 10-hour hearing, which saw concerns raised over water, power, and wildlife",
-      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOREhOUUdOYjVsSjlSVURRbVBMU1FWZk5ROTJpX0ItN1hLa0pfQ21zdnNSc19HLUFFS3hvTmpWN3Ytb0xqeDRrbkJwR1NPYlZwNHhraXpKbW1tcWdvaWRCTGRSb0ljT1Zad0hfckhtVDROZmVYcXBYQ3pNa2lIZUxuYlp2QVZYMFhEOFlnZ2FhTjhLVjYyUi0xWVcxYVJLcWppTkU3MEI2bEtSTUh4bWZkcnlCZ21RUTJJcG1YVlZmR2RNMHQybjQwWkVnckZyTkxBUG1Dd29LODBSZ2R1UGt3M29vd1N6elJ2azZ4S1l3Q2RLTXFSNktHa2d2QTRhdG5JUElQeGZUSjJlQTk5TlNXWkk2N2VfQlRpUWhZZTR0VzBLVloydXd5ZFFMdUlZQXl6VUFUeGxhY1BZaFVmc3ZPM2wxTnZiN05BZWE0YW9YYnROUUlBWlBNUGZZcU9LMTRhOVpWWFF1alBSejN2RW9tNllaX3BndjhNWE84S19FY0liWHJPdzc1YlVmbGZSMGVTZlpVZy1DYXZDT2dmMnJnRA?oc=5",
-      "outlet": "Tom's Hardware",
-      "sources": [
-        {
-          "outlet": "Tom's Hardware",
-          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOREhOUUdOYjVsSjlSVURRbVBMU1FWZk5ROTJpX0ItN1hLa0pfQ21zdnNSc19HLUFFS3hvTmpWN3Ytb0xqeDRrbkJwR1NPYlZwNHhraXpKbW1tcWdvaWRCTGRSb0ljT1Zad0hfckhtVDROZmVYcXBYQ3pNa2lIZUxuYlp2QVZYMFhEOFlnZ2FhTjhLVjYyUi0xWVcxYVJLcWppTkU3MEI2bEtSTUh4bWZkcnlCZ21RUTJJcG1YVlZmR2RNMHQybjQwWkVnckZyTkxBUG1Dd29LODBSZ2R1UGt3M29vd1N6elJ2azZ4S1l3Q2RLTXFSNktHa2d2QTRhdG5JUElQeGZUSjJlQTk5TlNXWkk2N2VfQlRpUWhZZTR0VzBLVloydXd5ZFFMdUlZQXl6VUFUeGxhY1BZaFVmc3ZPM2wxTnZiN05BZWE0YW9YYnROUUlBWlBNUGZZcU9LMTRhOVpWWFF1alBSejN2RW9tNllaX3BndjhNWE84S19FY0liWHJPdzc1YlVmbGZSMGVTZlpVZy1DYXZDT2dmMnJnRA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T12:35:47.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "fe89633c69fb7e10",
-      "title": "DeepSeek Reportedly Targets $250B Valuation For Shanghai IPO — Nearly Triple Its October Valuation",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHotb0tPWG1UaEc4ZTNaeV8tRGpRWU1hZEh2c21XZWctSmxPa2VXbzlrWV8zZnlpLThqb0FLT2JNWUVObXpXdkVuWjJnaU02R3RhZU5zVUN6dkJtdW5tUEYzWkUyVEUtdFFHNVN0UUxmX2UyN1h2WXNOYnhXVTlwUDBkQXFDTGxHWEtaZjNuRmU3Y3hoMW5CblJzQ1NCRnpMc253QkE1T2Ytdw?oc=5",
-      "outlet": "Yahoo Finance",
-      "sources": [
-        {
-          "outlet": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHotb0tPWG1UaEc4ZTNaeV8tRGpRWU1hZEh2c21XZWctSmxPa2VXbzlrWV8zZnlpLThqb0FLT2JNWUVObXpXdkVuWjJnaU02R3RhZU5zVUN6dkJtdW5tUEYzWkUyVEUtdFFHNVN0UUxmX2UyN1h2WXNOYnhXVTlwUDBkQXFDTGxHWEtaZjNuRmU3Y3hoMW5CblJzQ1NCRnpMc253QkE1T2Ytdw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T12:02:13.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "0ede523262869353",
-      "title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
-      "url": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
-      "outlet": "Datacenter Dynamics",
-      "sources": [
-        {
-          "outlet": "Datacenter Dynamics",
-          "url": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/"
-        }
-      ],
-      "publishedAt": "2026-12-10T11:26:47.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "e3a9b1d0d6fd6ba8",
-      "title": "DeepSeek aims for IPO valuation of 250 billion",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOelN4cVZhSVZFRlVWRXQxZGRHODA5bFU5R1pPQTh6V3RxRWlJRVJEcUVSSm5hNl9EWGs1cURoazc3WERjQS10cjlWeEFFMnJBaElJTW5aUXNKRU1IYXVaMWJIRUVZaVl0LVItQzZXWTAtdmUySzM0MUlYOXY5MXQ5cklPODBvTDMyT2tFZldrTENtaHhraUZyOA?oc=5",
-      "outlet": "Techzine Global",
-      "sources": [
-        {
-          "outlet": "Techzine Global",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOelN4cVZhSVZFRlVWRXQxZGRHODA5bFU5R1pPQTh6V3RxRWlJRVJEcUVSSm5hNl9EWGs1cURoazc3WERjQS10cjlWeEFFMnJBaElJTW5aUXNKRU1IYXVaMWJIRUVZaVl0LVItQzZXWTAtdmUySzM0MUlYOXY5MXQ5cklPODBvTDMyT2tFZldrTENtaHhraUZyOA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T11:21:44.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "db865442890d0ac7",
-      "title": "Chinese AI champion DeepSeek said to target US$250b valuation in Shanghai IPO",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcE4tOXAxY0xMSnlkS2J2d1hxclp2MnJFejVoQko3WVpIbXZqUmNLeHF0R0t4Q185U1RzSklaM2ZJQTFqX1ZjNF9FbG82bEZVNWg3MXJYRllZYVpvUEZLMFpSMGR1MTZBN1ZOSGFOazVCRkppRjBwbzYwQUJoZFV2aXpSMjM5THplN1RoVzFYVEdQREJQMnZkVjVwdHN4ZlZHel85dnRDNkoxbEp2a2RadlVaVVhqeWNkSWV30gG7AUFVX3lxTE1PRVBuQTJLeDNyTG1wbjctbk00QWxmNmVCQmUzY3l4SGJ5cko0NVpjWTRqM2w1cDRPemtVSkhOX1BETEUtZFlNOWtBOUY5MThRYUJ6Qm1Tb2hBTHNKLVZVQWszS0RPMzRoR1B3YnItXy1tOXVmeEZDVVdfSVk2dmJUb1VONnZCa1Vta1V5WG5ULS12U0c3TW40TWRxamxnYzYwMW9HZ0ZsZ2hQSjVraDcwUWhMckcxa0VBeXM?oc=5",
-      "outlet": "South China Morning Post",
-      "sources": [
-        {
-          "outlet": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcE4tOXAxY0xMSnlkS2J2d1hxclp2MnJFejVoQko3WVpIbXZqUmNLeHF0R0t4Q185U1RzSklaM2ZJQTFqX1ZjNF9FbG82bEZVNWg3MXJYRllZYVpvUEZLMFpSMGR1MTZBN1ZOSGFOazVCRkppRjBwbzYwQUJoZFV2aXpSMjM5THplN1RoVzFYVEdQREJQMnZkVjVwdHN4ZlZHel85dnRDNkoxbEp2a2RadlVaVVhqeWNkSWV30gG7AUFVX3lxTE1PRVBuQTJLeDNyTG1wbjctbk00QWxmNmVCQmUzY3l4SGJ5cko0NVpjWTRqM2w1cDRPemtVSkhOX1BETEUtZFlNOWtBOUY5MThRYUJ6Qm1Tb2hBTHNKLVZVQWszS0RPMzRoR1B3YnItXy1tOXVmeEZDVVdfSVk2dmJUb1VONnZCa1Vta1V5WG5ULS12U0c3TW40TWRxamxnYzYwMW9HZ0ZsZ2hQSjVraDcwUWhMckcxa0VBeXM?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T10:42:05.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "537918da1ba7a29e",
-      "title": "Nscale and Anyscale end acquisition talks, construction paused at Anthropic Monarch campus",
-      "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
-      "outlet": "Datacenter Dynamics",
-      "sources": [
-        {
-          "outlet": "Datacenter Dynamics",
-          "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
-        }
-      ],
-      "publishedAt": "2026-12-10T10:27:00.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "9e694b28f9763f5f",
-      "title": "DeepSeek Plans IPO at $250 Billion Valuation, Report Says",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzlsZFNNVmFLRFVBYUxIY3NkWjdxaVZQN2UzUnhiTU5LelFENUtDemlSZVp6NzEzVmt5c3hjYXpZUUxpNS03UkN0OFhXeWNIZ3F3UG5TZ0tPZ2sxZEFtTkszSXRCc2hjOGkxaTBGb1N0YnlxOXhmamZYOGdUNUx6V3YxbmJTS3JsRzVWZ3Y0ZjFmQ0dPLVB2dGU1dFRINmt0NnotUm1VUzYtdTFJNTVv?oc=5",
-      "outlet": "Bloomberg",
-      "sources": [
-        {
-          "outlet": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzlsZFNNVmFLRFVBYUxIY3NkWjdxaVZQN2UzUnhiTU5LelFENUtDemlSZVp6NzEzVmt5c3hjYXpZUUxpNS03UkN0OFhXeWNIZ3F3UG5TZ0tPZ2sxZEFtTkszSXRCc2hjOGkxaTBGb1N0YnlxOXhmamZYOGdUNUx6V3YxbmJTS3JsRzVWZ3Y0ZjFmQ0dPLVB2dGU1dFRINmt0NnotUm1VUzYtdTFJNTVv?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T10:10:28.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "a362ce0b051b7ea7",
-      "title": "Big Tech’s 2026 AI Capex Reaches $725B After Earnings",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZEJfRS02LThMZ21MdWp3OWVyS3BzSmZFemR2QWtsWG00enJaNTdGbWY4X010WjVpVUFHWEt0TW9NcDhEcWpmNTZMUmZCcTI5ZW9KdkFWMkplY3pYOC1XWWNPUEZsSG12anRETEVxVFVNVGE3UXRJRkRTNnNlR0dmcmpDRzJpM3QyYkhNR3pOWEdFaU5XRjNteS1td2dTSXM?oc=5",
-      "outlet": "shattered.io",
-      "sources": [
-        {
-          "outlet": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZEJfRS02LThMZ21MdWp3OWVyS3BzSmZFemR2QWtsWG00enJaNTdGbWY4X010WjVpVUFHWEt0TW9NcDhEcWpmNTZMUmZCcTI5ZW9KdkFWMkplY3pYOC1XWWNPUEZsSG12anRETEVxVFVNVGE3UXRJRkRTNnNlR0dmcmpDRzJpM3QyYkhNR3pOWEdFaU5XRjNteS1td2dTSXM?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T09:05:19.000Z",
-      "seenAt": "2026-12-11T10:36:58.352Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "6b38de97ea8f7c61",
-      "title": "Magic lays off a third of staff and rejects a $10 billion valuation in a major AI safety pivot",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHU5cHFiWDJkTzN6X0kya1pNWW1fMUtNenF3ZFgwa196TVlzUVA0OWVreXhjRVF2UTlVZlpYelYxSjdaTHZRMURwWFdPVnJETGk3R09yNUdQWWVmQ284blkwdlVNSWgyWTQtYUNOeWtaR0FIdlRFUEdwV2JCMDNLQzVR?oc=5",
-      "outlet": "Business Insider",
-      "sources": [
-        {
-          "outlet": "Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHU5cHFiWDJkTzN6X0kya1pNWW1fMUtNenF3ZFgwa196TVlzUVA0OWVreXhjRVF2UTlVZlpYelYxSjdaTHZRMURwWFdPVnJETGk3R09yNUdQWWVmQ284blkwdlVNSWgyWTQtYUNOeWtaR0FIdlRFUEdwV2JCMDNLQzVR?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T01:12:00.000Z",
-      "seenAt": "2026-12-10T20:10:12.141Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "1a0feb354722ac3a",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "outlet": "TechCrunch AI",
-      "sources": [
-        {
-          "outlet": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
-        }
-      ],
-      "publishedAt": "2026-12-10T00:38:14.000Z",
-      "seenAt": "2026-12-10T03:37:08.423Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "1987a20779dae56d",
-      "title": "Nscale to pause Mason County data center campus construction until financing secured",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOQkRYa25FTzBISjhUV1ZWRmt2bE0tcTJoN1NrbVlPUmtWNkhRVmlNbm1rREdXeE1xS0pLN2NGR0s1RnFLN0tOdENBaXpqRDk4LVBjN0Yyb05OYVU0cDV1b3hFdTdkallTSTBZSTc3TnVUY1E1NHRjeElzWXJ0N1dEYTNKQms3Qy14X3ZqUjc5WkV1VUxLSHpPY0ZqcGdrUno3a29CcUNhZXJoazhXb2JKdEQtVXZxc19KR0h1YVMzU3VtcjRCWURKUFRHOGRDN2J0YzVEVWVJN3dxNEhEX0xzN3JfdlBGMGozdWtBa21BcHQ1QWZNcGZUanhVV2lRUzJ0Ul9PRmwzOTJOd3ZRbFZ3RFVWSS00YVBvWlNuMg?oc=5",
-      "outlet": "Charleston Gazette-Mail",
-      "sources": [
-        {
-          "outlet": "Charleston Gazette-Mail",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOQkRYa25FTzBISjhUV1ZWRmt2bE0tcTJoN1NrbVlPUmtWNkhRVmlNbm1rREdXeE1xS0pLN2NGR0s1RnFLN0tOdENBaXpqRDk4LVBjN0Yyb05OYVU0cDV1b3hFdTdkallTSTBZSTc3TnVUY1E1NHRjeElzWXJ0N1dEYTNKQms3Qy14X3ZqUjc5WkV1VUxLSHpPY0ZqcGdrUno3a29CcUNhZXJoazhXb2JKdEQtVXZxc19KR0h1YVMzU3VtcjRCWURKUFRHOGRDN2J0YzVEVWVJN3dxNEhEX0xzN3JfdlBGMGozdWtBa21BcHQ1QWZNcGZUanhVV2lRUzJ0Ul9PRmwzOTJOd3ZRbFZ3RFVWSS00YVBvWlNuMg?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
       "seenAt": "2026-12-10T20:10:12.141Z",
       "panel": "energy",
       "materiality": 2
