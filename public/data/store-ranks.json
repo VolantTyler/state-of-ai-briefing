@@ -1463,6 +1463,25 @@
         "claude": 22,
         "gemini": 43
       }
+    },
+    {
+      "date": "2026-12-16",
+      "iosDepth": 100,
+      "androidDepth": 100,
+      "ios": {
+        "muse": 2,
+        "chatgpt": 4,
+        "claude": 8,
+        "gemini": 10,
+        "grok": 58,
+        "metaai": 82
+      },
+      "android": {
+        "muse": 1,
+        "chatgpt": 2,
+        "claude": 22,
+        "gemini": 38
+      }
     }
   ]
 }
