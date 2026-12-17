@@ -1,20 +1,40 @@
 {
  "lastScan": {
-  "at": "2026-12-16T23:14:29.873Z",
-  "fetched": 335,
-  "considered": 46,
-  "triaged": 46,
-  "added": 26,
-  "estimatedUsd": 0.002129,
+  "at": "2026-12-17T06:34:08.643Z",
+  "fetched": 334,
+  "considered": 33,
+  "triaged": 33,
+  "added": 18,
+  "estimatedUsd": 0.001465,
   "model": "claude-haiku-5-5",
   "error": null,
   "escalated": [
-   "valuations"
+   "energy"
   ],
   "escalationSkipped": [
    {
-    "id": "dbe0379add2896eb",
-    "reason": "daily limit 3"
+    "id": "d94f370e124cfba9",
+    "reason": "valuations refreshed under 12h ago"
+   },
+   {
+    "id": "738b7459007739ab",
+    "reason": "valuations refreshed under 12h ago"
+   },
+   {
+    "id": "bd343d208378ac51",
+    "reason": "valuations refreshed under 12h ago"
+   },
+   {
+    "id": "78283ac90c189a20",
+    "reason": "valuations refreshed under 12h ago"
+   },
+   {
+    "id": "d29b7ac4e31d7c76",
+    "reason": "valuations refreshed under 12h ago"
+   },
+   {
+    "id": "38b0dbae34593529",
+    "reason": "valuations refreshed under 12h ago"
    }
   ],
   "escalationError": null,
@@ -25,103 +45,89 @@
     "id": "openai",
     "ok": true,
     "count": 40,
-    "ms": 160
+    "ms": 114
    },
    {
     "id": "techcrunch-ai",
     "ok": true,
     "count": 20,
-    "ms": 116
+    "ms": 93
    },
    {
     "id": "dcd",
     "ok": true,
     "count": 20,
-    "ms": 154
+    "ms": 106
    },
    {
     "id": "dcf",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 291
+    "ms": 311
    },
    {
     "id": "register-dc",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 414
+    "ms": 297
    },
    {
     "id": "nvidia",
     "ok": true,
     "count": 20,
-    "ms": 316
+    "ms": 342
    },
    {
     "id": "gn-labs",
     "ok": true,
     "count": 40,
-    "ms": 705
+    "ms": 593
    },
    {
     "id": "gn-ipo",
     "ok": true,
     "count": 40,
-    "ms": 659
+    "ms": 709
    },
    {
     "id": "gn-dc",
     "ok": true,
     "count": 40,
-    "ms": 663
+    "ms": 614
    },
    {
     "id": "gn-capex",
     "ok": true,
     "count": 31,
-    "ms": 567
+    "ms": 538
    },
    {
     "id": "gn-milestones",
     "ok": true,
     "count": 40,
-    "ms": 546
+    "ms": 523
    },
    {
     "id": "hn",
     "ok": true,
     "count": 40,
-    "ms": 1018
+    "ms": 600
    },
    {
     "id": "gdelt",
-    "ok": true,
-    "count": 1,
-    "ms": 14065
+    "ok": false,
+    "error": "fetch failed",
+    "ms": 10096
    },
    {
     "id": "edgar",
     "ok": true,
     "count": 3,
-    "ms": 644
+    "ms": 495
    }
   ]
  },
  "escalations": [
-  {
-   "at": "2026-12-10T03:37:08.423Z",
-   "job": "valuations",
-   "urls": [
-    "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
-   ]
-  },
-  {
-   "at": "2026-12-10T03:37:08.423Z",
-   "job": "energy",
-   "urls": [
-    "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center/"
-   ]
-  },
   {
    "at": "2026-12-10T20:10:12.141Z",
    "job": "valuations",
@@ -228,6 +234,13 @@
     "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcE9QVTFYZUJUUE9mZE9DREpTQVUzM2lPQVRLTWFFYndMQnRFWU5kbFZCVTUxb0RVNVdoZ0dHTjlqZVA0anlrZ3dudHZVQnBwZWlMSGhQZkZtNVd5NUJqVFhBempadzlpMUMyc1luM0ZQa29BZkZJQlBZelN3eWx3aHJPMjNBd19lU2NtS0x3?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH?oc=5"
+   ]
+  },
+  {
+   "at": "2026-12-17T06:34:08.643Z",
+   "job": "energy",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0RiNkw0Y1VXbzR5MHZ5NXUwdXh0c09RNTktdzNwSjNhZG03NUJOWndZOWl3ZW9YY3FPZjRzejRObHZfMXU5TXdlRFVxbVZuRjkzcDVocmhQQmtYVlZ0SUtNdHcwaVlNUHpFRzVHWFBZOXBlemo4czNsVXJBa1MwNFl3bDk3anJBLXUtYWtvMWlSRVppc2dhaC15bjZKQ0R1RUF6TG8wc2Z4UQ?oc=5"
    ]
   }
  ],
@@ -3425,6 +3438,72 @@
   "212e2850202878e5": "2026-12-16T23:14:29.873Z",
   "c5239a261953d828": "2026-12-16T23:14:29.873Z",
   "88e58bc2a4b8db7a": "2026-12-16T23:14:29.873Z",
-  "c0248bc467732a3f": "2026-12-16T23:14:29.873Z"
+  "c0248bc467732a3f": "2026-12-16T23:14:29.873Z",
+  "5d5f694a882697b1": "2026-12-17T06:34:08.643Z",
+  "9ca6899c515891e1": "2026-12-17T06:34:08.643Z",
+  "24a0d41551237b4e": "2026-12-17T06:34:08.643Z",
+  "194c782a0c4e6293": "2026-12-17T06:34:08.643Z",
+  "2418c6cb6271a4b4": "2026-12-17T06:34:08.643Z",
+  "1d59a51a9bd8a0c3": "2026-12-17T06:34:08.643Z",
+  "c94a088c649e3ead": "2026-12-17T06:34:08.643Z",
+  "ec1c424db158a809": "2026-12-17T06:34:08.643Z",
+  "43ddbaea9dd4a84c": "2026-12-17T06:34:08.643Z",
+  "1d0d52304cde8bda": "2026-12-17T06:34:08.643Z",
+  "d2741acfdde2b25f": "2026-12-17T06:34:08.643Z",
+  "032b6aeeb219732f": "2026-12-17T06:34:08.643Z",
+  "266b7e921695cd8c": "2026-12-17T06:34:08.643Z",
+  "18b38220ed0e1d2f": "2026-12-17T06:34:08.643Z",
+  "4a89fbcffc99f0ec": "2026-12-17T06:34:08.643Z",
+  "5a81b2ecb3fc74e3": "2026-12-17T06:34:08.643Z",
+  "deea81b1065b1d56": "2026-12-17T06:34:08.643Z",
+  "6d944ebe8d37a0f9": "2026-12-17T06:34:08.643Z",
+  "99e4739a07054b6a": "2026-12-17T06:34:08.643Z",
+  "15b966cd261513e8": "2026-12-17T06:34:08.643Z",
+  "b8f966f449f07440": "2026-12-17T06:34:08.643Z",
+  "7b12b8e9d9a3416f": "2026-12-17T06:34:08.643Z",
+  "c0e1f60117f46609": "2026-12-17T06:34:08.643Z",
+  "b5bd8a025f35173b": "2026-12-17T06:34:08.643Z",
+  "3d0c313841b4bf20": "2026-12-17T06:34:08.643Z",
+  "ae943c8f3d36a08c": "2026-12-17T06:34:08.643Z",
+  "c9db9385ff1fa206": "2026-12-17T06:34:08.643Z",
+  "a71bd5054116df99": "2026-12-17T06:34:08.643Z",
+  "a495c873ee90a1de": "2026-12-17T06:34:08.643Z",
+  "0ec7b7a90b0186e7": "2026-12-17T06:34:08.643Z",
+  "225e0b0a3596056c": "2026-12-17T06:34:08.643Z",
+  "1345cb6fc985b4e9": "2026-12-17T06:34:08.643Z",
+  "3e6fb9a15550c9c9": "2026-12-17T06:34:08.643Z",
+  "d94f370e124cfba9": "2026-12-17T06:34:08.643Z",
+  "1c695f149095082e": "2026-12-17T06:34:08.643Z",
+  "4167d5cac1be1ab3": "2026-12-17T06:34:08.643Z",
+  "4ea6466123648548": "2026-12-17T06:34:08.643Z",
+  "b069117b1c230111": "2026-12-17T06:34:08.643Z",
+  "738b7459007739ab": "2026-12-17T06:34:08.643Z",
+  "bd343d208378ac51": "2026-12-17T06:34:08.643Z",
+  "78283ac90c189a20": "2026-12-17T06:34:08.643Z",
+  "d29b7ac4e31d7c76": "2026-12-17T06:34:08.643Z",
+  "d8c1850b1822fecb": "2026-12-17T06:34:08.643Z",
+  "a9209d97025e352d": "2026-12-17T06:34:08.643Z",
+  "292750eeaf8dbc57": "2026-12-17T06:34:08.643Z",
+  "c59e41eb1991ac7f": "2026-12-17T06:34:08.643Z",
+  "d4b52cc50c67bc6d": "2026-12-17T06:34:08.643Z",
+  "307743ea0bc7ebd4": "2026-12-17T06:34:08.643Z",
+  "1602d01abd2f81da": "2026-12-17T06:34:08.643Z",
+  "aa5f5198aba59938": "2026-12-17T06:34:08.643Z",
+  "624cc6e8f0812054": "2026-12-17T06:34:08.643Z",
+  "5da931dc2516dd9d": "2026-12-17T06:34:08.643Z",
+  "ec74fee7935418f8": "2026-12-17T06:34:08.643Z",
+  "4fade53e5916594a": "2026-12-17T06:34:08.643Z",
+  "1a1d72dd3d5e54e1": "2026-12-17T06:34:08.643Z",
+  "8ab41d629a465d09": "2026-12-17T06:34:08.643Z",
+  "38b0dbae34593529": "2026-12-17T06:34:08.643Z",
+  "cff11e8bec70ab7a": "2026-12-17T06:34:08.643Z",
+  "f0e49ac2207f98e4": "2026-12-17T06:34:08.643Z",
+  "8313b8ebb04337ba": "2026-12-17T06:34:08.643Z",
+  "8863cea48a84fad5": "2026-12-17T06:34:08.643Z",
+  "45f83cad998d5373": "2026-12-17T06:34:08.643Z",
+  "d2fc2fd97f773a5c": "2026-12-17T06:34:08.643Z",
+  "48bbf79e82420bee": "2026-12-17T06:34:08.643Z",
+  "4eaa958e28f481ab": "2026-12-17T06:34:08.643Z",
+  "7ae2946bb0aa9f2e": "2026-12-17T06:34:08.643Z"
  }
 }
