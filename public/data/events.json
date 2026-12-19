@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-19T14:37:30.255Z",
+  "updatedAt": "2026-12-19T19:57:28.508Z",
   "events": [
+    {
+      "id": "5e2ca0e5e25b89f2",
+      "title": "Anthropic's rally makes its seven founders worth nearly $260 billion on paper",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13Z0tHR2hHdHBwZFE5R3NTeWw0N2tQQzFRN0FsNHp5Si00eUo2Nk9UckRzaTI4V1NJVGhvTkFiaGFicWU5UE1aRnY4RkxTMVZZNzFkOFRUSUFhWHZ3OWtDdEFrZlF1UnlX?oc=5",
+      "outlet": "CTech",
+      "sources": [
+        {
+          "outlet": "CTech",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13Z0tHR2hHdHBwZFE5R3NTeWw0N2tQQzFRN0FsNHp5Si00eUo2Nk9UckRzaTI4V1NJVGhvTkFiaGFicWU5UE1aRnY4RkxTMVZZNzFkOFRUSUFhWHZ3OWtDdEFrZlF1UnlX?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T18:48:00.000Z",
+      "seenAt": "2026-12-19T19:57:28.508Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "b9e8a2e699705558",
+      "title": "Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6%",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlNjam9QVDBqVkw5dkpzcTQ5YXdYbGF2NDAwb1lnNENRQ3haWkNNV3JZdjdiUGx1S0VRT19YOTBrTXlwVEFKOTJnVlhoYXpaY0VQNml6eHYtWWJISHFJZXJGMjJfVlROZnFVSmRUanFJejhqcG9hRmZvWVF5RElhZGtMdHU1dWhwaEI3bHEwU2dhXzVINkZHdUNyTU5aV2E1TS1r?oc=5",
+      "outlet": "shattered.io",
+      "sources": [
+        {
+          "outlet": "shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlNjam9QVDBqVkw5dkpzcTQ5YXdYbGF2NDAwb1lnNENRQ3haWkNNV3JZdjdiUGx1S0VRT19YOTBrTXlwVEFKOTJnVlhoYXpaY0VQNml6eHYtWWJISHFJZXJGMjJfVlROZnFVSmRUanFJejhqcG9hRmZvWVF5RElhZGtMdHU1dWhwaEI3bHEwU2dhXzVINkZHdUNyTU5aV2E1TS1r?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T17:18:13.000Z",
+      "seenAt": "2026-12-19T19:57:28.508Z",
+      "panel": "markets",
+      "materiality": 2
+    },
+    {
+      "id": "07a214e99eafd19c",
+      "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk's SpaceX. Here's Which Stock Has the Edge",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaFB3OUdCRlpzeXAxMUVCbWUwLV9DVktsYTFBNFBrY0dONVBScE85eldDbWl2LVBRSTdkNVlWUFl5THZpSXZaYUxubTNIVEtSbUpYRG1hZlFxUTRKN1RUeFB0Q2tvb3lvaVlnMTZEd3poX2xXaHRiZHU3NHhUREpLNGdKOV9BdjgwbU9aejl2WVhyYWdWbUhnbjRSWTExb1dta0s1UDFrd1FUWXp0emxJenlvMlNrZHN0a09LcTBnNFdxRlItUDNNeWNIYmVZejV0c1VvS1RFUm5FWTFQRm1oMlZlR1pULWhnekhmanlrT3pVVzE0clV3T3JDc1RWZHN3RUg1VElKTlVlVmp2NkI0cQ?oc=5",
+      "outlet": "24/7 Wall St.",
+      "sources": [
+        {
+          "outlet": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaFB3OUdCRlpzeXAxMUVCbWUwLV9DVktsYTFBNFBrY0dONVBScE85eldDbWl2LVBRSTdkNVlWUFl5THZpSXZaYUxubTNIVEtSbUpYRG1hZlFxUTRKN1RUeFB0Q2tvb3lvaVlnMTZEd3poX2xXaHRiZHU3NHhUREpLNGdKOV9BdjgwbU9aejl2WVhyYWdWbUhnbjRSWTExb1dta0s1UDFrd1FUWXp0emxJenlvMlNrZHN0a09LcTBnNFdxRlItUDNNeWNIYmVZejV0c1VvS1RFUm5FWTFQRm1oMlZlR1pULWhnekhmanlrT3pVVzE0clV3T3JDc1RWZHN3RUg1VElKTlVlVmp2NkI0cQ?oc=5"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWl9HbVNkLUV1Ym9CVkhLREVjWUVCanNTNWhlNnhLTFVTaGsyODRhWGM4NXRveTVVTDBDaDN5aVhrRE1xdlVmV2lUc3B1S0ZqdWdrNV9qVFVyY0FtdlU2VHc3NXROeDVpOHlMQU44dXlaOG9pS3hFbnRGSlNybk92aUprMHZwaExGeno4LUk3Y3V2TWtoYTlGRkhYNG5xdXRJcXc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T16:47:00.000Z",
+      "seenAt": "2026-12-19T19:57:28.508Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
+    {
+      "id": "8d26a970a99045d2",
+      "title": "Bernstein: Only 34% of 586 GW of Data Center Plans Credible",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmdSQTQ0R3VYLUJyUC1Gc2MxV0M5cTFBTG9ndmhTTFAxdFkxWkJHeVcwNVg4S01qOG9RNEhWRllZd0libmZ5YVV2QldkeXU0cE1sOFE1bFc2OFhBRmxuMGtqbTc4eXZ1Z2VVdUpVS3pVcEpMeFhfMWM2Ry1KMDA4VWt3MEFxNlN4TG1PRU9R?oc=5",
+      "outlet": "FourWeekMBA",
+      "sources": [
+        {
+          "outlet": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmdSQTQ0R3VYLUJyUC1Gc2MxV0M5cTFBTG9ndmhTTFAxdFkxWkJHeVcwNVg4S01qOG9RNEhWRllZd0libmZ5YVV2QldkeXU0cE1sOFE1bFc2OFhBRmxuMGtqbTc4eXZ1Z2VVdUpVS3pVcEpMeFhfMWM2Ry1KMDA4VWt3MEFxNlN4TG1PRU9R?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T15:33:56.000Z",
+      "seenAt": "2026-12-19T19:57:28.508Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "1e8a1caf31b885fd",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
+      "outlet": "The Decoder",
+      "sources": [
+        {
+          "outlet": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T14:30:32.000Z",
+      "seenAt": "2026-12-19T19:57:28.508Z",
+      "panel": "models",
+      "materiality": 2
+    },
     {
       "id": "4fb9ae64c2fa6849",
       "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
@@ -282,6 +366,22 @@
       "materiality": 3
     },
     {
+      "id": "7d55656926d32253",
+      "title": "AI data startup Datology raises $100 million at $1 billion valuation",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ3pGNzg4WU9keFhCMElzVTNVa29XcjJwZ1dvTnYxbHlFWlRsT1BXU1pDdzlWU1gtZlN5LXRmenBtU1BmSzNxT1FoVzJDNy1IWTEwQzJfQnE4Vk5XU1lORlRVQnRuWVI1dXAySURDRmU3b0lVbmNMSmZHUUVOU3VRMFNMbTR6U2prR1p3LVRYbm5lVkQyTlY4Q21udjZ4d1pOREI0VkNFNVJWOU0za0JpN0pSNEJKWTJtamg2RWhQcW1DMFMzb2pjQmplSjMwOHpad2FnN2VVdU9IOUkyWWo5WUItTTlxRGxLSEpGY1N3Z0o1UnFuUDcwQWlR?oc=5",
+      "outlet": "The Lufkin Daily News",
+      "sources": [
+        {
+          "outlet": "The Lufkin Daily News",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ3pGNzg4WU9keFhCMElzVTNVa29XcjJwZ1dvTnYxbHlFWlRsT1BXU1pDdzlWU1gtZlN5LXRmenBtU1BmSzNxT1FoVzJDNy1IWTEwQzJfQnE4Vk5XU1lORlRVQnRuWVI1dXAySURDRmU3b0lVbmNMSmZHUUVOU3VRMFNMbTR6U2prR1p3LVRYbm5lVkQyTlY4Q21udjZ4d1pOREI0VkNFNVJWOU0za0JpN0pSNEJKWTJtamg2RWhQcW1DMFMzb2pjQmplSjMwOHpad2FnN2VVdU9IOUkyWWo5WUItTTlxRGxLSEpGY1N3Z0o1UnFuUDcwQWlR?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-18T23:38:44.000Z",
+      "seenAt": "2026-12-19T19:57:28.508Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
+    {
       "id": "2c701faa80ee4e41",
       "title": "Analysts set Anthropic price targets of $140 to $185 after IPO quiet period ends",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamFobE81VDd4cnJmY3RoVnVTN1p0eVBNbVJlSkhieU5pa0REOXJsaFJLRlNoa0tmLTZjM2NaWnVvNVJYYlRXYVZnZms1SkVzc1N2MTgxRTFZR3hJS0VJRFg1ZnBybXJhcjFJdWJ6S1ZXOFh2RXg1VlF5ZW1qZ1poS1dsZw?oc=5",
@@ -455,6 +555,22 @@
       "publishedAt": "2026-12-18T18:10:16.000Z",
       "seenAt": "2026-12-18T20:47:02.419Z",
       "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "b4044b31fd6a2ff7",
+      "title": "NextEra, Brookfield Plan $100 Billion Kentucky Data Center Campus",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGppNy1wOHcyTTRRMFhJZzJ5S2lQZkRNZDRlVzQ3eTA0VmtGRF9rMURKRkVCeUl2YTg1YnlNNHB5cTFSczZQRV95ZU9qY3FaNl9oZ0dLc3ExbndiZ2FZTnd1TDQxSGhxdFJvb2gwOTZialhQcmQ5bUVGZndCTDczdkxHc1VJUEo5Y1c1eTVuTG1yS2VBSlYtMDBB?oc=5",
+      "outlet": "EnergyNow.com",
+      "sources": [
+        {
+          "outlet": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGppNy1wOHcyTTRRMFhJZzJ5S2lQZkRNZDRlVzQ3eTA0VmtGRF9rMURKRkVCeUl2YTg1YnlNNHB5cTFSczZQRV95ZU9qY3FaNl9oZ0dLc3ExbndiZ2FZTnd1TDQxSGhxdFJvb2gwOTZialhQcmQ5bUVGZndCTDczdkxHc1VJUEo5Y1c1eTVuTG1yS2VBSlYtMDBB?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-18T17:49:05.000Z",
+      "seenAt": "2026-12-19T19:57:28.508Z",
+      "panel": "energy",
       "materiality": 2
     },
     {
@@ -834,6 +950,22 @@
       "materiality": 3
     },
     {
+      "id": "80989eba7bff15d6",
+      "title": "AI spending spree closes in on $1 trillion",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZks0VlNJMFhyejI1dzFWMFdiam0yWlhiSS1CYmdHZ0RqU28zTENGZm5aU0N6OGZ5V1JJbFJseE91MkxLNHlYSVB5UFFCa09mNVZwRUlLZTZXMWttbVc1Tm53UVhCZzF1ZldnSnktTUFDZmxpV0htbWdpOFRSaU9fVWVIeGEtNzl0MGdj?oc=5",
+      "outlet": "Mobile World Live",
+      "sources": [
+        {
+          "outlet": "Mobile World Live",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZks0VlNJMFhyejI1dzFWMFdiam0yWlhiSS1CYmdHZ0RqU28zTENGZm5aU0N6OGZ5V1JJbFJseE91MkxLNHlYSVB5UFFCa09mNVZwRUlLZTZXMWttbVc1Tm53UVhCZzF1ZldnSnktTUFDZmxpV0htbWdpOFRSaU9fVWVIeGEtNzl0MGdj?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-18T10:19:26.000Z",
+      "seenAt": "2026-12-19T19:57:28.508Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
       "id": "ee79fd9fcb8c7a21",
       "title": "Databricks’ valuation soars to $236 billion as investors chase AI growth",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkozb2szb2o0Zk9wdFZMZVZteVE0T0FpYW1wX1N4ZVN6Wm03SlVmZlFXQ0FzVU8yX2JHUWIwZ3djM3U4eDRtc1JzZ0x1THBZR1NvX1RQbl9NX3VfN1VMYXFFQUZNcEN1YlVfSXc4YmZ2Z1RZQXBnT2U5eTlYeHNJX3duR0xOc2ZfYUljeXRuaWVMNWxfUWNYc0xtUmhwTkRxcjZHbzE3QW55dklWYUlUNGliUnpmZEtu?oc=5",
@@ -846,134 +978,6 @@
       ],
       "publishedAt": "2026-12-18T09:54:06.000Z",
       "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "515c3820bcf3c525",
-      "title": "OpenAI Aims for IPO in Spring 2027",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRWcwLXRWeDV4cGdoY3o4WEIyeDZyM3ZoRmh3anBZY3pWU3V6MThDZWlzc3VXT216QktpaUo3LTBwX1g2bmhzMU55NmdOdE51VzVtUEpMbmdHazE2SUNBZFdzWVgySmcxYkRMMVQxUUZQLXhoTW9N?oc=5",
-      "outlet": "Brief IA",
-      "sources": [
-        {
-          "outlet": "Brief IA",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRWcwLXRWeDV4cGdoY3o4WEIyeDZyM3ZoRmh3anBZY3pWU3V6MThDZWlzc3VXT216QktpaUo3LTBwX1g2bmhzMU55NmdOdE51VzVtUEpMbmdHazE2SUNBZFdzWVgySmcxYkRMMVQxUUZQLXhoTW9N?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T09:09:18.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "7b8beb57c40172d1",
-      "title": "Databricks Funding: $4B Strategic Round at a $236B Valuation Led by TPG",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wck96OHpUbzNTRzI3WlgycDhuN0xYZDZkQzd0ZlhqV1lUdEU3VkxxSExPMlB0alpkclhSQTRXSF9oN0VOOW4tM1FNWUxpN0pmUWhhbi1ucFZnMWJr?oc=5",
-      "outlet": "AI Funding Tracker",
-      "sources": [
-        {
-          "outlet": "AI Funding Tracker",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wck96OHpUbzNTRzI3WlgycDhuN0xYZDZkQzd0ZlhqV1lUdEU3VkxxSExPMlB0alpkclhSQTRXSF9oN0VOOW4tM1FNWUxpN0pmUWhhbi1ucFZnMWJr?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T08:30:00.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "b3a7d5f803e494f2",
-      "title": "Ex-Palantir Founders’ Conduct Reaches $1.35B Valuation With $100M Round Led by Iconiq",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmRsSWhsS1UtT0xnWkdmZElMbzVwR2M0dGZBNHptVEFMQmpDNncxemRJNjhrMFJTQXRCblJhTGo2cGdpWGUwZEJoa2pLVlkyNm5PLWJBZURSa1N4Si0ydmpjMmItczYzZzl4Qk5xTFpzSWZtS2x3WC1sMkpmaC13Rk44VTRKVk1lXzN6bWZkd3NlVm85OHU3MXZpamJZQ2hhNGVoVjcwMVVTcEtrVUlpNHA0SDhUbEgyQy02aQ?oc=5",
-      "outlet": "AI Insider",
-      "sources": [
-        {
-          "outlet": "AI Insider",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmRsSWhsS1UtT0xnWkdmZElMbzVwR2M0dGZBNHptVEFMQmpDNncxemRJNjhrMFJTQXRCblJhTGo2cGdpWGUwZEJoa2pLVlkyNm5PLWJBZURSa1N4Si0ydmpjMmItczYzZzl4Qk5xTFpzSWZtS2x3WC1sMkpmaC13Rk44VTRKVk1lXzN6bWZkd3NlVm85OHU3MXZpamJZQ2hhNGVoVjcwMVVTcEtrVUlpNHA0SDhUbEgyQy02aQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T07:29:29.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "f8786a6a48df9eff",
-      "title": "Ramp Secures $3B at a $78B Valuation to Expand Its AI Tools",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmJFeHFHU3Bqa1JHLUtCZllBV2hJTUdjR21lUjVFRkxXRGZBQlFPN0tZMVczWE5Rc2pjS1lqYmNEOUhsdVl0SUFOdUdJX3RfWWJ1MTFNLUk5T3cwSGlhVTNVbTRoOHZnZW9walhlaVVZZ0RjY0NZTVFtSWpURUhDdWVFTEZTQkZ1MlBac2pIZmJFQmdhMEpGTFU0UQ?oc=5",
-      "outlet": "AI Insider",
-      "sources": [
-        {
-          "outlet": "AI Insider",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmJFeHFHU3Bqa1JHLUtCZllBV2hJTUdjR21lUjVFRkxXRGZBQlFPN0tZMVczWE5Rc2pjS1lqYmNEOUhsdVl0SUFOdUdJX3RfWWJ1MTFNLUk5T3cwSGlhVTNVbTRoOHZnZW9walhlaVVZZ0RjY0NZTVFtSWpURUhDdWVFTEZTQkZ1MlBac2pIZmJFQmdhMEpGTFU0UQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T07:11:24.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "d3aecc0cf39d1837",
-      "title": "Super Micro Computer Q4 Results: Stock surges 8% on Microsoft AI capex",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHd2WmdxS19oSm1CNkl0S2dqLUM2RXpyREllNVUyckNQYWJkUVdBVFZwaXpoWlhxeTdDajAyZVNTZzFvVmdlekEwU2ZHdUxwNy1fOWNvRWpJQTd1VEw5LVNnWDlnSnZ6ZHlyUGVmMjN6R0RicFo4d09VekVhQnRXbzc2d0FfVmUySEU1MUpSUGtCd3d0TjltMzhGX1ZIcHJJZ1VKTGZUOVJ4cHR5cmdZbW00dEpEb3hPRkRVZXJONjdOV2M?oc=5",
-      "outlet": "scanx.trade",
-      "sources": [
-        {
-          "outlet": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHd2WmdxS19oSm1CNkl0S2dqLUM2RXpyREllNVUyckNQYWJkUVdBVFZwaXpoWlhxeTdDajAyZVNTZzFvVmdlekEwU2ZHdUxwNy1fOWNvRWpJQTd1VEw5LVNnWDlnSnZ6ZHlyUGVmMjN6R0RicFo4d09VekVhQnRXbzc2d0FfVmUySEU1MUpSUGtCd3d0TjltMzhGX1ZIcHJJZ1VKTGZUOVJ4cHR5cmdZbW00dEpEb3hPRkRVZXJONjdOV2M?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T06:57:34.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "markets",
-      "materiality": 3
-    },
-    {
-      "id": "a62463da84435282",
-      "title": "Ramp Funding: $3B Primary Round at a $78B Valuation",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8waDI2bjljcnZhRkpNeE9RLTBlX2JkT0xaLVc0Y2Z0bzJCSFpEUFJtcThaOWxndUNnZExoVW9NV1IzSlFiaV83dnprZEVOeXFYN0U3NA?oc=5",
-      "outlet": "AI Funding Tracker",
-      "sources": [
-        {
-          "outlet": "AI Funding Tracker",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8waDI2bjljcnZhRkpNeE9RLTBlX2JkT0xaLVc0Y2Z0bzJCSFpEUFJtcThaOWxndUNnZExoVW9NV1IzSlFiaV83dnprZEVOeXFYN0U3NA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T06:30:00.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "89ead4971e7c2bf7",
-      "title": "Anthropic Prepares for Landmark IPO: A Test of AI’s Financial Viability Amidst Ethical Clashes",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGNQNF9kM2I3U3U4dDQteXdSci1CclNQV0JxdnljMzJEa2ZGa3ZaSHk4azZJYjdlMG9uWUthTmJsb2NMLUlQN19uTktuUjhmQXN1Wm91cVFJTlYyTGZhbmNVZk1IMG02ZzByaWdzSmxHT0NBbFptNkJ6SFd5cHE2T1N2T0tHWGx3dkoza3k5elZfX0N0WEI5b0twZlQyWjBVa2J6TmJadnRIaVBCRElzdnVOTTdOUQ?oc=5",
-      "outlet": "Vocal",
-      "sources": [
-        {
-          "outlet": "Vocal",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGNQNF9kM2I3U3U4dDQteXdSci1CclNQV0JxdnljMzJEa2ZGa3ZaSHk4azZJYjdlMG9uWUthTmJsb2NMLUlQN19uTktuUjhmQXN1Wm91cVFJTlYyTGZhbmNVZk1IMG02ZzByaWdzSmxHT0NBbFptNkJ6SFd5cHE2T1N2T0tHWGx3dkoza3k5elZfX0N0WEI5b0twZlQyWjBVa2J6TmJadnRIaVBCRElzdnVOTTdOUQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T04:25:55.000Z",
-      "seenAt": "2026-12-18T05:53:04.951Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "499399310e4e292d",
-      "title": "Ramp Secures $3B Funding Round at $78B Valuation Amid AI and Fintech focused Business Expansion",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUzlGTWZMQklYNHFyeWt4Q0VUeEFXMGN4ZVRiZ05vUGpBamJvRjQwUFJ2cmc1a1dCYVlUbVdpZFZkaEZBOWhzWXNlMHJ4Z2ljZFg0a3pBZnpIbTBwcjRyTTZmU3RsajJXUkhvVjc3VlJwTDZ6MTVBeUo5bklYX3p3N3JYQTVSUUg2SWthdWFOX0QxY3NfbS1Ob1VBNmRLdU9zRUQyOE40TUdrNFgyazlxdld0eUwtUEwyWjYxWXNSQnc1SHpQYWxaRXlwSmtnYXNvX2FNbXhFT0llQQ?oc=5",
-      "outlet": "Crowdfund Insider",
-      "sources": [
-        {
-          "outlet": "Crowdfund Insider",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUzlGTWZMQklYNHFyeWt4Q0VUeEFXMGN4ZVRiZ05vUGpBamJvRjQwUFJ2cmc1a1dCYVlUbVdpZFZkaEZBOWhzWXNlMHJ4Z2ljZFg0a3pBZnpIbTBwcjRyTTZmU3RsajJXUkhvVjc3VlJwTDZ6MTVBeUo5bklYX3p3N3JYQTVSUUg2SWthdWFOX0QxY3NfbS1Ob1VBNmRLdU9zRUQyOE40TUdrNFgyazlxdld0eUwtUEwyWjYxWXNSQnc1SHpQYWxaRXlwSmtnYXNvX2FNbXhFT0llQQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T02:56:24.000Z",
-      "seenAt": "2026-12-18T05:53:04.951Z",
       "panel": "valuations",
       "materiality": 3
     }
