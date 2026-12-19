@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-19T19:57:28.508Z",
+  "updatedAt": "2026-12-19T23:28:57.534Z",
   "events": [
+    {
+      "id": "d2a78dfe2a67c706",
+      "title": "Anthropic's seven co-founders now hold about $37 billion each on paper",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORV8taHE4Q3dHLTRCU2d2S1BlcW5QRWhRMWhDczV2YWRaTF9kUmJaU2o4c2tEdGxGX3Y5MWpRUTQyQjBZWW9ZRkhkdl9lbWJWR2Zmb1huZXdEREpHQVp0ZVRmWmpUTmNkNXFvUzVmd0gyYzExQi1GUThTYVpZeFl3Q3NxMWlfMlJVWUk0SXFTOHZFWUE?oc=5",
+      "outlet": "MLQ.ai",
+      "sources": [
+        {
+          "outlet": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORV8taHE4Q3dHLTRCU2d2S1BlcW5QRWhRMWhDczV2YWRaTF9kUmJaU2o4c2tEdGxGX3Y5MWpRUTQyQjBZWW9ZRkhkdl9lbWJWR2Zmb1huZXdEREpHQVp0ZVRmWmpUTmNkNXFvUzVmd0gyYzExQi1GUThTYVpZeFl3Q3NxMWlfMlJVWUk0SXFTOHZFWUE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T19:23:46.000Z",
+      "seenAt": "2026-12-19T23:28:57.534Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
     {
       "id": "5e2ca0e5e25b89f2",
       "title": "Anthropic's rally makes its seven founders worth nearly $260 billion on paper",
@@ -52,6 +68,22 @@
       "seenAt": "2026-12-19T19:57:28.508Z",
       "panel": "valuations",
       "materiality": 3
+    },
+    {
+      "id": "8a5873ed9fb13289",
+      "title": "Firmus Grid IPO withdrawal 2026",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PZU15YmNjc1Q5V1ZGeVRkLTNtYm1mRXZuTDRZcmlMbXdzTjg1dGRTUTE1MlhrSWZlTVhvRE51TkxRVmctRDlRLWlGWWFJeWNVSVQxYW1peXo2TVhHOF9iNzV5ck1HSmNzQ0ZpR1pLUDg?oc=5",
+      "outlet": "Startup Fortune",
+      "sources": [
+        {
+          "outlet": "Startup Fortune",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PZU15YmNjc1Q5V1ZGeVRkLTNtYm1mRXZuTDRZcmlMbXdzTjg1dGRTUTE1MlhrSWZlTVhvRE51TkxRVmctRDlRLWlGWWFJeWNVSVQxYW1peXo2TVhHOF9iNzV5ck1HSmNzQ0ZpR1pLUDg?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T15:37:50.000Z",
+      "seenAt": "2026-12-19T23:28:57.534Z",
+      "panel": "valuations",
+      "materiality": 2
     },
     {
       "id": "8d26a970a99045d2",
@@ -311,6 +343,22 @@
       "publishedAt": "2026-12-19T02:16:53.000Z",
       "seenAt": "2026-12-19T05:42:13.679Z",
       "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "3ded36ae14ba3947",
+      "title": "Heath breaks ground on Microsoft data center expected to bring hundreds of jobs",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxObXdpSS05MFRqQmNhQjRkVnFkZ2dDakZaczhtZjl1cGppdDdDak90Xy11b3BvZklZOU9GQ2JiRUNzTjh5Qks4RkxmWDQ3NnV5ZUxkODRmcWpzOFdiMGhvUzlSY250WTBNZFU4YUJmMTFWRExOdWZ2eU5OdFpSTnR1Tjg2YUlqamk2ODN3N1ZfTjhIbkVFUC1JU3NrbHQyMU02c0FxVElWb1l0RG1tVFBtTV9ReW9KQWpiVnliejFiUUJjY0FxbHdQblZTUnpfUUFmT09JRWk3bGhVX0NHVktvMjNZRjF3U1pXLVFtZTVTRk5tQXJaRjJrVWpUWXlWM3JZVHc2djVPNjd0djcxMlEtbzI1LUdqckJIUl94N0VmOXlia1ZOMVg5TkVBYWM4bjZZT1VlOXJyYnM?oc=5",
+      "outlet": "WSYX",
+      "sources": [
+        {
+          "outlet": "WSYX",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxObXdpSS05MFRqQmNhQjRkVnFkZ2dDakZaczhtZjl1cGppdDdDak90Xy11b3BvZklZOU9GQ2JiRUNzTjh5Qks4RkxmWDQ3NnV5ZUxkODRmcWpzOFdiMGhvUzlSY250WTBNZFU4YUJmMTFWRExOdWZ2eU5OdFpSTnR1Tjg2YUlqamk2ODN3N1ZfTjhIbkVFUC1JU3NrbHQyMU02c0FxVElWb1l0RG1tVFBtTV9ReW9KQWpiVnliejFiUUJjY0FxbHdQblZTUnpfUUFmT09JRWk3bGhVX0NHVktvMjNZRjF3U1pXLVFtZTVTRk5tQXJaRjJrVWpUWXlWM3JZVHc2djVPNjd0djcxMlEtbzI1LUdqckJIUl94N0VmOXlia1ZOMVg5TkVBYWM4bjZZT1VlOXJyYnM?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T02:05:10.000Z",
+      "seenAt": "2026-12-19T23:28:57.534Z",
+      "panel": "energy",
       "materiality": 2
     },
     {
@@ -886,6 +934,22 @@
       "materiality": 2
     },
     {
+      "id": "951ce48194387ac9",
+      "title": "Microsoft and Chevron Sign 20-Year Power Deal For Texas Data Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5",
+      "outlet": "EnergyNow.com",
+      "sources": [
+        {
+          "outlet": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-18T11:51:33.000Z",
+      "seenAt": "2026-12-19T23:28:57.534Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
       "id": "69de16a5d41d9688",
       "title": "HUMAIN Prepares to Launch First AI Campus in Early 2027",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTdzbllFT2Foc2RaVTNpNVU2UUoxQlowcktyUmp3QjRmUTRoVXpxV2gwXzJJWDBwUGExbHFPYU9JanVBcmpodjBYNmd6U3NKNGxZRU5VRzAtVHVrWXVxRGh4MEpIVU1yd3BYUFhKQ1UxemphSGRVb19LN0F6WTY4b1JSWEl0RzlyalZzcklWTl91NkFNNHJuZA?oc=5",
@@ -916,70 +980,6 @@
       "seenAt": "2026-12-18T15:18:34.780Z",
       "panel": "energy",
       "materiality": 2
-    },
-    {
-      "id": "357acb6ecb4c26db",
-      "title": "Saudi Arabia’s Humain prepares first data center campus for 2027 launch",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGJfRm5WcjlLcVNYTWhFWU0yM2hwVEw5UXJITmxKSTNSbFRjeDRaR1o2T282MTk2SGpmVjAtSnJWRElTNjI0SjZ5dUJnUkQzZGpadEZHSHpkSVlIYjlRNXFvV3BVd0VwcS1lNUdjTjBNcHJfYi05elh4NDFoM1BKZl91RGR4dUVGOWF5YkZ3U1JlZkYyX1ZzbkhYaDZxazIxQUtheXh3?oc=5",
-      "outlet": "The Circuit",
-      "sources": [
-        {
-          "outlet": "The Circuit",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGJfRm5WcjlLcVNYTWhFWU0yM2hwVEw5UXJITmxKSTNSbFRjeDRaR1o2T282MTk2SGpmVjAtSnJWRElTNjI0SjZ5dUJnUkQzZGpadEZHSHpkSVlIYjlRNXFvV3BVd0VwcS1lNUdjTjBNcHJfYi05elh4NDFoM1BKZl91RGR4dUVGOWF5YkZ3U1JlZkYyX1ZzbkhYaDZxazIxQUtheXh3?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T11:21:57.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "d90790e4515bcea1",
-      "title": "GROWTH VERSE Raises ¥962.5M in Estimated Net Proceeds From Tokyo IPO",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLWE0Wm5YY281bGxQUGU4alF4TEVFTlJJSFZmb3piU09LVXFPMUQybUJpd2s0RDdIbWlSZWVXQkFvaG1TRHhxc2VlYTdKZVlHVm9DSjFEeEhzamxQOFA2WDZWSXBPQ1dJNENKa0lhX3oxX00yelJ1WlpaZDQyOHZfbjJBVGRuLW1HdFlVUEMzVW9wLWs?oc=5",
-      "outlet": "Unite.AI",
-      "sources": [
-        {
-          "outlet": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLWE0Wm5YY281bGxQUGU4alF4TEVFTlJJSFZmb3piU09LVXFPMUQybUJpd2s0RDdIbWlSZWVXQkFvaG1TRHhxc2VlYTdKZVlHVm9DSjFEeEhzamxQOFA2WDZWSXBPQ1dJNENKa0lhX3oxX00yelJ1WlpaZDQyOHZfbjJBVGRuLW1HdFlVUEMzVW9wLWs?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T10:57:06.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "80989eba7bff15d6",
-      "title": "AI spending spree closes in on $1 trillion",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZks0VlNJMFhyejI1dzFWMFdiam0yWlhiSS1CYmdHZ0RqU28zTENGZm5aU0N6OGZ5V1JJbFJseE91MkxLNHlYSVB5UFFCa09mNVZwRUlLZTZXMWttbVc1Tm53UVhCZzF1ZldnSnktTUFDZmxpV0htbWdpOFRSaU9fVWVIeGEtNzl0MGdj?oc=5",
-      "outlet": "Mobile World Live",
-      "sources": [
-        {
-          "outlet": "Mobile World Live",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZks0VlNJMFhyejI1dzFWMFdiam0yWlhiSS1CYmdHZ0RqU28zTENGZm5aU0N6OGZ5V1JJbFJseE91MkxLNHlYSVB5UFFCa09mNVZwRUlLZTZXMWttbVc1Tm53UVhCZzF1ZldnSnktTUFDZmxpV0htbWdpOFRSaU9fVWVIeGEtNzl0MGdj?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T10:19:26.000Z",
-      "seenAt": "2026-12-19T19:57:28.508Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "ee79fd9fcb8c7a21",
-      "title": "Databricks’ valuation soars to $236 billion as investors chase AI growth",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkozb2szb2o0Zk9wdFZMZVZteVE0T0FpYW1wX1N4ZVN6Wm03SlVmZlFXQ0FzVU8yX2JHUWIwZ3djM3U4eDRtc1JzZ0x1THBZR1NvX1RQbl9NX3VfN1VMYXFFQUZNcEN1YlVfSXc4YmZ2Z1RZQXBnT2U5eTlYeHNJX3duR0xOc2ZfYUljeXRuaWVMNWxfUWNYc0xtUmhwTkRxcjZHbzE3QW55dklWYUlUNGliUnpmZEtu?oc=5",
-      "outlet": "Jamaica Gleaner",
-      "sources": [
-        {
-          "outlet": "Jamaica Gleaner",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkozb2szb2o0Zk9wdFZMZVZteVE0T0FpYW1wX1N4ZVN6Wm03SlVmZlFXQ0FzVU8yX2JHUWIwZ3djM3U4eDRtc1JzZ0x1THBZR1NvX1RQbl9NX3VfN1VMYXFFQUZNcEN1YlVfSXc4YmZ2Z1RZQXBnT2U5eTlYeHNJX3duR0xOc2ZfYUljeXRuaWVMNWxfUWNYc0xtUmhwTkRxcjZHbzE3QW55dklWYUlUNGliUnpmZEtu?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T09:54:06.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "valuations",
-      "materiality": 3
     }
   ]
 }
