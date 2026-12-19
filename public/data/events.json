@@ -1,6 +1,198 @@
 {
-  "updatedAt": "2026-12-19T05:42:13.679Z",
+  "updatedAt": "2026-12-19T14:37:30.255Z",
   "events": [
+    {
+      "id": "4fb9ae64c2fa6849",
+      "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWdDYURsT1BkazQzb0tDSjdQVWt0NFktWktMMlpqYlhjYVMwX3czN0N5OHc4ZkNHTzE4aEREd0lOVkU2OHVGM2xJdzEyUkgxOGJHNG9EMnZQRFFFRGpfalV1Mm9va1B4XzR6U1pvekJ0aU5wbzRLci1meUtpazBvdzQzWE9hTDA3ZUhtcHpDM1llZzdKVTE1bDRPYzZES0pmV2ctV3lOTk5Tem96WVZ5a0ZUbGFXWnNCejlF?oc=5",
+      "outlet": "TIKR.com",
+      "sources": [
+        {
+          "outlet": "TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWdDYURsT1BkazQzb0tDSjdQVWt0NFktWktMMlpqYlhjYVMwX3czN0N5OHc4ZkNHTzE4aEREd0lOVkU2OHVGM2xJdzEyUkgxOGJHNG9EMnZQRFFFRGpfalV1Mm9va1B4XzR6U1pvekJ0aU5wbzRLci1meUtpazBvdzQzWE9hTDA3ZUhtcHpDM1llZzdKVTE1bDRPYzZES0pmV2ctV3lOTk5Tem96WVZ5a0ZUbGFXWnNCejlF?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T14:26:15.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "models",
+      "materiality": 2
+    },
+    {
+      "id": "c96e6339898b6867",
+      "title": "Alphabet's $561 Billion Cloud Backlog Meets a Cash-Flow Crunch and a $1 Billion FTC Tab",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORVotdm8ydEY3WWZtTDZtUE5QRTFaYU00WFgxSXE0MzlLZnN1MDlwNmhacVEzSndrME1Pdl9LTFh5VUVmYUd2ZkplZnVaLW9Rbnc1eHl4Mjh3X0JoQm5IMnBzT0ROVlk2YXBKbEN1RWYtMDA4VTAzYWVnTEZlTUZ1WHFwT2xxREdIVUVONjMtcmt1NUM4NUlCUThnVXQ0ckk5bXBLeHM4bElyV1c5WGJaTnFBUzJ3a0ZjQmh0OHk0c1lEQzAzU1o5ZmVQbFFmNWtTUnVLMmFxYWF4aF9KUmJ1T1phRTJ4NEhsR0wtMEd3?oc=5",
+      "outlet": "AD HOC NEWS",
+      "sources": [
+        {
+          "outlet": "AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORVotdm8ydEY3WWZtTDZtUE5QRTFaYU00WFgxSXE0MzlLZnN1MDlwNmhacVEzSndrME1Pdl9LTFh5VUVmYUd2ZkplZnVaLW9Rbnc1eHl4Mjh3X0JoQm5IMnBzT0ROVlk2YXBKbEN1RWYtMDA4VTAzYWVnTEZlTUZ1WHFwT2xxREdIVUVONjMtcmt1NUM4NUlCUThnVXQ0ckk5bXBLeHM4bElyV1c5WGJaTnFBUzJ3a0ZjQmh0OHk0c1lEQzAzU1o5ZmVQbFFmNWtTUnVLMmFxYWF4aF9KUmJ1T1phRTJ4NEhsR0wtMEd3?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T14:22:39.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "db852f79febb0da3",
+      "title": "Big Tech Capex Hit 46% of Revenue; Meta Passed 50% in Q3",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFU0WnhiYjExaTdZWjBTV2NwZ1Yza2hMOTY4OTJWTkdqd19OMW9qTWlDZFNneVRMUWNmOTBmRjJFZjl6c3k5RVozek5RZnBlQVIyWjlsYzRxOExpSmdjNFhpbXBFUkwzSkFZaUNwUlB6aXpfbEpueEtUZFh4MUZMNFJuUklOVnJO?oc=5",
+      "outlet": "FourWeekMBA",
+      "sources": [
+        {
+          "outlet": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFU0WnhiYjExaTdZWjBTV2NwZ1Yza2hMOTY4OTJWTkdqd19OMW9qTWlDZFNneVRMUWNmOTBmRjJFZjl6c3k5RVozek5RZnBlQVIyWjlsYzRxOExpSmdjNFhpbXBFUkwzSkFZaUNwUlB6aXpfbEpueEtUZFh4MUZMNFJuUklOVnJO?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T13:11:39.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "d22343194601cec5",
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5",
+      "outlet": "The Decoder",
+      "sources": [
+        {
+          "outlet": "The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T12:04:45.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "fb20a92c7ce33272",
+      "title": "Anthropic-Nvidia deal rescues chip stocks, easing market worries",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnBvNnNEZXVCU3B0SC1KVXNrT2RWT2ozaXFpLUFiT3lEQzlycWNzUVpKVkhseFl0T0pEYXhrcERnZDUwZURScFF6TlBZRXhMVzF0SloxRmZiSTZOUy1Ia0RNbHZpUkZzRXFfa0VIOVkxMXdOaTNXRDNnWUtPNDU2elJNSDEyTTBKdTctOXpMZ0pOREJqU3o5YVFYbzU1SWIxeEVYQ005VGtyQXJHcUpBWVBZQUJwM1RxTnBRTEhjZWFCYTlfQmlLeGlPNA?oc=5",
+      "outlet": "Detroit Free Press",
+      "sources": [
+        {
+          "outlet": "Detroit Free Press",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnBvNnNEZXVCU3B0SC1KVXNrT2RWT2ozaXFpLUFiT3lEQzlycWNzUVpKVkhseFl0T0pEYXhrcERnZDUwZURScFF6TlBZRXhMVzF0SloxRmZiSTZOUy1Ia0RNbHZpUkZzRXFfa0VIOVkxMXdOaTNXRDNnWUtPNDU2elJNSDEyTTBKdTctOXpMZ0pOREJqU3o5YVFYbzU1SWIxeEVYQ005VGtyQXJHcUpBWVBZQUJwM1RxTnBRTEhjZWFCYTlfQmlLeGlPNA?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T12:04:00.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "markets",
+      "materiality": 2
+    },
+    {
+      "id": "83fc28f744ae8c5e",
+      "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
+      "outlet": "Endpoints News",
+      "sources": [
+        {
+          "outlet": "Endpoints News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "models",
+      "materiality": 2
+    },
+    {
+      "id": "af522691acde2ed8",
+      "title": "IREN Is Targeting 1.2 GW of AI Data Center Capacity by 2027. Here’s the Bull Case",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORWV4VjRNQ2hVWkN4MkVVdVh3SHFjVGlnTzZ1TV8zcGhmelp1UDJMLW42dDhMRDhlZVItd2tQRHZyQ3N5cDhDTmtPWHowWTh4MHB4SWxHQ0c3VTJlMV9lRVNNcXRSdW83ZDVZQTQ1NzRvM3F4SDMwTnY3MUh3QnlUbDF3ZC1MY3NrZjAybENrRWhELXN4b0xLaTVxaV9IajZLbXh5VjdJWS11VlY3RENmOFBKQ3dfZXU0OUpmRW5yeUgzWHNhdDZucHFGeG9ReUppRXY1NmZaU2RXanlpa3dlYlJybG5IckdwVGtnbzlOOHVGUkxBUXc?oc=5",
+      "outlet": "The Globe and Mail",
+      "sources": [
+        {
+          "outlet": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORWV4VjRNQ2hVWkN4MkVVdVh3SHFjVGlnTzZ1TV8zcGhmelp1UDJMLW42dDhMRDhlZVItd2tQRHZyQ3N5cDhDTmtPWHowWTh4MHB4SWxHQ0c3VTJlMV9lRVNNcXRSdW83ZDVZQTQ1NzRvM3F4SDMwTnY3MUh3QnlUbDF3ZC1MY3NrZjAybENrRWhELXN4b0xLaTVxaV9IajZLbXh5VjdJWS11VlY3RENmOFBKQ3dfZXU0OUpmRW5yeUgzWHNhdDZucHFGeG9ReUppRXY1NmZaU2RXanlpa3dlYlJybG5IckdwVGtnbzlOOHVGUkxBUXc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T10:53:05.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "d4101e5514ab58ca",
+      "title": "Anthropic shares reach new high as valuation tops $2 trillion",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjV4TWJfLU5BQXctMUxpSWRobXFtdldyalJfamZfMExsLV90LThrUklyNW9qNHlKOU96S1VTejhDa2tYenNxMXI3NnUzV2JVcDBKOFFtZW53ZGFCemdfLU9TdnpXbjhNaVR0aXZ2X3c2b19VdnZNWEhHY0lqR1RVUWVtUmpRWXM5?oc=5",
+      "outlet": "Latest news from Azerbaijan",
+      "sources": [
+        {
+          "outlet": "Latest news from Azerbaijan",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjV4TWJfLU5BQXctMUxpSWRobXFtdldyalJfamZfMExsLV90LThrUklyNW9qNHlKOU96S1VTejhDa2tYenNxMXI3NnUzV2JVcDBKOFFtZW53ZGFCemdfLU9TdnpXbjhNaVR0aXZ2X3c2b19VdnZNWEhHY0lqR1RVUWVtUmpRWXM5?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T08:23:04.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "markets",
+      "materiality": 3
+    },
+    {
+      "id": "7661d289bf9c79f4",
+      "title": "Anthropic Tops $2 Trillion Ahead Of Nasdaq-100 Inclusion",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVN1ejA1ZExCUzVxVzd4dUFBbkl4UDBybl9FYjUwSGU3MTFRM3pPd3VRVWt1TUlmalM1MzB5WmsxTzdqZEtPYzZPZUZlX0RBZFBvNmVlbWRXYmZzSDgwOWpxVDRFVW00SWNqVUlFSWtxYm5rU09ZNzhWbl80YUJPMlFuZjdDS21RakRqTlVmd1Z3MkN0cDg5MmVRdDRTRHNwZGNRLWMxc0F0RFBR?oc=5",
+      "outlet": "Forbes Middle East",
+      "sources": [
+        {
+          "outlet": "Forbes Middle East",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVN1ejA1ZExCUzVxVzd4dUFBbkl4UDBybl9FYjUwSGU3MTFRM3pPd3VRVWt1TUlmalM1MzB5WmsxTzdqZEtPYzZPZUZlX0RBZFBvNmVlbWRXYmZzSDgwOWpxVDRFVW00SWNqVUlFSWtxYm5rU09ZNzhWbl80YUJPMlFuZjdDS21RakRqTlVmd1Z3MkN0cDg5MmVRdDRTRHNwZGNRLWMxc0F0RFBR?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T08:22:40.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "markets",
+      "materiality": 3
+    },
+    {
+      "id": "83069fc4a08a93b5",
+      "title": "Key facts: Microsoft Azure projected up 49%-50%; FY26 revenue up 18%; Q1 capex up 30%",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVg5M3RMTk5YdWRvMi1XMW9CcF93eXFXMVEzZnBIY3J2dVFNWUh3UHVvOU5Ra19iZ2lXVEVZWEdEcnN2cmp6ZjladjlabUdqUGVfTXM2XzRLNG1wY2htMmhhRjVtSGl1VHlzaGx1ek1yekNPYnpSbXVFMVhCNVc1TVM0ak1WSGJoelRnNF9DdDlPSnAxQlhFdEVwUlpCWDIxUU9ScjlSQTllWEQ1enNhOEplWEozUjdwb1hqNE1HWFpyRnNWQ0R3SEZwZy1Td2E5c2xDUWE4WQ?oc=5",
+      "outlet": "TradingView",
+      "sources": [
+        {
+          "outlet": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVg5M3RMTk5YdWRvMi1XMW9CcF93eXFXMVEzZnBIY3J2dVFNWUh3UHVvOU5Ra19iZ2lXVEVZWEdEcnN2cmp6ZjladjlabUdqUGVfTXM2XzRLNG1wY2htMmhhRjVtSGl1VHlzaGx1ek1yekNPYnpSbXVFMVhCNVc1TVM0ak1WSGJoelRnNF9DdDlPSnAxQlhFdEVwUlpCWDIxUU9ScjlSQTllWEQ1enNhOEplWEozUjdwb1hqNE1HWFpyRnNWQ0R3SEZwZy1Td2E5c2xDUWE4WQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "cad329d0ed97bb47",
+      "title": "Zero-bypass inline AI security: Aurascape raises $55m Series B as Fortune 500 deployments hit 61,000 users",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0pmVGdIdzZ6NnlYOG4yM1NOMEVQNDNyckNSUDRaSUpmZmpJVTRzd1FuN3VySnNmNWRjYi0tVnVVcGIzeDRBaVpOcjhMbUZPZzFwUGxzNk1IQTZVZHFudW44dmlEYTI1R0NCV0Y4SFhqTVBJVjFVaFRjcmRHYzczU29HbFFkbFZvQkRNU2phNXV4aHE4ckhjWHEwcFpaanpFTDd3MklvczZiaHF0bnRhVDlYN0lOQ1VDVXh5YkhOMF9JN0hlLWM2bDVZUUFSZ3p6Y0RucA?oc=5",
+      "outlet": "Dealroom",
+      "sources": [
+        {
+          "outlet": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0pmVGdIdzZ6NnlYOG4yM1NOMEVQNDNyckNSUDRaSUpmZmpJVTRzd1FuN3VySnNmNWRjYi0tVnVVcGIzeDRBaVpOcjhMbUZPZzFwUGxzNk1IQTZVZHFudW44dmlEYTI1R0NCV0Y4SFhqTVBJVjFVaFRjcmRHYzczU29HbFFkbFZvQkRNU2phNXV4aHE4ckhjWHEwcFpaanpFTDd3MklvczZiaHF0bnRhVDlYN0lOQ1VDVXh5YkhOMF9JN0hlLWM2bDVZUUFSZ3p6Y0RucA?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T07:10:40.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "5aff14d4a6a1d640",
+      "title": "Anthropic Stock Jumps 12%, Breaks $2 Trillion Valuation Ahead of Nasdaq-100 Debut",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQXpnN05zdmJvYVdEMXZDNmlMaVpJVVNJOUt6MWVhVW1SVk80b2duN0taOUxfeVBMQWxqWm50RnVDdDdVN19scm1lVE83anVGOUxXWVdMSVIyM2pBSVdmXzZaMklSTXpXcWNrWkFRQ1JXNlkzdUE?oc=5",
+      "outlet": "BigGo Finance",
+      "sources": [
+        {
+          "outlet": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQXpnN05zdmJvYVdEMXZDNmlMaVpJVVNJOUt6MWVhVW1SVk80b2duN0taOUxfeVBMQWxqWm50RnVDdDdVN19scm1lVE83anVGOUxXWVdMSVIyM2pBSVdmXzZaMklSTXpXcWNrWkFRQ1JXNlkzdUE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T05:25:00.000Z",
+      "seenAt": "2026-12-19T14:37:30.255Z",
+      "panel": "markets",
+      "materiality": 3
+    },
     {
       "id": "1ae6ada253414b67",
       "title": "US data center power capacity likely to rise by 28 GW in 2027: Goldman Sachs",
@@ -784,198 +976,6 @@
       "seenAt": "2026-12-18T05:53:04.951Z",
       "panel": "valuations",
       "materiality": 3
-    },
-    {
-      "id": "40df699e43f54586",
-      "title": "Hyundai Motor doubles Saemangeum AI data center budget to W10tr, breaks ground in March",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15a0RJQzA4LUVRSmgtVXA1Y2FZRDZBdm9PeG00d2stMzh0akZFLWpoT0lYR2pWa2RKaEZIT2xzSS1PaVlOSG5qeXEzR2cxQVNwNnczY1hKMA?oc=5",
-      "outlet": "헤럴드경제",
-      "sources": [
-        {
-          "outlet": "헤럴드경제",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15a0RJQzA4LUVRSmgtVXA1Y2FZRDZBdm9PeG00d2stMzh0akZFLWpoT0lYR2pWa2RKaEZIT2xzSS1PaVlOSG5qeXEzR2cxQVNwNnczY1hKMA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T01:35:00.000Z",
-      "seenAt": "2026-12-18T05:53:04.951Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "1fd9096066a5613b",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "outlet": "TechCrunch AI",
-      "sources": [
-        {
-          "outlet": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-        }
-      ],
-      "publishedAt": "2026-12-18T01:32:25.000Z",
-      "seenAt": "2026-12-18T05:53:04.951Z",
-      "panel": "models",
-      "materiality": 2
-    },
-    {
-      "id": "a83c4fd9fb02eaad",
-      "title": "AI Valuations Continue to Soar in Private Market",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLXZtNGZNVkZJMVY4SFdRbGVFR1BvdTlaUXpnMGlVaEJHSTBSZlBxdFRUSXVRcWxsWnBKY2t0b3BHTTNGWUVCTXNLa2V5RnlpTTZCclBvam9OLXFLSmllT2wxSmxHVThRb0J2c25vMGtlcldsOW5RU1BMNUljR1ppNjctVUVHZXh4S0JPbU5rWUVuUQ?oc=5",
-      "outlet": "Institutional Investor",
-      "sources": [
-        {
-          "outlet": "Institutional Investor",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLXZtNGZNVkZJMVY4SFdRbGVFR1BvdTlaUXpnMGlVaEJHSTBSZlBxdFRUSXVRcWxsWnBKY2t0b3BHTTNGWUVCTXNLa2V5RnlpTTZCclBvam9OLXFLSmllT2wxSmxHVThRb0J2c25vMGtlcldsOW5RU1BMNUljR1ppNjctVUVHZXh4S0JPbU5rWUVuUQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T00:25:26.000Z",
-      "seenAt": "2026-12-18T20:47:02.419Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "d89c0cd582d77935",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "outlet": "OpenAI News",
-      "sources": [
-        {
-          "outlet": "OpenAI News",
-          "url": "https://openai.com/index/faster-inference-with-etched"
-        }
-      ],
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "models",
-      "materiality": 2
-    },
-    {
-      "id": "74e640628f450605",
-      "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
-      "outlet": "SiliconANGLE",
-      "sources": [
-        {
-          "outlet": "SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-17T22:29:00.000Z",
-      "seenAt": "2026-12-18T05:53:04.951Z",
-      "panel": "other",
-      "materiality": 2
-    },
-    {
-      "id": "7557cda0620750f0",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "outlet": "TechCrunch AI",
-      "sources": [
-        {
-          "outlet": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
-        }
-      ],
-      "publishedAt": "2026-12-17T22:16:36.000Z",
-      "seenAt": "2026-12-18T05:53:04.951Z",
-      "panel": "other",
-      "materiality": 2
-    },
-    {
-      "id": "ed0e7f8f380d4921",
-      "title": "Databricks Secures $4 Billion Funding at $236 Billion Valuation to Drive Enterprise AI Agents",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGZJTDcta2JMZ1hyZ3diemtSMTE3czRUY1JJdGVrZk9WM2VGX3hJUFZsc2RVaUNwSzdReFduRDhudDlvY0dLeFp5SmwteEZ3dkc3ZzZMcEVkVFNnSmRJWGdDUC0yc2RzV3lSUjE3T3hzZ0RnR2RRUzk1cXNoRERIVQ?oc=5",
-      "outlet": "FF News",
-      "sources": [
-        {
-          "outlet": "FF News",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGZJTDcta2JMZ1hyZ3diemtSMTE3czRUY1JJdGVrZk9WM2VGX3hJUFZsc2RVaUNwSzdReFduRDhudDlvY0dLeFp5SmwteEZ3dkc3ZzZMcEVkVFNnSmRJWGdDUC0yc2RzV3lSUjE3T3hzZ0RnR2RRUzk1cXNoRERIVQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-17T21:41:40.000Z",
-      "seenAt": "2026-12-18T05:53:04.951Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "3be726a82fb90756",
-      "title": "First AI Campus Completes 2026: Compute, Capital, And Copper",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGhHeEVUZFlwVFptME1CN0lGYXV4eWFMaVBBTUVSdC1CQkFMT2lwV3dub2xHdlBnejVJenJNSUphVzRmbmY3WW5hczZoNE0zR25aVVNYMFBPWmczak5IQWtYSTEwaEd6bGJMQ0Y2RnRMbVJEVkhPYzEtUEdsRTF0aURJdHFmMDhGVTVWd0I2VS02RVJzUlBnNWZ4MHFZTE0?oc=5",
-      "outlet": "Seeking Alpha",
-      "sources": [
-        {
-          "outlet": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGhHeEVUZFlwVFptME1CN0lGYXV4eWFMaVBBTUVSdC1CQkFMT2lwV3dub2xHdlBnejVJenJNSUphVzRmbmY3WW5hczZoNE0zR25aVVNYMFBPWmczak5IQWtYSTEwaEd6bGJMQ0Y2RnRMbVJEVkhPYzEtUEdsRTF0aURJdHFmMDhGVTVWd0I2VS02RVJzUlBnNWZ4MHFZTE0?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-17T20:15:32.000Z",
-      "seenAt": "2026-12-17T20:45:35.993Z",
-      "panel": "energy",
-      "materiality": 3
-    },
-    {
-      "id": "c4b6b6b881881287",
-      "title": "Anduril Expects to Be Valued Above $105 Billion in Upcoming Funding Round",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEkxbmlnVGlvY2t2MmpBUnV2Y1A2N04yMVYzQjZmM05yXzJJR3RLNW1HZS1ic1h3MTQ4THdPOTZJaXpSdFFhcDJkS1dybVhydE1kQnJGU0huMGpEMXEwbDlteHJEcWoxcEpMNWVWOHNmOE0xSnhDV2pOR0Z4RGIwanBlYmt3UEVOc1h5YlJVeE1VRUx3VTNsNDN3WQ?oc=5",
-      "outlet": "Business Insider",
-      "sources": [
-        {
-          "outlet": "Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEkxbmlnVGlvY2t2MmpBUnV2Y1A2N04yMVYzQjZmM05yXzJJR3RLNW1HZS1ic1h3MTQ4THdPOTZJaXpSdFFhcDJkS1dybVhydE1kQnJGU0huMGpEMXEwbDlteHJEcWoxcEpMNWVWOHNmOE0xSnhDV2pOR0Z4RGIwanBlYmt3UEVOc1h5YlJVeE1VRUx3VTNsNDN3WQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-17T20:03:00.000Z",
-      "seenAt": "2026-12-17T20:45:35.993Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "116b1cf7c9d6759c",
-      "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU09MWFNQZXRjY0RxVTFOakZ0N2dRVEJqeWlLNk55VHoyNXRHd1I1OVhIQjYtMWJ4TGtURkFkYXdfUFoyOEdMMzhkZkllZDBqUnNQNnFtZmlpVzNUdjZMSXhOT2gwdFlyaFBXMkJpNXFjNGxDUUE?oc=5",
-      "outlet": "Barron's",
-      "sources": [
-        {
-          "outlet": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU09MWFNQZXRjY0RxVTFOakZ0N2dRVEJqeWlLNk55VHoyNXRHd1I1OVhIQjYtMWJ4TGtURkFkYXdfUFoyOEdMMzhkZkllZDBqUnNQNnFtZmlpVzNUdjZMSXhOT2gwdFlyaFBXMkJpNXFjNGxDUUE?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-17T19:55:00.000Z",
-      "seenAt": "2026-12-17T20:45:35.993Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "ff11327a8ceb36e2",
-      "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
-      "outlet": "WSJ",
-      "sources": [
-        {
-          "outlet": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-17T19:40:59.000Z",
-      "seenAt": "2026-12-18T05:53:04.951Z",
-      "panel": "models",
-      "materiality": 3
-    },
-    {
-      "id": "6b8de7ebbb12ecfc",
-      "title": "Broadcom CEO Hock Tan Agreed to Higher Rates to Seal Anthropic’s $63 Billion Deal",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16cmowNHF4OGFHRlk4VlhLVFhGZVVNblo3Tk80c1MzdXVjNHhIa1lvUHE0LWFwN0dGbmZ2WmJCSDN5MEF5TFdSZGdDTlJDTE9YUlFOaFh3a1JLejlPYmwzTEdheHhqak01NmdjUGtvNVpVMXJ6dE5UeQ?oc=5",
-      "outlet": "Observer",
-      "sources": [
-        {
-          "outlet": "Observer",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16cmowNHF4OGFHRlk4VlhLVFhGZVVNblo3Tk80c1MzdXVjNHhIa1lvUHE0LWFwN0dGbmZ2WmJCSDN5MEF5TFdSZGdDTlJDTE9YUlFOaFh3a1JLejlPYmwzTEdheHhqak01NmdjUGtvNVpVMXJ6dE5UeQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-17T19:14:31.000Z",
-      "seenAt": "2026-12-17T20:45:35.993Z",
-      "panel": "capital",
-      "materiality": 2
     }
   ]
 }
