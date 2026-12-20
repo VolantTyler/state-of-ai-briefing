@@ -1,17 +1,27 @@
 {
  "lastScan": {
-  "at": "2026-12-19T23:28:57.534Z",
-  "fetched": 344,
-  "considered": 10,
-  "triaged": 10,
-  "added": 4,
-  "estimatedUsd": 0.000802,
+  "at": "2026-12-20T05:37:33.333Z",
+  "fetched": 343,
+  "considered": 11,
+  "triaged": 11,
+  "added": 6,
+  "estimatedUsd": 0.000888,
   "model": "claude-haiku-5-5",
   "error": null,
   "escalated": [],
-  "escalationSkipped": [],
+  "escalationSkipped": [
+   {
+    "id": "b4e4c7ed6fcaaa35",
+    "reason": "valuations refreshed under 12h ago"
+   }
+  ],
   "escalationError": null,
-  "proposals": [],
+  "proposals": [
+   {
+    "id": "ai-touched-millennium-prize-problems",
+    "issue": 49
+   }
+  ],
   "proposalError": null,
   "sources": [
    {
@@ -24,100 +34,83 @@
     "id": "techcrunch-ai",
     "ok": true,
     "count": 20,
-    "ms": 66
+    "ms": 124
    },
    {
     "id": "dcd",
     "ok": true,
     "count": 20,
-    "ms": 118
+    "ms": 102
    },
    {
     "id": "dcf",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 263
+    "ms": 293
    },
    {
     "id": "register-dc",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 276
+    "ms": 299
    },
    {
     "id": "nvidia",
     "ok": true,
     "count": 20,
-    "ms": 368
+    "ms": 314
    },
    {
     "id": "gn-labs",
     "ok": true,
     "count": 40,
-    "ms": 691
+    "ms": 565
    },
    {
     "id": "gn-ipo",
     "ok": true,
     "count": 40,
-    "ms": 739
+    "ms": 625
    },
    {
     "id": "gn-dc",
     "ok": true,
     "count": 40,
-    "ms": 682
+    "ms": 567
    },
    {
     "id": "gn-capex",
     "ok": true,
     "count": 34,
-    "ms": 517
+    "ms": 437
    },
    {
     "id": "gn-milestones",
     "ok": true,
     "count": 40,
-    "ms": 629
+    "ms": 529
    },
    {
     "id": "hn",
     "ok": true,
     "count": 40,
-    "ms": 604
+    "ms": 499
    },
    {
     "id": "gdelt",
     "ok": false,
-    "error": "HTTP 429",
-    "ms": 9529
+    "error": "fetch failed",
+    "ms": 10047
    },
    {
     "id": "edgar",
     "ok": true,
-    "count": 10,
-    "ms": 518
+    "count": 9,
+    "ms": 447
    }
   ]
  },
  "escalations": [
-  {
-   "at": "2026-12-13T00:31:19.143Z",
-   "job": "valuations",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMijgJBVV95cUxORENsN3NUSDdMMWlnZlZLaU1Lcl9YdjJkZ0xsRzVXemNUU1FlamFjODFDOUdvYnpoRXZ2SUc1Y2ltNXY0QlF4NkFRQ2tVLUdWcGNqNFJCRFBvc2ZGa3c4bWdXSmM3ZGJzNkhlS08zTDVtYkVtWGh5WWIycGJmMFRDd1l1OXlOb2poZ2FTNUxnOWlLcHFKaE1aSlpYRGJlT0FPUDZZWHgzTUlMMl95TlJuT3JhZEpLWEFjZHdmN0JDb3RENHpnVzZrU01yenJyM0toSXRuV2lTN1lmSTN1Z1A4cDdqcjR5WUpXd2puNUZCcEI5Mmp3RHJrNzJybVlzQ3k3WG9YT3Q1SC1fMFI3anc?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd0otUnU1ZHQ2WXJoNldFMjc3eE5uenFwbndUNUJJS1p2a2FOUjFWNWRwNm9aSU9XWUdJVlUtd1FMYk84SGRTSnFHRzNTcE1RTGlN?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdFBfOThJQzd0Si1FZ1N0anAyc0ZiUi1WVGxMSFhaNTNrSzRXYzhNNW5fWGJRQUNRS0NhZFd1dnJ1UlM5NjZqTnZmN2hHbHlPUE9meVhjblVzMjdOY2RBTDVuSDJNNFRZX3oxdWZYVkJBY0dWb0UzMFlBVFBfWVdSNjhn?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRjFLWWtnVmxRb0pPTmFQbnM0VzRzUjFkV29rejBhZ3lPZkt4M0ptQTZaUk80QnJYWmRwWnh1dVdYU2s2SC1rcE1kenFpcXhTdER2S20zOGVuRGh5WjVKb3JXVG9tbmhSQ0JhQy13dmpBeXRYR3NhVGFzNTJmVlVRNWxHR0J1QU1sc2ZjMml6cDh2MUVPQ1JQVS1xRXdUTTJEcTI4d09QbXRJV2RkWWRTbw?oc=5"
-   ]
-  },
-  {
-   "at": "2026-12-13T00:31:19.143Z",
-   "job": "markets",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYV9mR0hCMDluR3VNQVgyNHh5M3l5SXRQREJfMnhoM0VTRnNnaFFndnI3bXY3M0xmUS03dWlsQi01RjBYV19FRlVxVUhCTzBNNnJ0STJWQ2JKbDFBY3JOdHZ3UHdTdF9MSUNYR096QnU1OXJtaHp4blY0N0dzWWlWMmNR?oc=5"
-   ]
-  },
   {
    "at": "2026-12-13T13:51:49.599Z",
    "job": "valuations",
@@ -253,7 +246,8 @@
   "ai-solved-famous-problems": "2026-12-05T02:39:33.150Z",
   "ai-solved-famous-open-math-problems": "2026-12-13T13:51:49.599Z",
   "texas-data-center-power-requests-without-a-custo": "2026-12-14T06:45:07.813Z",
-  "millennium-prize-problems-claimed-solved-by-ai": "2026-12-16T15:37:29.744Z"
+  "millennium-prize-problems-claimed-solved-by-ai": "2026-12-16T15:37:29.744Z",
+  "ai-touched-millennium-prize-problems": "2026-12-20T05:37:33.333Z"
  },
  "seen": {
   "a7a4aabf90b2de93": "2026-12-06T08:08:15.832Z",
@@ -3556,6 +3550,40 @@
   "951ce48194387ac9": "2026-12-19T23:28:57.534Z",
   "564b928de80d4899": "2026-12-19T23:28:57.534Z",
   "9c6eab413de3001a": "2026-12-19T23:28:57.534Z",
-  "ce55203986ee0116": "2026-12-19T23:28:57.534Z"
+  "ce55203986ee0116": "2026-12-19T23:28:57.534Z",
+  "06cd933fef61faf8": "2026-12-20T05:37:33.333Z",
+  "d9cf099160fcf92a": "2026-12-20T05:37:33.333Z",
+  "56b09aece04d66db": "2026-12-20T05:37:33.333Z",
+  "56289497f02f40f9": "2026-12-20T05:37:33.333Z",
+  "57ebb381549a2fa3": "2026-12-20T05:37:33.333Z",
+  "9bf971dbedb63d0b": "2026-12-20T05:37:33.333Z",
+  "836ef102071f9d4f": "2026-12-20T05:37:33.333Z",
+  "30fcc54d01fd321c": "2026-12-20T05:37:33.333Z",
+  "1e14e59a1a46c0b1": "2026-12-20T05:37:33.333Z",
+  "9948ab0a6ae09d1f": "2026-12-20T05:37:33.333Z",
+  "028cd67077440e0a": "2026-12-20T05:37:33.333Z",
+  "dbf7dc95bb0e6b80": "2026-12-20T05:37:33.333Z",
+  "669f167aaf5a38de": "2026-12-20T05:37:33.333Z",
+  "43556744dd2fcd5a": "2026-12-20T05:37:33.333Z",
+  "1e4541ccfa7c9219": "2026-12-20T05:37:33.333Z",
+  "8c7e53a88b515fdb": "2026-12-20T05:37:33.333Z",
+  "53b2031ed3417b77": "2026-12-20T05:37:33.333Z",
+  "7bbd39d1de256f50": "2026-12-20T05:37:33.333Z",
+  "2c39a11c4d8d5249": "2026-12-20T05:37:33.333Z",
+  "908a49343d738772": "2026-12-20T05:37:33.333Z",
+  "5d2209092211df3a": "2026-12-20T05:37:33.333Z",
+  "6ef56e4d176bb88b": "2026-12-20T05:37:33.333Z",
+  "abcc08cba2d1ce22": "2026-12-20T05:37:33.333Z",
+  "090a606abb1209ae": "2026-12-20T05:37:33.333Z",
+  "b4e4c7ed6fcaaa35": "2026-12-20T05:37:33.333Z",
+  "306285676db0898d": "2026-12-20T05:37:33.333Z",
+  "275828d358173aef": "2026-12-20T05:37:33.333Z",
+  "e7ba1a5b61562698": "2026-12-20T05:37:33.333Z",
+  "09d9e4fd56f961ae": "2026-12-20T05:37:33.333Z",
+  "5fcd71654c34f6f6": "2026-12-20T05:37:33.333Z",
+  "e4395923dfa86489": "2026-12-20T05:37:33.333Z",
+  "45dadde901eb3330": "2026-12-20T05:37:33.333Z",
+  "20ffacb65be176d6": "2026-12-20T05:37:33.333Z",
+  "50c68d6fe9eb75c9": "2026-12-20T05:37:33.333Z"
  }
 }
