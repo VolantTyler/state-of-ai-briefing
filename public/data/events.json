@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-20T20:17:07.679Z",
+  "updatedAt": "2026-12-20T23:49:38.202Z",
   "events": [
+    {
+      "id": "d7489139e36e545c",
+      "title": "Inner Mongolia AI Data Centers: 4 GW Built of 34 GW Committed",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JVkVwYkVkM3lSbkZna04wY0NnRHBBUzZFU05xSmhKb0NndldGaEM1clJtalZSZHNDQ0RLSTdvb0lRRlYyMFpkTXN1SGlaallUY1ktSF83ektudEhqNlh0RFZSSmpoTUxWTXA4clFMcm1RaG9HcnB6ZFhjMlBhTEk?oc=5",
+      "outlet": "Emergent",
+      "sources": [
+        {
+          "outlet": "Emergent",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JVkVwYkVkM3lSbkZna04wY0NnRHBBUzZFU05xSmhKb0NndldGaEM1clJtalZSZHNDQ0RLSTdvb0lRRlYyMFpkTXN1SGlaallUY1ktSF83ektudEhqNlh0RFZSSmpoTUxWTXA4clFMcm1RaG9HcnB6ZFhjMlBhTEk?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T23:43:46.000Z",
+      "seenAt": "2026-12-20T23:49:38.202Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "db64fe8ba87f85e9",
+      "title": "OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1EQ0RLSHZSNzZscnI1X1dlSzJvZnQxN2MtUTVwNHNzdERSQk5Yb2pKMXlPMG9pOVR4ZXFld2RDWEdIbFFGeDNzZGlaVjE2LUtVMU1Xd0N6XzNNTEVfaXBrSHZ5Q29rNTBKTjNBTWd5XzJqWmt4NEJDNnVkQmItem9Kc1hXM1lzWllURnF6aUVQUTVvc19xQnAwdVpadzBlZldqdWZGWQ?oc=5",
+      "outlet": "Fortune",
+      "sources": [
+        {
+          "outlet": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1EQ0RLSHZSNzZscnI1X1dlSzJvZnQxN2MtUTVwNHNzdERSQk5Yb2pKMXlPMG9pOVR4ZXFld2RDWEdIbFFGeDNzZGlaVjE2LUtVMU1Xd0N6XzNNTEVfaXBrSHZ5Q29rNTBKTjNBTWd5XzJqWmt4NEJDNnVkQmItem9Kc1hXM1lzWllURnF6aUVQUTVvc19xQnAwdVpadzBlZldqdWZGWQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T22:06:00.000Z",
+      "seenAt": "2026-12-20T23:49:38.202Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "306458f43311603d",
+      "title": "Former OpenAI and Anthropic staff swear safety rules bent before launches",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmtxNWpEVFFta21mWERHazlWZWszVmp0MWhzYVV1NXNnLU9mT1pEalRMSnNSdmNNODl6WDM5R3BVMG5BWTc1eHNnT1lBVnkzRE5sNnBpVnhmYjdVN3dfb0xhR0JlWmgtRHNlMXMtTFFISUI2aEpQa1lyY3R0S2EtWXJDUkg0MkNjazluSlpqOFc4Z2tFNVE?oc=5",
+      "outlet": "PPC Land",
+      "sources": [
+        {
+          "outlet": "PPC Land",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmtxNWpEVFFta21mWERHazlWZWszVmp0MWhzYVV1NXNnLU9mT1pEalRMSnNSdmNNODl6WDM5R3BVMG5BWTc1eHNnT1lBVnkzRE5sNnBpVnhmYjdVN3dfb0xhR0JlWmgtRHNlMXMtTFFISUI2aEpQa1lyY3R0S2EtWXJDUkg0MkNjazluSlpqOFc4Z2tFNVE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T21:36:13.000Z",
+      "seenAt": "2026-12-20T23:49:38.202Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "a392a2510d8f23ef",
+      "title": "SemiAnalysis: Inner Mongolia Delivered Only ~4 GW of ~34 GW Committed AI Data-Center Capacity",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0NhQTJobzBJei1ITWJWMHJPRzByRFhaNlBoLVRGLXo1SXNPeGdUbnV1dnR1VXV2ejZneVgzRk9BT3NOZXBEYms1TGE1ZG9zUVVtVWNSYVM5M0gtYnZfUUMtWHBNSUJwTnNFcl9TZFVwYXFaTkJrRWhPVWI3czQ0YzN2bC03NlhyR0s0NlN3RWo2Rkl4U2N0LU5walNNcnJLZG9Z?oc=5",
+      "outlet": "AI Weekly",
+      "sources": [
+        {
+          "outlet": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0NhQTJobzBJei1ITWJWMHJPRzByRFhaNlBoLVRGLXo1SXNPeGdUbnV1dnR1VXV2ejZneVgzRk9BT3NOZXBEYms1TGE1ZG9zUVVtVWNSYVM5M0gtYnZfUUMtWHBNSUJwTnNFcl9TZFVwYXFaTkJrRWhPVWI3czQ0YzN2bC03NlhyR0s0NlN3RWo2Rkl4U2N0LU5walNNcnJLZG9Z?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T21:28:14.000Z",
+      "seenAt": "2026-12-20T23:49:38.202Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "72c82587610b653d",
+      "title": "NVDA: Anthropic IPO Signals New Leader in AI Trade",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUhqcHNQV1JsTkZnUThyQW82MWEyRUk5QVM2ZGtZUW9YVlJmelZRekUzbHJZMk96eVlLakEycjQ0dm5KbDdFSXNGbzFOSFNHUnJKOXNqRUxkV3l1Ym1penpibGRuVUR0bzBzb250MVFtSkgyc1lMcDNHbEszRUdHMkZVMUVwUXhjdmtfTmdIRlNVdw?oc=5",
+      "outlet": "GuruFocus",
+      "sources": [
+        {
+          "outlet": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUhqcHNQV1JsTkZnUThyQW82MWEyRUk5QVM2ZGtZUW9YVlJmelZRekUzbHJZMk96eVlLakEycjQ0dm5KbDdFSXNGbzFOSFNHUnJKOXNqRUxkV3l1Ym1penpibGRuVUR0bzBzb250MVFtSkgyc1lMcDNHbEszRUdHMkZVMUVwUXhjdmtfTmdIRlNVdw?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T21:25:08.000Z",
+      "seenAt": "2026-12-20T23:49:38.202Z",
+      "panel": "markets",
+      "materiality": 2
+    },
+    {
+      "id": "d3d2127931769c82",
+      "title": "SemiAnalysis Estimates Inner Mongolia’s 34 GW Data Center Pipeline",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDZYMENleW5CNlNjR19UQWdLSkNnd1FVUkd5Y1ZVb1BoLWg0Slo2d1NKNUl4MWl0aHdxaU9HRkJhQmZ6WDVzMTRadUlBUVVTWTAtSWFoRWJEMmNUUnR0eVZGdXNUTWRISThEc1I4UWV4SGM0WUhoWFZCN0Rrc2wyQVlmQWpJeWpmZ3VqRWw1QUg?oc=5",
+      "outlet": "Unite.AI",
+      "sources": [
+        {
+          "outlet": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDZYMENleW5CNlNjR19UQWdLSkNnd1FVUkd5Y1ZVb1BoLWg0Slo2d1NKNUl4MWl0aHdxaU9HRkJhQmZ6WDVzMTRadUlBUVVTWTAtSWFoRWJEMmNUUnR0eVZGdXNUTWRISThEc1I4UWV4SGM0WUhoWFZCN0Rrc2wyQVlmQWpJeWpmZ3VqRWw1QUg?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T20:25:02.000Z",
+      "seenAt": "2026-12-20T23:49:38.202Z",
+      "panel": "energy",
+      "materiality": 2
+    },
     {
       "id": "2156e8a63bf769aa",
       "title": "Broadcom to backstop OpenAI’s Jalapeño AI chip funding: FT",
@@ -90,6 +186,54 @@
         "question": "How many Millennium Prize problems have AI systems claimed solutions to?",
         "unit": "count"
       }
+    },
+    {
+      "id": "e87afc7f6cb6ae4b",
+      "title": "AI Trade Shows Cracks: S&P 500 Sheds Over $4.5 Trillion in Market Value as Wall Street Debates Pause or Crash",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxM3dsTHBuc2JGY3FnOG1DTkVlWHppRnBSOHg5dWxTMExxQXRhMjNTeTBodVZJMDlYdTVuS2llWW40TllERTJ3azUzRE1kbmRkY3gxcTktSGxEcEVxVmJOU0lZbmx5eG94UFBOaXptOFlBY054N1E?oc=5",
+      "outlet": "BigGo Finance",
+      "sources": [
+        {
+          "outlet": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxM3dsTHBuc2JGY3FnOG1DTkVlWHppRnBSOHg5dWxTMExxQXRhMjNTeTBodVZJMDlYdTVuS2llWW40TllERTJ3azUzRE1kbmRkY3gxcTktSGxEcEVxVmJOU0lZbmx5eG94UFBOaXptOFlBY054N1E?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T14:55:00.000Z",
+      "seenAt": "2026-12-20T23:49:38.202Z",
+      "panel": "markets",
+      "materiality": 3
+    },
+    {
+      "id": "e7ea2b2b04fe101f",
+      "title": "Amazon Raises 2026 Capex to $220 Billion on Soaring Memory Costs, Signaling Boom for Micron",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xN1d2QUlGaVZ5NmRSTmpUVmQ1WGF3azkxb0hqYXBLWkRnTnFrWFpUaFU0ZmJPXzM3ZHR5U0hmdTRvNmpIYXo4T0M3NXZsRHpKeG1IYU1udkpmUWNkUFM4UFhYRkhwODZaTEI3WU9laEIwTHVoUWc?oc=5",
+      "outlet": "BigGo Finance",
+      "sources": [
+        {
+          "outlet": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xN1d2QUlGaVZ5NmRSTmpUVmQ1WGF3azkxb0hqYXBLWkRnTnFrWFpUaFU0ZmJPXzM3ZHR5U0hmdTRvNmpIYXo4T0M3NXZsRHpKeG1IYU1udkpmUWNkUFM4UFhYRkhwODZaTEI3WU9laEIwTHVoUWc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T14:50:41.000Z",
+      "seenAt": "2026-12-20T23:49:38.202Z",
+      "panel": "capital",
+      "materiality": 3
+    },
+    {
+      "id": "4fd79f3c7d6c2f60",
+      "title": "TeraWulf Prices $5.25 Billion Bond at 10.25% for Anthropic-Leased Kentucky Data Center",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15ajlUbl9DaU00YkplU2JXVEh0M1VvQWxfX0IxY0ZUNTcwbklEcUY0N20zMGFsZ2QtRnVOaEFXdzBJRDJkS3dJU0pZdGUxREhQZGd1OTVvUUFfblFQV3BKRldGZzhDNlJrS1ZNM1owOVIySlZFSlE?oc=5",
+      "outlet": "BigGo Finance",
+      "sources": [
+        {
+          "outlet": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15ajlUbl9DaU00YkplU2JXVEh0M1VvQWxfX0IxY0ZUNTcwbklEcUY0N20zMGFsZ2QtRnVOaEFXdzBJRDJkS3dJU0pZdGUxREhQZGd1OTVvUUFfblFQV3BKRldGZzhDNlJrS1ZNM1owOVIySlZFSlE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T14:27:58.000Z",
+      "seenAt": "2026-12-20T23:49:38.202Z",
+      "panel": "capital",
+      "materiality": 3
     },
     {
       "id": "659b6531f0630a04",
@@ -870,150 +1014,6 @@
       ],
       "publishedAt": "2026-12-18T23:28:43.000Z",
       "seenAt": "2026-12-20T20:17:07.679Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "2c701faa80ee4e41",
-      "title": "Analysts set Anthropic price targets of $140 to $185 after IPO quiet period ends",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamFobE81VDd4cnJmY3RoVnVTN1p0eVBNbVJlSkhieU5pa0REOXJsaFJLRlNoa0tmLTZjM2NaWnVvNVJYYlRXYVZnZms1SkVzc1N2MTgxRTFZR3hJS0VJRFg1ZnBybXJhcjFJdWJ6S1ZXOFh2RXg1VlF5ZW1qZ1poS1dsZw?oc=5",
-      "outlet": "Crypto Briefing",
-      "sources": [
-        {
-          "outlet": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNamFobE81VDd4cnJmY3RoVnVTN1p0eVBNbVJlSkhieU5pa0REOXJsaFJLRlNoa0tmLTZjM2NaWnVvNVJYYlRXYVZnZms1SkVzc1N2MTgxRTFZR3hJS0VJRFg1ZnBybXJhcjFJdWJ6S1ZXOFh2RXg1VlF5ZW1qZ1poS1dsZw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T23:23:30.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "b3bb42b33ccb6594",
-      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREQ3STdRQTZ4eko5VFUxRzM5V0NmSU1kSDdtZ2YxeEo3M01Kbmhfc0pmMG1xdTRWMElxSkJZRk1LTmU1WEtlRzYyQ3BKNlBZWXl1VEZYR0tLeUxnQjBrWXd1VFRFSXl0ck9SNmlKdTJkeUtkRzJfa2ZtaHh1NTE2em5DeFpCaEpQSzc0Wk5ESGFZV0NzMG90RzVTaUl4YmYtVFo5UGFINkVWb3dWUXNaZjg0SGVwc25zSWY5WVZVa1dVdw?oc=5",
-      "outlet": "MarketWatch",
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREQ3STdRQTZ4eko5VFUxRzM5V0NmSU1kSDdtZ2YxeEo3M01Kbmhfc0pmMG1xdTRWMElxSkJZRk1LTmU1WEtlRzYyQ3BKNlBZWXl1VEZYR0tLeUxnQjBrWXd1VFRFSXl0ck9SNmlKdTJkeUtkRzJfa2ZtaHh1NTE2em5DeFpCaEpQSzc0Wk5ESGFZV0NzMG90RzVTaUl4YmYtVFo5UGFINkVWb3dWUXNaZjg0SGVwc25zSWY5WVZVa1dVdw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T23:12:00.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "84d3ace297cf9cf6",
-      "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5",
-      "outlet": "Yahoo Finance",
-      "sources": [
-        {
-          "outlet": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T22:10:09.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "c066be7980e136b1",
-      "title": "Neksai, AI Avatar Platform, Files for NASDAQ IPO",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHN3RnBfWGRwWlREQldaaDBZUFhvd1YtSGlHZGMyOURDSFg3RTF2STNlY0pnTmtmRzJzcHNoTVRZSDh4MUVwOTBXN0YyOHNvZEdhRTYwLWdWSzNhVmVkUGxPZ1JVUFFyYjQtbUFDdWJNZzdfZFhWSkdIR1NXakNSbHdwcXBYcmpMNzBtWHE3VFE3NzViT3FNVkN2RGt2dk9IaUdJWkpPc1pxOVR6?oc=5",
-      "outlet": "TradingView",
-      "sources": [
-        {
-          "outlet": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHN3RnBfWGRwWlREQldaaDBZUFhvd1YtSGlHZGMyOURDSFg3RTF2STNlY0pnTmtmRzJzcHNoTVRZSDh4MUVwOTBXN0YyOHNvZEdhRTYwLWdWSzNhVmVkUGxPZ1JVUFFyYjQtbUFDdWJNZzdfZFhWSkdIR1NXakNSbHdwcXBYcmpMNzBtWHE3VFE3NzViT3FNVkN2RGt2dk9IaUdJWkpPc1pxOVR6?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T22:01:52.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "8436deff0d2ccecb",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
-      "outlet": "CNBC",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T21:24:04.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "markets",
-      "materiality": 3
-    },
-    {
-      "id": "1ca2b6bf13c40731",
-      "title": "Wyoming approves state land leases for Google and Tallgrass data center campus, closing 1,700 acres to public",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbXd2dkVQX3JQM2FUT0JaUkIwRi1uWkNKcHJkVG9WemNpWnM1dUU2R2ZWcW8wT1F5dTRONjZqY3ctZmJMX2dQLUdGdTlLclZYWms5S2U5ZnpfMlVybkNsdTNBWFBrSm1sdVA4Yi0wVjRERktfMFZSbkJaTDc3ZS1ybVVPcTE1RmNrSmo3ZTlrUEdBV0JfSWJkTnd2eUpHZEUyTllLNkZoelA0YmtNb1hsME9Tdy1sMUJtYnRid3NjZkI5Q0t4V3JyQWtQZG5pU2kweHYyUU9FLVgtQ1prZ29yYzlDcEllMlFNNFpKSHdR?oc=5",
-      "outlet": "Oil City News",
-      "sources": [
-        {
-          "outlet": "Oil City News",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbXd2dkVQX3JQM2FUT0JaUkIwRi1uWkNKcHJkVG9WemNpWnM1dUU2R2ZWcW8wT1F5dTRONjZqY3ctZmJMX2dQLUdGdTlLclZYWms5S2U5ZnpfMlVybkNsdTNBWFBrSm1sdVA4Yi0wVjRERktfMFZSbkJaTDc3ZS1ybVVPcTE1RmNrSmo3ZTlrUEdBV0JfSWJkTnd2eUpHZEUyTllLNkZoelA0YmtNb1hsME9Tdy1sMUJtYnRid3NjZkI5Q0t4V3JyQWtQZG5pU2kweHYyUU9FLVgtQ1prZ29yYzlDcEllMlFNNFpKSHdR?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T21:16:17.000Z",
-      "seenAt": "2026-12-19T05:42:13.679Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "14ff91a0e2b54c8e",
-      "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aN01xS05RaDVmX2M3YlR5cGdHdHA0dTZkNWFtWGpSdXJ2SC12M3hKRkhKQ1FFaGFHNVNPbGpTQjZpd2cyN2VhN195ZVVvNGhmVzhxeG1kMHo3MlFmekVtdHBNclBNZm1jTXRjYXlpUC1DajJKUFg3TnhUQQ?oc=5",
-      "outlet": "CNBC",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aN01xS05RaDVmX2M3YlR5cGdHdHA0dTZkNWFtWGpSdXJ2SC12M3hKRkhKQ1FFaGFHNVNPbGpTQjZpd2cyN2VhN195ZVVvNGhmVzhxeG1kMHo3MlFmekVtdHBNclBNZm1jTXRjYXlpUC1DajJKUFg3TnhUQQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T19:55:40.000Z",
-      "seenAt": "2026-12-18T20:47:02.419Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "a34e37c574aa2477",
-      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE56UlpqVUI3SGVFU1phVGREZWdqNDA0VngtaVRGT0NFdlBoZElfMEpuRWI0dTFWdzVhYkxtclBBN3oxdktiemVoTDFsSnY2NnJZOGhFOTIwTHhIVmtpRzVZSEE5VXlOMXp2ajc4LTRYODJ3VG9ycmFWRmRTVDhfaUJRRENMQS1odC1sTHFRejlfSkdNU2dDbnZnLUJvY1ZzVjRvWDE0MFltV1dQenRQaHlva3dRbFZYRkRZSGEzWQ?oc=5",
-      "outlet": "CNBC",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE56UlpqVUI3SGVFU1phVGREZWdqNDA0VngtaVRGT0NFdlBoZElfMEpuRWI0dTFWdzVhYkxtclBBN3oxdktiemVoTDFsSnY2NnJZOGhFOTIwTHhIVmtpRzVZSEE5VXlOMXp2ajc4LTRYODJ3VG9ycmFWRmRTVDhfaUJRRENMQS1odC1sTHFRejlfSkdNU2dDbnZnLUJvY1ZzVjRvWDE0MFltV1dQenRQaHlva3dRbFZYRkRZSGEzWQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T19:29:10.000Z",
-      "seenAt": "2026-12-18T20:47:02.419Z",
-      "panel": "markets",
-      "materiality": 3
-    },
-    {
-      "id": "a9167c95dd8cc766",
-      "title": "Wyoming approves state land leases for Google and Tallgrass data center campus, closing 1,700 acres to public",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeTR3ZU1pU29sMEFtYlp2QUxtQWF1ZV9OaThuX1JlakpIeDgwdlY4VjV3ekdqNWxNa2pzRjdzZkFnWHlsQlZjQ1ZvVGM5bjk5Yk5oTExURHRwTkRodm9lSUg3RnBsakY2a0I3WFdDTWlZTXBtMGk3YVZic3MyZ2M0akdpM3BsRHJyVXN4enhwNmNKZlJLc1VBa1dIWmp1azBMQURiR2RITUE2bzkzVWljWlV1U0lncmRKeHg2bkFDaTExdnZhVV9SU3ZtUnZmaFY0Ny01RzdGM01ORWMxbWxqTEVRbkcwQQ?oc=5",
-      "outlet": "Cap City News",
-      "sources": [
-        {
-          "outlet": "Cap City News",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeTR3ZU1pU29sMEFtYlp2QUxtQWF1ZV9OaThuX1JlakpIeDgwdlY4VjV3ekdqNWxNa2pzRjdzZkFnWHlsQlZjQ1ZvVGM5bjk5Yk5oTExURHRwTkRodm9lSUg3RnBsakY2a0I3WFdDTWlZTXBtMGk3YVZic3MyZ2M0akdpM3BsRHJyVXN4enhwNmNKZlJLc1VBa1dIWmp1azBMQURiR2RITUE2bzkzVWljWlV1U0lncmRKeHg2bkFDaTExdnZhVV9SU3ZtUnZmaFY0Ny01RzdGM01ORWMxbWxqTEVRbkcwQQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T19:13:50.000Z",
-      "seenAt": "2026-12-18T20:47:02.419Z",
       "panel": "energy",
       "materiality": 2
     }
