@@ -1,6 +1,104 @@
 {
-  "updatedAt": "2026-12-19T23:28:57.534Z",
+  "updatedAt": "2026-12-20T05:37:33.333Z",
   "events": [
+    {
+      "id": "090a606abb1209ae",
+      "title": "OpenAI Claims Proof of BSD Rank Conjecture; AI Has Now Touched Five Millennium Prize Problems This Year",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVnVKVTBPaWZNQ0dQNXRnN1EzMTlEWHd0NndKSFA3cllGVWNkUVgwQ1lGTjNTS093b2hVS3VkNXZfczFnZC0ycWZrUWRQTXZ6M1Q0QkhDbmNwUUFSVzJsU203UFoxMmZUdWJ2TXZOZl9TT2hmSUE?oc=5",
+      "outlet": "BigGo Finance",
+      "sources": [
+        {
+          "outlet": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVnVKVTBPaWZNQ0dQNXRnN1EzMTlEWHd0NndKSFA3cllGVWNkUVgwQ1lGTjNTS093b2hVS3VkNXZfczFnZC0ycWZrUWRQTXZ6M1Q0QkhDbmNwUUFSVzJsU203UFoxMmZUdWJ2TXZOZl9TT2hmSUE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T03:05:00.000Z",
+      "seenAt": "2026-12-20T05:37:33.333Z",
+      "panel": "other",
+      "materiality": 2,
+      "metric": {
+        "id": "ai-touched-millennium-prize-problems",
+        "name": "AI-touched Millennium Prize Problems",
+        "question": "How many Millennium Prize Problems have AI systems claimed progress on this year?",
+        "unit": "count"
+      }
+    },
+    {
+      "id": "e7ba1a5b61562698",
+      "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5",
+      "outlet": "Unite.AI",
+      "sources": [
+        {
+          "outlet": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T02:05:11.000Z",
+      "seenAt": "2026-12-20T05:37:33.333Z",
+      "panel": "other",
+      "materiality": 2,
+      "metric": {
+        "id": "ai-touched-millennium-prize-problems",
+        "name": "AI-touched Millennium Prize Problems",
+        "question": "How many Millennium Prize Problems have AI systems claimed progress on this year?",
+        "unit": "count"
+      }
+    },
+    {
+      "id": "275828d358173aef",
+      "title": "OpenAI Posts Claimed Proof of a Millennium Prize Problem",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOamlOTFVpNkxxT05VWkpEZHdUbEpHNllLeW9XZkh6bGZtSmNaMWsxM3N1NWkxcjdrRUFfZUUzczh1TWNLUEg3RVYyTUktQjZuOEJWemx4SEpraEhtbkU3RS1kR051cVQtWmo3QzVGLVpnMGVUMGxXMDZlcXF0d2NRUlNxczZQU21FWFNiSjUwYWptZlhy?oc=5",
+      "outlet": "The Defiant",
+      "sources": [
+        {
+          "outlet": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOamlOTFVpNkxxT05VWkpEZHdUbEpHNllLeW9XZkh6bGZtSmNaMWsxM3N1NWkxcjdrRUFfZUUzczh1TWNLUEg3RVYyTUktQjZuOEJWemx4SEpraEhtbkU3RS1kR051cVQtWmo3QzVGLVpnMGVUMGxXMDZlcXF0d2NRUlNxczZQU21FWFNiSjUwYWptZlhy?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T00:37:00.000Z",
+      "seenAt": "2026-12-20T05:37:33.333Z",
+      "panel": "other",
+      "materiality": 2,
+      "metric": {
+        "id": "ai-touched-millennium-prize-problems",
+        "name": "AI-touched Millennium Prize Problems",
+        "question": "How many Millennium Prize Problems have AI systems claimed progress on this year?",
+        "unit": "count"
+      }
+    },
+    {
+      "id": "b4e4c7ed6fcaaa35",
+      "title": "Robot AI Developer Physical Intelligence Raises $1.5B at a $20.6B Valuation",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5",
+      "outlet": "Wowtale",
+      "sources": [
+        {
+          "outlet": "Wowtale",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12OGhmbTFxS0c3Tjk4b2V0ckpyY3JDalQ5SGoyWUJkcDV4eTBoalN1Zm1faVZaazZPeV9zSzdQaTVhRjlseF81TmhwNTlyX2hGdVZ3?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-20T00:14:33.000Z",
+      "seenAt": "2026-12-20T05:37:33.333Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
+    {
+      "id": "e4395923dfa86489",
+      "title": "S&P 500 Is Trading Below Its 10-Year Average Valuation After the AI Selloff",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXU5OTc4Y21CaW5Wd0xmQVJUTzRpdG1rMExXQUtaVVlYLXlRNjN2cHhpZXFfeHhkNG55OWQwSVJpLUU0T09oUUpBeEpESDVjVW1sSDVHMUhWZXctQVQzVmtDdTJlNlh5emNpRUdwRS1fanR3UGNzWWJ2TUFfQ25WMzZWVEhMOUJxSVdEeWJVejQyWllRX2FoSnMyR1NKMFZDckJaWFFpUE1sM2c?oc=5",
+      "outlet": "Coinpaper",
+      "sources": [
+        {
+          "outlet": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXU5OTc4Y21CaW5Wd0xmQVJUTzRpdG1rMExXQUtaVVlYLXlRNjN2cHhpZXFfeHhkNG55OWQwSVJpLUU0T09oUUpBeEpESDVjVW1sSDVHMUhWZXctQVQzVmtDdTJlNlh5emNpRUdwRS1fanR3UGNzWWJ2TUFfQ25WMzZWVEhMOUJxSVdEeWJVejQyWllRX2FoSnMyR1NKMFZDckJaWFFpUE1sM2c?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T23:39:56.000Z",
+      "seenAt": "2026-12-20T05:37:33.333Z",
+      "panel": "markets",
+      "materiality": 2
+    },
     {
       "id": "d2a78dfe2a67c706",
       "title": "Anthropic's seven co-founders now hold about $37 billion each on paper",
@@ -147,6 +245,22 @@
       "publishedAt": "2026-12-19T14:22:39.000Z",
       "seenAt": "2026-12-19T14:37:30.255Z",
       "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "306285676db0898d",
+      "title": "$10 billion data center campus planned near Turkey in Hall County",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1JRSVdod3N6YzBfNHhjbkIteGh1YWhlbHRGN2I0ZGprcC1Cd2RxQk5HNkRXMFRsOWZZV3RQQzd2eUFBSHA4QUlRSlJudEMzMm85V0hMa3hMdjFXLTItV0ZRdEtBaFdxTWVyd3l1WUQ5aFJ6NmNrM2xGLXg1SmNwY0dhc21ldXhqdUtlakEzM3V6U2JxRDcwbXFCWnZxTG9LWWV0LVJ6N1pZSkdKczhLOTRSMTZrOWp0RjBaNnVsaXVrQQ?oc=5",
+      "outlet": "KVII",
+      "sources": [
+        {
+          "outlet": "KVII",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1JRSVdod3N6YzBfNHhjbkIteGh1YWhlbHRGN2I0ZGprcC1Cd2RxQk5HNkRXMFRsOWZZV3RQQzd2eUFBSHA4QUlRSlJudEMzMm85V0hMa3hMdjFXLTItV0ZRdEtBaFdxTWVyd3l1WUQ5aFJ6NmNrM2xGLXg1SmNwY0dhc21ldXhqdUtlakEzM3V6U2JxRDcwbXFCWnZxTG9LWWV0LVJ6N1pZSkdKczhLOTRSMTZrOWp0RjBaNnVsaXVrQQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-19T13:38:32.000Z",
+      "seenAt": "2026-12-20T05:37:33.333Z",
+      "panel": "energy",
       "materiality": 2
     },
     {
@@ -879,106 +993,6 @@
       "publishedAt": "2026-12-18T13:00:00.000Z",
       "seenAt": "2026-12-18T15:18:34.780Z",
       "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "71f5e4cb4dabd26d",
-      "title": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus",
-      "url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/",
-      "outlet": "Datacenter Dynamics",
-      "sources": [
-        {
-          "outlet": "Datacenter Dynamics",
-          "url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/"
-        },
-        {
-          "outlet": "Data Center Dynamics",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZGh3UlNQRUxsc0hNM0dlcGM5N2N3azhzc1gxOHhnaWVwbk8xVXZkMk5fVDUxMDlmejNxLXpnQmFBWmJDMWxkMElMTkk4UEpJYnBHNlNRNTRzcXo5S1BFckhkQ1NEYkl5RE5lelZRTkZMcF9pcUEwNVY2SzNNeDdUNlJzajg2NmZXeTByQ1luUlk1MUZBM2RXaVNXSkxXcjBOdnBDR1dNQmNwRkgxQXNBa3FPRXNDOHhUWkNwdm1Zek9qR3N5dGZ5Y2dKdi1OZUlaZlA3QVRMRQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T12:47:24.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "767fa9fce9da1cd3",
-      "title": "Databricks Raises $4 Billion at a $236 Billion Valuation",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0ZhV04wOTM0Skk3enNCcnVmaDJSZ2xxVFBVU1BQTGM1a21GNXlxSXpqZTk5U05ERElPS0UzWHBuZTRCcWhhLUFDajFhVkZvazhmd29FRlFDNmpjaExZVnVJb2kyV1hfQVZRSjZRWjJTaFB5S3FSa0dkc0xwQQ?oc=5",
-      "outlet": "www.trendingtopics.eu",
-      "sources": [
-        {
-          "outlet": "www.trendingtopics.eu",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0ZhV04wOTM0Skk3enNCcnVmaDJSZ2xxVFBVU1BQTGM1a21GNXlxSXpqZTk5U05ERElPS0UzWHBuZTRCcWhhLUFDajFhVkZvazhmd29FRlFDNmpjaExZVnVJb2kyV1hfQVZRSjZRWjJTaFB5S3FSa0dkc0xwQQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T12:38:57.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "7b0fbdbaa7795f6a",
-      "title": "IREN says 3.2 GW of Texas data center projects made ERCOT’s Batch Zero Base Load",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWT3F1Tmw2VTNjMGtPQnI0b0V3VHhKMG1mRGtKMWQ1QzJqTWpQY1B5dUE2MVhoOGdPOGs0QVBLUWRrRlA4WkVzZGpzUFdzNmVhYXZVazZ5Mld1QmZaVUVOdE4yb1NBMUI0d0hITU1mUWstV1VzakE?oc=5",
-      "outlet": "Crypto Briefing",
-      "sources": [
-        {
-          "outlet": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWT3F1Tmw2VTNjMGtPQnI0b0V3VHhKMG1mRGtKMWQ1QzJqTWpQY1B5dUE2MVhoOGdPOGs0QVBLUWRrRlA4WkVzZGpzUFdzNmVhYXZVazZ5Mld1QmZaVUVOdE4yb1NBMUI0d0hITU1mUWstV1VzakE?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T12:11:17.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "951ce48194387ac9",
-      "title": "Microsoft and Chevron Sign 20-Year Power Deal For Texas Data Center",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5",
-      "outlet": "EnergyNow.com",
-      "sources": [
-        {
-          "outlet": "EnergyNow.com",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmtOMnRJVnZpV0VpVE1FdDZhSGJtLWtoY0Q0ODhXaVpfdzBmQU16X3A3MUw5TEo2T0VoRTBwZXlvX19kLXcyMFVXUE9yNGpxekRWcG4wOFQzYVJiMHJVWTEtY0JiOVhyeXlhaS1EX1ZaRDhPN1Q4S2tCOTlNT216eVl5WnhBeFpNa2RDOVBhWk1CdElYMWZ6eHZqSFBjN1k?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T11:51:33.000Z",
-      "seenAt": "2026-12-19T23:28:57.534Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "69de16a5d41d9688",
-      "title": "HUMAIN Prepares to Launch First AI Campus in Early 2027",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTdzbllFT2Foc2RaVTNpNVU2UUoxQlowcktyUmp3QjRmUTRoVXpxV2gwXzJJWDBwUGExbHFPYU9JanVBcmpodjBYNmd6U3NKNGxZRU5VRzAtVHVrWXVxRGh4MEpIVU1yd3BYUFhKQ1UxemphSGRVb19LN0F6WTY4b1JSWEl0RzlyalZzcklWTl91NkFNNHJuZA?oc=5",
-      "outlet": "ASHARQ AL-AWSAT English",
-      "sources": [
-        {
-          "outlet": "ASHARQ AL-AWSAT English",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTdzbllFT2Foc2RaVTNpNVU2UUoxQlowcktyUmp3QjRmUTRoVXpxV2gwXzJJWDBwUGExbHFPYU9JanVBcmpodjBYNmd6U3NKNGxZRU5VRzAtVHVrWXVxRGh4MEpIVU1yd3BYUFhKQ1UxemphSGRVb19LN0F6WTY4b1JSWEl0RzlyalZzcklWTl91NkFNNHJuZA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T11:40:19.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "685cf1a4d69119d4",
-      "title": "Saudi Arabia’s HUMAIN aims to open first AI campus in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG9PVmRsMjhvQkNSM2Rjd2FtYmVudFVrMzlnVmZyc01QN1lkZjExVFdaOERTYU1DVWlvRzNJdzBYQVdKLVZyTHlNR1gtSVNySUlqZzMtMkJ5d0tzZ3FfR05FS19yM2FabXMtRGZaM2UtXzJMRGQ4NGJROXlmR3pYQXZacnBmTFFSc3c?oc=5",
-      "outlet": "ITP.net",
-      "sources": [
-        {
-          "outlet": "ITP.net",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG9PVmRsMjhvQkNSM2Rjd2FtYmVudFVrMzlnVmZyc01QN1lkZjExVFdaOERTYU1DVWlvRzNJdzBYQVdKLVZyTHlNR1gtSVNySUlqZzMtMkJ5d0tzZ3FfR05FS19yM2FabXMtRGZaM2UtXzJMRGQ4NGJROXlmR3pYQXZacnBmTFFSc3c?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-18T11:38:08.000Z",
-      "seenAt": "2026-12-18T15:18:34.780Z",
-      "panel": "energy",
       "materiality": 2
     }
   ]
