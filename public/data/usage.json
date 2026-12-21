@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-12-20T23:50:07.528Z",
+  "runAt": "2026-12-21T17:55:50.726Z",
   "fatal": false,
-  "wallClockMs": 11286,
+  "wallClockMs": 39013,
   "budget": {
     "maxDurationMs": 1500000,
     "tailReserveMs": 120000,
@@ -69,20 +69,20 @@
   },
   "spendCap": {
     "maxUsd": 1,
-    "estimatedUsd": 0.034333,
+    "estimatedUsd": 0.103647,
     "skipped": []
   },
   "calls": [
     {
-      "jobId": "capital",
+      "jobId": "users",
       "attempt": 1,
       "continuation": 0,
       "model": "claude-haiku-5-5",
-      "durationMs": 10893,
+      "durationMs": 16719,
       "stopReason": "end_turn",
       "httpStatus": 200,
-      "inputTokens": 32461,
-      "outputTokens": 2174,
+      "inputTokens": 33029,
+      "outputTokens": 3576,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "cacheCreation": {
@@ -100,16 +100,16 @@
       },
       "serviceTier": "standard",
       "usage": {
-        "input_tokens": 32461,
+        "input_tokens": 33029,
         "cache_creation_input_tokens": 0,
         "cache_read_input_tokens": 0,
         "cache_creation": {
           "ephemeral_5m_input_tokens": 0,
           "ephemeral_1h_input_tokens": 0
         },
-        "output_tokens": 2174,
+        "output_tokens": 3576,
         "output_tokens_details": {
-          "thinking_tokens": 954
+          "thinking_tokens": 2755
         },
         "service_tier": "standard",
         "inference_geo": "global",
@@ -119,13 +119,133 @@
           "web_fetch_requests": 0
         }
       },
-      "estimatedUsd": 0.034333,
+      "estimatedUsd": 0.035091,
       "estimateComplete": true,
       "unpriced": [],
       "notes": [],
       "webSearchUsd": 0.03,
-      "inputUsd": 0.003246,
-      "outputUsd": 0.001087,
+      "inputUsd": 0.003303,
+      "outputUsd": 0.001788,
+      "cacheReadUsd": 0,
+      "cacheWrite5mUsd": 0,
+      "cacheWrite1hUsd": 0,
+      "billed": true,
+      "aborted": false,
+      "error": null
+    },
+    {
+      "jobId": "capital",
+      "attempt": 1,
+      "continuation": 0,
+      "model": "claude-haiku-5-5",
+      "durationMs": 8019,
+      "stopReason": "end_turn",
+      "httpStatus": 200,
+      "inputTokens": 31987,
+      "outputTokens": 1669,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "cacheCreation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "cacheWrite": {
+        "ephemeral5m": 0,
+        "ephemeral1h": 0,
+        "assumed5m": false
+      },
+      "serverToolUse": {
+        "web_search_requests": 3,
+        "web_fetch_requests": 0
+      },
+      "serviceTier": "standard",
+      "usage": {
+        "input_tokens": 31987,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1669,
+        "output_tokens_details": {
+          "thinking_tokens": 809
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "server_tool_use": {
+          "web_search_requests": 3,
+          "web_fetch_requests": 0
+        }
+      },
+      "estimatedUsd": 0.034033,
+      "estimateComplete": true,
+      "unpriced": [],
+      "notes": [],
+      "webSearchUsd": 0.03,
+      "inputUsd": 0.003199,
+      "outputUsd": 0.000835,
+      "cacheReadUsd": 0,
+      "cacheWrite5mUsd": 0,
+      "cacheWrite1hUsd": 0,
+      "billed": true,
+      "aborted": false,
+      "error": null
+    },
+    {
+      "jobId": "energy",
+      "attempt": 1,
+      "continuation": 0,
+      "model": "claude-haiku-5-5",
+      "durationMs": 13576,
+      "stopReason": "end_turn",
+      "httpStatus": 200,
+      "inputTokens": 29860,
+      "outputTokens": 3074,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "cacheCreation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "cacheWrite": {
+        "ephemeral5m": 0,
+        "ephemeral1h": 0,
+        "assumed5m": false
+      },
+      "serverToolUse": {
+        "web_search_requests": 3,
+        "web_fetch_requests": 0
+      },
+      "serviceTier": "standard",
+      "usage": {
+        "input_tokens": 29860,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3074,
+        "output_tokens_details": {
+          "thinking_tokens": 2257
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "server_tool_use": {
+          "web_search_requests": 3,
+          "web_fetch_requests": 0
+        }
+      },
+      "estimatedUsd": 0.034523,
+      "estimateComplete": true,
+      "unpriced": [],
+      "notes": [],
+      "webSearchUsd": 0.03,
+      "inputUsd": 0.002986,
+      "outputUsd": 0.001537,
       "cacheReadUsd": 0,
       "cacheWrite5mUsd": 0,
       "cacheWrite1hUsd": 0,
@@ -135,21 +255,65 @@
     }
   ],
   "jobs": {
-    "capital": {
+    "users": {
       "attempts": 1,
-      "inputTokens": 32461,
-      "outputTokens": 2174,
+      "inputTokens": 33029,
+      "outputTokens": 3576,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {
         "web_search_requests": 3,
         "web_fetch_requests": 0
       },
-      "durationMs": 10893,
+      "durationMs": 16719,
       "stopReasons": [
         "end_turn"
       ],
-      "estimatedUsd": 0.034333,
+      "estimatedUsd": 0.035091,
+      "estimateComplete": true,
+      "unpriced": [],
+      "timedOut": false,
+      "billedAttempts": 1,
+      "unbilledAttempts": 0,
+      "likelyBilledAttempts": 0
+    },
+    "capital": {
+      "attempts": 1,
+      "inputTokens": 31987,
+      "outputTokens": 1669,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "serverToolUse": {
+        "web_search_requests": 3,
+        "web_fetch_requests": 0
+      },
+      "durationMs": 8019,
+      "stopReasons": [
+        "end_turn"
+      ],
+      "estimatedUsd": 0.034033,
+      "estimateComplete": true,
+      "unpriced": [],
+      "timedOut": false,
+      "billedAttempts": 1,
+      "unbilledAttempts": 0,
+      "likelyBilledAttempts": 0
+    },
+    "energy": {
+      "attempts": 1,
+      "inputTokens": 29860,
+      "outputTokens": 3074,
+      "cacheCreationInputTokens": 0,
+      "cacheReadInputTokens": 0,
+      "serverToolUse": {
+        "web_search_requests": 3,
+        "web_fetch_requests": 0
+      },
+      "durationMs": 13576,
+      "stopReasons": [
+        "end_turn"
+      ],
+      "estimatedUsd": 0.034523,
       "estimateComplete": true,
       "unpriced": [],
       "timedOut": false,
@@ -159,22 +323,22 @@
     }
   },
   "totals": {
-    "calls": 1,
-    "inputTokens": 32461,
-    "outputTokens": 2174,
+    "calls": 3,
+    "inputTokens": 94876,
+    "outputTokens": 8319,
     "cacheCreationInputTokens": 0,
     "cacheReadInputTokens": 0,
     "serverToolUse": {
-      "web_search_requests": 3,
+      "web_search_requests": 9,
       "web_fetch_requests": 0
     },
-    "summedCallDurationMs": 10893,
-    "wallClockMs": 11286,
-    "estimatedUsd": 0.034333,
+    "summedCallDurationMs": 38314,
+    "wallClockMs": 39013,
+    "estimatedUsd": 0.103647,
     "estimateComplete": true,
     "unpriced": [],
     "tokensIncomplete": false,
-    "billedAttempts": 1,
+    "billedAttempts": 3,
     "unbilledAttempts": 0,
     "likelyBilledAttempts": 0
   }
