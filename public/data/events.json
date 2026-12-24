@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-23T19:16:46.960Z",
+  "updatedAt": "2026-12-24T00:46:44.111Z",
   "events": [
+    {
+      "id": "0a0e49aff9a0532d",
+      "title": "SEC pressed Anthropic to adopt 'super intelligence' term in IPO filing, letter shows",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYjltdTFDd1JrRllFWHAzdnNOQnpfUThicjZvN00yQms3V01JY2ZreEVvTDVQUkM3VER6aTJnd1NHbmxLbEJyclczLUxua2p3bFlCdkl4UjZDM3BqR2xWamxodG5vdjk0SlU4Nm9aN2xsbTJSdG43M2swODV0c3JZeDd1dzZnemV6d2hLbVJPRWdpU2F2UjBnSEktSnR4cWx4NXNScA?oc=5",
+      "outlet": "MLQ.ai",
+      "sources": [
+        {
+          "outlet": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYjltdTFDd1JrRllFWHAzdnNOQnpfUThicjZvN00yQms3V01JY2ZreEVvTDVQUkM3VER6aTJnd1NHbmxLbEJyclczLUxua2p3bFlCdkl4UjZDM3BqR2xWamxodG5vdjk0SlU4Nm9aN2xsbTJSdG43M2swODV0c3JZeDd1dzZnemV6d2hLbVJPRWdpU2F2UjBnSEktSnR4cWx4NXNScA?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T00:35:34.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "6a7db3e36e363b40",
+      "title": "$13 billion data center campus proposed in St. Joseph County",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX2lRUHdrT2NuVW9YYlJmektsdHVDN2ZrMWNEZGRHM291R19uSFA5V2RycTExUjBNRVFJWVVDcHBSYmJoWW1aeEQ2cWpTUW1JaktVYmpCTXN6ZjhqYlZFWDBTdjc3TFFJTVdOTkhMTXZQUlRhYThQcTdqbXY0ZkFRU2VBVXUxSG0wOUxYZ3JwR0VzRklfZTVPNzZB?oc=5",
+      "outlet": "WNDU",
+      "sources": [
+        {
+          "outlet": "WNDU",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX2lRUHdrT2NuVW9YYlJmektsdHVDN2ZrMWNEZGRHM291R19uSFA5V2RycTExUjBNRVFJWVVDcHBSYmJoWW1aeEQ2cWpTUW1JaktVYmpCTXN6ZjhqYlZFWDBTdjc3TFFJTVdOTkhMTXZQUlRhYThQcTdqbXY0ZkFRU2VBVXUxSG0wOUxYZ3JwR0VzRklfZTVPNzZB?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T23:31:00.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "a5dd8353bedbc8c6",
+      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1lOTnYyMy12ODF5YnFuQXQ1ZVk3UHgyeC1YdGVGOWRoTE5BSTdnTWF0WnpON2hSLThTVG9Ob1hCQnFoSVRoT1FKcmcxOHp3VE5OeHdhOTVvdmFERklZV0otR19NRzQyZ0t0azdKS0VLOTl4azlIVXJFZC1WMXRqZGZQdVRCSHlKM2JqVm1KVWhzU1Uxa2twQWtLMXpFdzlJTFlubE5fY0FxTmx6cFB6aUt4X0ZYLVl5WDJTbmRn?oc=5",
+      "outlet": "SiliconANGLE",
+      "sources": [
+        {
+          "outlet": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1lOTnYyMy12ODF5YnFuQXQ1ZVk3UHgyeC1YdGVGOWRoTE5BSTdnTWF0WnpON2hSLThTVG9Ob1hCQnFoSVRoT1FKcmcxOHp3VE5OeHdhOTVvdmFERklZV0otR19NRzQyZ0t0azdKS0VLOTl4azlIVXJFZC1WMXRqZGZQdVRCSHlKM2JqVm1KVWhzU1Uxa2twQWtLMXpFdzlJTFlubE5fY0FxTmx6cFB6aUt4X0ZYLVl5WDJTbmRn?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T23:24:00.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "339c79753cf0e04c",
+      "title": "OpenAI Faces $90B 2027 Compute Bill, Pressuring IPO Push",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSE9qX2FSOWY2QTh3cmVCeTJHeXV2bDhQUk1IWXAzMTl6dk5TWWxiamUzbF90QXRrZTdwZk9hRXkwOGdoYzNsSDJvMUh6LXJobDlqZ0pDMUJSTVRjejRfVXZjaUZwdFk1eVU2ZzZWSHpYcXhUVkFrc0EtREg0WlVsZ1pvZlRMdzVk?oc=5",
+      "outlet": "AI Weekly",
+      "sources": [
+        {
+          "outlet": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSE9qX2FSOWY2QTh3cmVCeTJHeXV2bDhQUk1IWXAzMTl6dk5TWWxiamUzbF90QXRrZTdwZk9hRXkwOGdoYzNsSDJvMUh6LXJobDlqZ0pDMUJSTVRjejRfVXZjaUZwdFk1eVU2ZzZWSHpYcXhUVkFrc0EtREg0WlVsZ1pvZlRMdzVk?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T22:59:16.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "ae3b5eb6107d0457",
+      "title": "Construction on the data center campus had been paused for about a month due to improper permitting. See link below ⬇️ 📸 Provided by Van Buren Township",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVVE2YkFhTVQ1OV9XaklLcUF0eExINWd5ejREblBXSS1TOENlNnEtWE1UY2lFbm5ZWFpCNURDV1VfOTc1WGRpNkREOGRPU0Z5ZmxFVUNtQnBralFvTlJVMl80V2JfS0ZvZ3MxXzhOWm0zZU1PR19OOG5TRjN5bmM3dlFOcldfcm9rWjcyb19Ic195UjhyaDFRc1VVQkxYYjhYeGlwOVQzbFV6bFRsRzUwZ0tET0YxNXdKYXVBaVJvdUc3WkJ0aWY5b2ZnN0ZPcmoxeW53T1B2WUhnMFlHanc?oc=5",
+      "outlet": "Facebook",
+      "sources": [
+        {
+          "outlet": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVVE2YkFhTVQ1OV9XaklLcUF0eExINWd5ejREblBXSS1TOENlNnEtWE1UY2lFbm5ZWFpCNURDV1VfOTc1WGRpNkREOGRPU0Z5ZmxFVUNtQnBralFvTlJVMl80V2JfS0ZvZ3MxXzhOWm0zZU1PR19OOG5TRjN5bmM3dlFOcldfcm9rWjcyb19Ic195UjhyaDFRc1VVQkxYYjhYeGlwOVQzbFV6bFRsRzUwZ0tET0YxNXdKYXVBaVJvdUc3WkJ0aWY5b2ZnN0ZPcmoxeW53T1B2WUhnMFlHanc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T22:00:26.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "b30b2cd3b604be80",
+      "title": "Former coal mining site to host $6B data center campus",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ05iN3UyWE42SlFoTHJWay02dGp5djdFYWE0SzM5cUdjaWx5eFlwbjYtdEc5OEYxREhOTTRDWmlqeWZlaUp5dENoU185V3FTdGUwb044MFp1VERJVFRCVDEzS2tBbmxZcWV4OWlkMjJKUmY5Rms5UzR1UkNpMWJuUnFQcThZdG5pN00wNE1odm9qNkdXWmcwdzh3?oc=5",
+      "outlet": "The Business Journals",
+      "sources": [
+        {
+          "outlet": "The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ05iN3UyWE42SlFoTHJWay02dGp5djdFYWE0SzM5cUdjaWx5eFlwbjYtdEc5OEYxREhOTTRDWmlqeWZlaUp5dENoU185V3FTdGUwb044MFp1VERJVFRCVDEzS2tBbmxZcWV4OWlkMjJKUmY5Rms5UzR1UkNpMWJuUnFQcThZdG5pN00wNE1odm9qNkdXWmcwdzh3?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T20:24:00.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "4bcce570872585b1",
+      "title": "Federal regulators approve Wisconsin utility’s plan to bill Microsoft for data center grid upgrades",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM1VxNHAtWWlIVmFrSnRPRFBnLTNFQndhZUl5Z0VGdWgzeDBpc0xVOUpHcWpJSXo2bi1UR1JqWmVTX3dwZG5iTTJQWjJKcVFzbnpLV2x3bkVBZTVJYkxDc0daNV9HY0NPYzN1UWVhX1ViLWdybDlsUGE1RUw4TkdDWmVhc3FibUU4R1RWQ1R4R19nVFktdk8zbTFLMjdtY2FNTkJ6ZTFpRERYZEI2ZjdLMDFCb0lENXVWTTVOVW1SV08xY0dyQ2luby03bmgyODQ?oc=5",
+      "outlet": "Wisconsin Watch",
+      "sources": [
+        {
+          "outlet": "Wisconsin Watch",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM1VxNHAtWWlIVmFrSnRPRFBnLTNFQndhZUl5Z0VGdWgzeDBpc0xVOUpHcWpJSXo2bi1UR1JqWmVTX3dwZG5iTTJQWjJKcVFzbnpLV2x3bkVBZTVJYkxDc0daNV9HY0NPYzN1UWVhX1ViLWdybDlsUGE1RUw4TkdDWmVhc3FibUU4R1RWQ1R4R19nVFktdk8zbTFLMjdtY2FNTkJ6ZTFpRERYZEI2ZjdLMDFCb0lENXVWTTVOVW1SV08xY0dyQ2luby03bmgyODQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T20:20:34.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "energy",
+      "materiality": 2
+    },
     {
       "id": "91a2d2646cf51cce",
       "title": "Tenant signs $5.2 billion data center lease with New Era",
@@ -50,6 +162,22 @@
       "materiality": 2
     },
     {
+      "id": "021e7c27922e93ef",
+      "title": "Anthropic (ANT) stock surges today: Jefferies names it top pick after Claude Opus 5.6 launch, Dan Ives set",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPQjZDNHA5YXlTWC12Qy1RaHVzMGIwRWtuckVaTE1rVzJMdFRDbTI5aWdQVlRhVXVzWG1zU3piUDlCQklZeTdRWEJfRm1Wb1BNRUFtR25fRHpfeUxqajhlcm9BVDFUWE9ValJRUHpaRXdIOGN1NDJTcVBIY2dqRUlJREwxNDlDX0hjcFdrSGlwTk5wOE9xRnBjYXYyclYyVDhxNlFoTjdwOHo3cmZvbGkwVHY3eThSYVRyQ1Zva2pjX1JlTFpOWkZuOXJMTklkOHpvbmpvSXpRRUJ5RXRzNHdkd1dvSmZGRkdPR1lETnNGZV9ONzBfX3JjcWd5WkxaS3V4MHoxT3VMcjFmMUZUbEdBWEFFS3I4ZlBGdHVPMkdXSjR5WEQ0bWpBOWFHY0xmMVk3S1dJUTZUcUlyVzYxT3NPVEl0NzlhbWxS0gHOAkFVX3lxTE83UXlhQ3Q5blNpYV93TTRESTEzUEE5azJEM1lSWmVlWFpHNU53dFFGNXlqd2hJTm5jSWl5VEtyRHVEa3o3R0hjRjJHS1FvX2JKOEhjM2pqSlo3SXhhMUVSemNSVXRUbHdkOTlYSTAzVmxmUEZMT2VCX1l2aHdVUFJlUWRMeklNYVdONGtWUjNHYWlvdlNUT3p5VUJPeXpRYjhsUkVGZUlNdDJ0MVB6R0lVZHBmYm13b1ZLRXlRbmN5UDlzM3BWLVFpQVB0Z0YzSk5GZzVYaWNXeUJNMVYxelJlZW1SYWpubmliNldORkJnRGhwZ1lWdHU4VTZTcE5ydmUyY2JweEdRNnlZd0RNWkVVUjNmbDdqQXY3Ukk0MHhqdG1qNWFIRl8xdDYzNXo2bW00QWVJVFNObHhwMlJzOWd1MnNfMXVhT194RHgzb0E?oc=5",
+      "outlet": "The Economic Times",
+      "sources": [
+        {
+          "outlet": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPQjZDNHA5YXlTWC12Qy1RaHVzMGIwRWtuckVaTE1rVzJMdFRDbTI5aWdQVlRhVXVzWG1zU3piUDlCQklZeTdRWEJfRm1Wb1BNRUFtR25fRHpfeUxqajhlcm9BVDFUWE9ValJRUHpaRXdIOGN1NDJTcVBIY2dqRUlJREwxNDlDX0hjcFdrSGlwTk5wOE9xRnBjYXYyclYyVDhxNlFoTjdwOHo3cmZvbGkwVHY3eThSYVRyQ1Zva2pjX1JlTFpOWkZuOXJMTklkOHpvbmpvSXpRRUJ5RXRzNHdkd1dvSmZGRkdPR1lETnNGZV9ONzBfX3JjcWd5WkxaS3V4MHoxT3VMcjFmMUZUbEdBWEFFS3I4ZlBGdHVPMkdXSjR5WEQ0bWpBOWFHY0xmMVk3S1dJUTZUcUlyVzYxT3NPVEl0NzlhbWxS0gHOAkFVX3lxTE83UXlhQ3Q5blNpYV93TTRESTEzUEE5azJEM1lSWmVlWFpHNU53dFFGNXlqd2hJTm5jSWl5VEtyRHVEa3o3R0hjRjJHS1FvX2JKOEhjM2pqSlo3SXhhMUVSemNSVXRUbHdkOTlYSTAzVmxmUEZMT2VCX1l2aHdVUFJlUWRMeklNYVdONGtWUjNHYWlvdlNUT3p5VUJPeXpRYjhsUkVGZUlNdDJ0MVB6R0lVZHBmYm13b1ZLRXlRbmN5UDlzM3BWLVFpQVB0Z0YzSk5GZzVYaWNXeUJNMVYxelJlZW1SYWpubmliNldORkJnRGhwZ1lWdHU4VTZTcE5ydmUyY2JweEdRNnlZd0RNWkVVUjNmbDdqQXY3Ukk0MHhqdG1qNWFIRl8xdDYzNXo2bW00QWVJVFNObHhwMlJzOWd1MnNfMXVhT194RHgzb0E?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T17:44:33.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "models",
+      "materiality": 3
+    },
+    {
       "id": "7ad3b58905ffb61d",
       "title": "Illinois firm pitches $13B data center around farm near South Bend",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaUc2LTh1ZVZ2d1p6MkU1QXdEeFR1M2xTdGVaOG54UDRkblQyUHladkFmVUxUdGxHTXRoMVFQSk9NUVE1VWZoZE9EWE5iUXNuTnA5QWo1OW9BTXJ4OTFkdXJOQXoySEVscklXT0Z4eUhYN0JVQV9Xa2VmYV9DSEhhb3BSSUNkNzZYWkNjaGQ0T2hHWndHeWpBLUtKU3ZLTnN3TmZpeFpidlNkUngzYnBwMk5TTHA4Ujd2VW1VeHJIcTNoUDUxT3ljRmxvRzY4TWVNWjRNdHk2VQ?oc=5",
@@ -95,6 +223,22 @@
       "publishedAt": "2026-12-23T16:43:29.000Z",
       "seenAt": "2026-12-23T19:16:46.960Z",
       "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "e11d77631c3da7c9",
+      "title": "Amazon Wins a Legal Pause and a Chip Supply Deal While Wall Street Backs Its Cloud Bet",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONXI2N3JaV2hISHQ4SGtjakJ1ZVQwa21JcTJJbUE5SU5peV9HS1pmc2x2VmpPcUVRNUhtTXhCUlIxSFd0R1Y2Z1J0ckxTRGlCY18waGp0ZEV5Y19MckhXQVE4M0s1WDN1bDRQREdvM0FXZ3dFQUkybWtWNWpUNVNGWlBNTmFrRkJrLTJ2bEdHNWJRRnpqdks2dWZ4dWxNZjdxdGQzTjVJSXl1YUdESUdzeF94blhhR3prc3poWFM3dDQtVjNsVUoycHJlbmJIMWhlRXFRTlZNdGx2T05tM292S0Fha0VBUE5yeEQwMFlJVQ?oc=5",
+      "outlet": "AD HOC NEWS",
+      "sources": [
+        {
+          "outlet": "AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONXI2N3JaV2hISHQ4SGtjakJ1ZVQwa21JcTJJbUE5SU5peV9HS1pmc2x2VmpPcUVRNUhtTXhCUlIxSFd0R1Y2Z1J0ckxTRGlCY18waGp0ZEV5Y19MckhXQVE4M0s1WDN1bDRQREdvM0FXZ3dFQUkybWtWNWpUNVNGWlBNTmFrRkJrLTJ2bEdHNWJRRnpqdks2dWZ4dWxNZjdxdGQzTjVJSXl1YUdESUdzeF94blhhR3prc3poWFM3dDQtVjNsVUoycHJlbmJIMWhlRXFRTlZNdGx2T05tM292S0Fha0VBUE5yeEQwMFlJVQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T16:43:14.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "capital",
       "materiality": 2
     },
     {
@@ -148,6 +292,28 @@
       "seenAt": "2026-12-23T19:16:46.960Z",
       "panel": "energy",
       "materiality": 2
+    },
+    {
+      "id": "8544e2fa194c604a",
+      "title": "US data center capacity reaches 73.5 GW amid soaring capex and local pushback",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaUpUVmtvbG90OXZ3NTJiODAwOEd1b1B2S05VNXpjX0lweVpXbmczMVFLaGRDb3kwWGIzMC1SOXRLREdYb2M1d1ZpNUVpQUtrcGl6am1WSnFWOWhlU3FQb3NDLXBSTEV0WW5McTc1dHVXdEZITGZQbU1DVFFrOVlkbFVYRGItNlFnSkZ0VXhSb1hHejNBdHluY091ZmlIdDdnQnY4SEJwTzZPei01NW00aTAydHpNdG5GLXRUbDdMQ09xRFVoTWE5OVE4dHRDaXhkNTRPODZZVlFmaWFzT1NOTnBxSy1RNnZCZjAwdG40YnNKM1FRRGx6MkJB0gH_AUFVX3lxTE9FeHQ5MFFxdTFlYU92WkVTUXR5U29mVGpBQVpvb2RKbjVXTmNTTGlybzFkNHRIbUF2SDJYMXR0TGlEZjdUa1VCUnZFRjBZcm0tZktNQTZJbkpQYWl1dWcwNmgxcV9QYUhicEVxemllR0VXVXd3eDlpcDZyVDNuaGVtRU1qc0RIaUJlajVhTmJBQmp6UERJQXl2dGtwMTJBeTZqNVlHSTFGQ0Y3WmY0eVExT2R4eG56eFdIbktyMjFybnZ1SlhyVW1fQ1pIU1lTd0dLR0RNcFVZV0FPUFd5aEdLeEdpb3FlLXI1QTBhaURtWndRZUs2dmlraTUwMkRWMA?oc=5",
+      "outlet": "ET Datacenters",
+      "sources": [
+        {
+          "outlet": "ET Datacenters",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaUpUVmtvbG90OXZ3NTJiODAwOEd1b1B2S05VNXpjX0lweVpXbmczMVFLaGRDb3kwWGIzMC1SOXRLREdYb2M1d1ZpNUVpQUtrcGl6am1WSnFWOWhlU3FQb3NDLXBSTEV0WW5McTc1dHVXdEZITGZQbU1DVFFrOVlkbFVYRGItNlFnSkZ0VXhSb1hHejNBdHluY091ZmlIdDdnQnY4SEJwTzZPei01NW00aTAydHpNdG5GLXRUbDdMQ09xRFVoTWE5OVE4dHRDaXhkNTRPODZZVlFmaWFzT1NOTnBxSy1RNnZCZjAwdG40YnNKM1FRRGx6MkJB0gH_AUFVX3lxTE9FeHQ5MFFxdTFlYU92WkVTUXR5U29mVGpBQVpvb2RKbjVXTmNTTGlybzFkNHRIbUF2SDJYMXR0TGlEZjdUa1VCUnZFRjBZcm0tZktNQTZJbkpQYWl1dWcwNmgxcV9QYUhicEVxemllR0VXVXd3eDlpcDZyVDNuaGVtRU1qc0RIaUJlajVhTmJBQmp6UERJQXl2dGtwMTJBeTZqNVlHSTFGQ0Y3WmY0eVExT2R4eG56eFdIbktyMjFybnZ1SlhyVW1fQ1pIU1lTd0dLR0RNcFVZV0FPUFd5aEdLeEdpb3FlLXI1QTBhaURtWndRZUs2dmlraTUwMkRWMA?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T15:43:43.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "energy",
+      "materiality": 2,
+      "metric": {
+        "id": "us-data-center-capacity",
+        "name": "US data center capacity",
+        "question": "What is current US data center capacity in gigawatts?",
+        "unit": "GW"
+      }
     },
     {
       "id": "9e2199a253960976",
@@ -278,6 +444,22 @@
       "materiality": 3
     },
     {
+      "id": "32fdb57d861b3960",
+      "title": "Plaud Funding: $73M Series A at a Valuation Above $1B for AI Note-Taking Devices",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vdEw5Z3dfTFg0ajJrbkpYajlHTHVTSnNpNTNaQ2NtMmJBZ1IwbGViU1VuME5DT1hMbjN4dlJHOF9sVGVuU1dSWmg0Y0hFRVB3bHEwNV9R?oc=5",
+      "outlet": "AI Funding Tracker",
+      "sources": [
+        {
+          "outlet": "AI Funding Tracker",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vdEw5Z3dfTFg0ajJrbkpYajlHTHVTSnNpNTNaQ2NtMmJBZ1IwbGViU1VuME5DT1hMbjN4dlJHOF9sVGVuU1dSWmg0Y0hFRVB3bHEwNV9R?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T12:30:00.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
+    {
       "id": "0fae8015814ca2df",
       "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
       "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
@@ -307,6 +489,22 @@
       "publishedAt": "2026-12-23T12:00:01.000Z",
       "seenAt": "2026-12-23T19:16:46.960Z",
       "panel": "users",
+      "materiality": 2
+    },
+    {
+      "id": "cc98220c37ff0b68",
+      "title": "Abu Dhabi's Open Innovation AI eyes stake sale at ~$3B valuation",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTzNNSVNmNzQtVXM5aWg2bFhXMGplVU5BMzdwbWhaczR2QUFfWExUNlVLbTNzeHdtcWluNlJ5MzBmeG1EcmU2eW1QOGh5QU9tQW1DRFNRclVvay00V3ItQU9id1BvUmtkS2V4SmV1VVNqVlMySXM1Sk1kODBJM09Ma09QanNINHRDVjN6LWc0M0FkZzk0MUhXR0ZUa20?oc=5",
+      "outlet": "Dealroom",
+      "sources": [
+        {
+          "outlet": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTzNNSVNmNzQtVXM5aWg2bFhXMGplVU5BMzdwbWhaczR2QUFfWExUNlVLbTNzeHdtcWluNlJ5MzBmeG1EcmU2eW1QOGh5QU9tQW1DRFNRclVvay00V3ItQU9id1BvUmtkS2V4SmV1VVNqVlMySXM1Sk1kODBJM09Ma09QanNINHRDVjN6LWc0M0FkZzk0MUhXR0ZUa20?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T11:19:04.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "valuations",
       "materiality": 2
     },
     {
@@ -356,6 +554,28 @@
       "seenAt": "2026-12-23T11:48:49.828Z",
       "panel": "valuations",
       "materiality": 2
+    },
+    {
+      "id": "d15369820b12d037",
+      "title": "Mathematicians Challenge OpenAI to Show Its Millennium Prize Work",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWmxtMEhpYk9DNTJDZnJ2d1dvbGRxTVU2M3VlU2RtRzJpUG9aajhKTG1nbWhiOEg5RnBwUUdpRDBLbkJHWWZXcjJPVDhrdE04S1FWVEJLUjl4bkxqZ3BiZjFuN1BUaV9kZ0tyN0tTa0plX3FGSXNYbDlNZEhDNmlGd3hPd0NMNGFxREtRQVB6TzJuZG9QaFliRGNPTXJTamRpN0pSQTVJMGpkZWtX?oc=5",
+      "outlet": "Dosya Haber",
+      "sources": [
+        {
+          "outlet": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWmxtMEhpYk9DNTJDZnJ2d1dvbGRxTVU2M3VlU2RtRzJpUG9aajhKTG1nbWhiOEg5RnBwUUdpRDBLbkJHWWZXcjJPVDhrdE04S1FWVEJLUjl4bkxqZ3BiZjFuN1BUaV9kZ0tyN0tTa0plX3FGSXNYbDlNZEhDNmlGd3hPd0NMNGFxREtRQVB6TzJuZG9QaFliRGNPTXJTamRpN0pSQTVJMGpkZWtX?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-23T09:37:41.000Z",
+      "seenAt": "2026-12-24T00:46:44.111Z",
+      "panel": "other",
+      "materiality": 2,
+      "metric": {
+        "id": "famous-open-problems-solved-by-ai",
+        "name": "Famous open problems solved by AI",
+        "question": "How many famous open math problems have AI systems solved?",
+        "unit": "count"
+      }
     },
     {
       "id": "6e8ce55c0a8c6cbd",
@@ -770,214 +990,6 @@
       ],
       "publishedAt": "2026-12-22T15:35:00.000Z",
       "seenAt": "2026-12-23T00:44:27.291Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "225b1938fb539656",
-      "title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
-      "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
-      "outlet": "Datacenter Dynamics",
-      "sources": [
-        {
-          "outlet": "Datacenter Dynamics",
-          "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/"
-        }
-      ],
-      "publishedAt": "2026-12-22T14:44:01.000Z",
-      "seenAt": "2026-12-22T19:37:05.206Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "077e6ff39cf76a88",
-      "title": "Morgan Stanley, Goldman See “$1.5 to $1.6 Trillion” of AI Capex Next Year, Richards Says. Can Meta, Microsoft Fund It?",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXVTLVFLVzNFeFlrY2g0ZnNldFQ5LWE1WnFTbWFvbjY0SmIwREpqbnlGUzJmX1VSZmg1d09rMmkyYnplRGxKZG1LcEFibUJaN2dBTk5QZC1jcERVZDlBcXNDdmNycW1EdWM4MzBTYjcwTVNqakZEWnE4WWpLQzlaQURGRzV0dFQ1aFpEWTItTVBoTUNRQ1I4?oc=5",
-      "outlet": "Yahoo Finance",
-      "sources": [
-        {
-          "outlet": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXVTLVFLVzNFeFlrY2g0ZnNldFQ5LWE1WnFTbWFvbjY0SmIwREpqbnlGUzJmX1VSZmg1d09rMmkyYnplRGxKZG1LcEFibUJaN2dBTk5QZC1jcERVZDlBcXNDdmNycW1EdWM4MzBTYjcwTVNqakZEWnE4WWpLQzlaQURGRzV0dFQ1aFpEWTItTVBoTUNRQ1I4?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T14:22:44.000Z",
-      "seenAt": "2026-12-23T19:16:46.960Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "7b393be6a0a87f45",
-      "title": "Goldman Sees AI Capex Growth “Peak and Then Decelerate” in 2027. That’s a Bigger Problem for Nvidia Than for the Economy",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHVLdWw1R3NBUUVRR015MzVkMVZJMFdKV0JvWFVBZjlXWm1KLTNFS0JKNlJjc1pLWnVkSmxMYkxpbHpYOTJFM3ZsMnFFek9fU1Q4dWViZHo1X3VSWUFlZzI0QkhwWTZyOHlHMDBCSWZxZjlrbkt4emFpWTBEVmFJd21ESVBUU3hWWlN3RTlXai1uaEtqQ3NOV0k0NzlVQUcxS0kxNHdpN1R5djNhaU5mei0xTm5uMUZ1UXBYU1cteGVjSEYyVTFPY09FdEEzLVg0UXF2ZDNDZjZidw?oc=5",
-      "outlet": "TIKR.com",
-      "sources": [
-        {
-          "outlet": "TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHVLdWw1R3NBUUVRR015MzVkMVZJMFdKV0JvWFVBZjlXWm1KLTNFS0JKNlJjc1pLWnVkSmxMYkxpbHpYOTJFM3ZsMnFFek9fU1Q4dWViZHo1X3VSWUFlZzI0QkhwWTZyOHlHMDBCSWZxZjlrbkt4emFpWTBEVmFJd21ESVBUU3hWWlN3RTlXai1uaEtqQ3NOV0k0NzlVQUcxS0kxNHdpN1R5djNhaU5mei0xTm5uMUZ1UXBYU1cteGVjSEYyVTFPY09FdEEzLVg0UXF2ZDNDZjZidw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T14:14:34.000Z",
-      "seenAt": "2026-12-22T19:37:05.206Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "f14e992b15d717a1",
-      "title": "Goldman Sees 5 Tech Giants Selling $440 Billion of Bonds in 2027. That Could Cost Amazon and Alphabet More",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbFJkcVRtVW9kY25kN3VVNGpmSGNIZUFpeU9aQkFqQ2N2aWEydGszdWxjcXExM2pEaGtCMDNQaThVSDc5TXdHQ0ptekNKTTJsdWotMkstTFRacG5tcjJ5ZkoyaEVvQ1BaOHRoTWZVYU14X0VOQzNXZUlWR1VZbk1RNzhac0JEajVIcUhWb28xdFlldWZoSUotc0xNcDQzcklXa19HdzU3UlFGQWhhZ1JEWjFDOFV4RXMxY0lia2FxeHRtaTJ1aDBCOUFR?oc=5",
-      "outlet": "TIKR.com",
-      "sources": [
-        {
-          "outlet": "TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbFJkcVRtVW9kY25kN3VVNGpmSGNIZUFpeU9aQkFqQ2N2aWEydGszdWxjcXExM2pEaGtCMDNQaThVSDc5TXdHQ0ptekNKTTJsdWotMkstTFRacG5tcjJ5ZkoyaEVvQ1BaOHRoTWZVYU14X0VOQzNXZUlWR1VZbk1RNzhac0JEajVIcUhWb28xdFlldWZoSUotc0xNcDQzcklXa19HdzU3UlFGQWhhZ1JEWjFDOFV4RXMxY0lia2FxeHRtaTJ1aDBCOUFR?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T14:00:53.000Z",
-      "seenAt": "2026-12-22T19:37:05.206Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "3cce8bf702aadac1",
-      "title": "Duos Technologies Closes $50 Million Bridge Financing for 20 MW Data Center Campus",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMjhNNnVxU3pscG5WQ0RvRUY0VUlHdG9XWm15RzBwVER4T1NUTzljTDRvN2M2bEhteklUaHltak9BRzFwWkswOXZqRm0yTFpQMzYxN2FTcEg3Um1XRnp0UkdrdklCTkN3dzN2bUFFVDJIc1o3RlNqMFNPajRLekxnbExIRVdWdElNczcySWoxR0N3RUZhV0xIb3lzak1QOVBUbE1iWmdVb1YwNzdTRThkejFZVUx2RHRnYThRUg?oc=5",
-      "outlet": "citybiz",
-      "sources": [
-        {
-          "outlet": "citybiz",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMjhNNnVxU3pscG5WQ0RvRUY0VUlHdG9XWm15RzBwVER4T1NUTzljTDRvN2M2bEhteklUaHltak9BRzFwWkswOXZqRm0yTFpQMzYxN2FTcEg3Um1XRnp0UkdrdklCTkN3dzN2bUFFVDJIc1o3RlNqMFNPajRLekxnbExIRVdWdElNczcySWoxR0N3RUZhV0xIb3lzak1QOVBUbE1iWmdVb1YwNzdTRThkejFZVUx2RHRnYThRUg?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T13:56:02.000Z",
-      "seenAt": "2026-12-22T19:37:05.206Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "112070ea81b7a1cd",
-      "title": "Amazon's and Alphabet’s Anthropic Stakes Are Up 67% Since Its IPO. Here’s What That Means for Their Stocks.",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNM2h0Mk5qSUhhaVBSS3RkREpoenlLaUZRdEJBei1DcldDRC1fc0hiOGZodzlpZGF2bDdfVGZSTWZMZWtKRHZTZ3pIeGN6TUEtbmtXc0xTWWQ5TTRUQ1VzbUdOYTlwRnBaSURKdzkyZzJzNjZ2OEt3MGh2YlF6T1FzVEc3STZLYmlvazVTa3lKVG1vUkFJSkFuNTM4VXVTaGVQZzR1QlpYcUVwdmVkWTJsOTZYRWU4a3VWYjJzZVdqV09iT20tTktacTZOYnRMem5iYVYza0VkcUlUdWVvNXZnMGhmZHhIaFlQQXgzRl9BOHpPdkU1VVhoSGFUVU1JRWFFbW43QWVMVl85YkZxdWxuOU1sZw?oc=5",
-      "outlet": "The Globe and Mail",
-      "sources": [
-        {
-          "outlet": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNM2h0Mk5qSUhhaVBSS3RkREpoenlLaUZRdEJBei1DcldDRC1fc0hiOGZodzlpZGF2bDdfVGZSTWZMZWtKRHZTZ3pIeGN6TUEtbmtXc0xTWWQ5TTRUQ1VzbUdOYTlwRnBaSURKdzkyZzJzNjZ2OEt3MGh2YlF6T1FzVEc3STZLYmlvazVTa3lKVG1vUkFJSkFuNTM4VXVTaGVQZzR1QlpYcUVwdmVkWTJsOTZYRWU4a3VWYjJzZVdqV09iT20tTktacTZOYnRMem5iYVYza0VkcUlUdWVvNXZnMGhmZHhIaFlQQXgzRl9BOHpPdkU1VVhoSGFUVU1JRWFFbW43QWVMVl85YkZxdWxuOU1sZw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T13:06:11.000Z",
-      "seenAt": "2026-12-22T19:37:05.206Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "c89e125956993013",
-      "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQZUZBclhxRUU5S2NGNGQ0ak51dGZjOU5zUjdrQjk3bFBGS3g3UEJMNGNnQUpMWVRRWjdpV20ydnJmcHM3dG40N2wzVWItUjF1aEhBTU1Fd0pzZnNsSmRubWpkUUZuRFdneW1WbHFpU2N6ZVVGaTEzMTNlaUdleVl5R05yMnpWN0R6cEZoc0pGbFdIU0NVenV2UWNDSkVoRnZ5U0YyaWZ2NHdrV2s4M1lUZl95UkZabk1uUHVfTHlrdVVOTm1Db05WMTNmNE0wQTJuaEE4SG9VdFdsNTNJd3ZvOTBmaTBvZ2ljQUMzcFZYV0lPMjFjVS1OS1F4cXlYczZuWE5MVkZXTkhTNDM5M1JpeEI4TlJ6N3ZWUXI3S0MycVp3ZkFoTVpTS3hoaVhSdFVm?oc=5",
-      "outlet": "Tom's Hardware",
-      "sources": [
-        {
-          "outlet": "Tom's Hardware",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQZUZBclhxRUU5S2NGNGQ0ak51dGZjOU5zUjdrQjk3bFBGS3g3UEJMNGNnQUpMWVRRWjdpV20ydnJmcHM3dG40N2wzVWItUjF1aEhBTU1Fd0pzZnNsSmRubWpkUUZuRFdneW1WbHFpU2N6ZVVGaTEzMTNlaUdleVl5R05yMnpWN0R6cEZoc0pGbFdIU0NVenV2UWNDSkVoRnZ5U0YyaWZ2NHdrV2s4M1lUZl95UkZabk1uUHVfTHlrdVVOTm1Db05WMTNmNE0wQTJuaEE4SG9VdFdsNTNJd3ZvOTBmaTBvZ2ljQUMzcFZYV0lPMjFjVS1OS1F4cXlYczZuWE5MVkZXTkhTNDM5M1JpeEI4TlJ6N3ZWUXI3S0MycVp3ZkFoTVpTS3hoaVhSdFVm?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T12:55:42.000Z",
-      "seenAt": "2026-12-22T19:37:05.206Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "cb96dbe95c3e14fc",
-      "title": "German Drone Maker Quantum Systems Extends Series D to $11B Valuation Ahead of Planned IPO",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU2Q5YjRVeEhrc3dZY3VNR0FmMFJDN19ueWZKdFBtNFVOLWdvMVlEZUpCT0FWUEN6NUhlUUR6Qkp2T1owaDR4MktXNWNTMTFFLXRkUU5aWkJCMjg0RFVDdGZ5Qm5jY3RDU1Y3ZjJ5N0l4N2lJWmlKbE5Vd25YV093SmtsdFVzYnpMQU00eHEyZVota3M4Um56bzBIVk5RYmlkVDl1cGQ4UQ?oc=5",
-      "outlet": "AI Weekly",
-      "sources": [
-        {
-          "outlet": "AI Weekly",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU2Q5YjRVeEhrc3dZY3VNR0FmMFJDN19ueWZKdFBtNFVOLWdvMVlEZUpCT0FWUEN6NUhlUUR6Qkp2T1owaDR4MktXNWNTMTFFLXRkUU5aWkJCMjg0RFVDdGZ5Qm5jY3RDU1Y3ZjJ5N0l4N2lJWmlKbE5Vd25YV093SmtsdFVzYnpMQU00eHEyZVota3M4Um56bzBIVk5RYmlkVDl1cGQ4UQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T12:26:21.000Z",
-      "seenAt": "2026-12-22T19:37:05.206Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "775e34264f03d0f4",
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
-      "outlet": "The Hacker News",
-      "sources": [
-        {
-          "outlet": "The Hacker News",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T12:01:00.000Z",
-      "seenAt": "2026-12-22T19:37:05.206Z",
-      "panel": "models",
-      "materiality": 3
-    },
-    {
-      "id": "65f004fca3f338ce",
-      "title": "Anthropic Stock Can’t Hold Its $2 Trillion Valuation—and That Makes Total Sense",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5",
-      "outlet": "Barron's",
-      "sources": [
-        {
-          "outlet": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T11:39:00.000Z",
-      "seenAt": "2026-12-22T12:03:33.029Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "6343c7bf221a51ef",
-      "title": "Goldman Sees AI Capex Growth “Peak and Then Decelerate” in 2027. That’s a Bigger Problem for Nvidia Than for the Economy",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcHEtd20xejRRcnNTNl9WcWM1ODlSb2RNeEVoU2xUeWVJU0FodUhVQkJDVDRJaU5CaDBwakh1SDNwdTZqTllsTEhzTnd3My02S2t5RC1qeENsTjFOMDBkTVVOT3ZDRndSTHBjMVBJQUo5SHZZRkc3Z1RrTjd5bjBYUXVIRnpSRm9CVGNNNGdRUG1hd1F4QW9USGhMT1ZhM19fdXlUOGFLTzM1VW5Dc3d3SVpKSlpFcU1DMUMzRW05cmRyQzMySWF5QXFYMFlkR0RDQXlsRVZzc2g1bEdXNXVtX1pKVkczMk14dW1lNHlYRi00M0dPQkppZExzdi1PU3ZwVE5MSzh6UC1MdjgzUnZ1aA?oc=5",
-      "outlet": "TIKR.com",
-      "sources": [
-        {
-          "outlet": "TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcHEtd20xejRRcnNTNl9WcWM1ODlSb2RNeEVoU2xUeWVJU0FodUhVQkJDVDRJaU5CaDBwakh1SDNwdTZqTllsTEhzTnd3My02S2t5RC1qeENsTjFOMDBkTVVOT3ZDRndSTHBjMVBJQUo5SHZZRkc3Z1RrTjd5bjBYUXVIRnpSRm9CVGNNNGdRUG1hd1F4QW9USGhMT1ZhM19fdXlUOGFLTzM1VW5Dc3d3SVpKSlpFcU1DMUMzRW05cmRyQzMySWF5QXFYMFlkR0RDQXlsRVZzc2g1bEdXNXVtX1pKVkczMk14dW1lNHlYRi00M0dPQkppZExzdi1PU3ZwVE5MSzh6UC1MdjgzUnZ1aA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T11:35:28.000Z",
-      "seenAt": "2026-12-22T12:03:33.029Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "bb0a46cd4ccd985a",
-      "title": "Databricks Raises $4B at a $236B Valuation as It Open-Sources Unity Ontology for AI Agents",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1VPTGxfYWFzVjIwVkl0WFV1R09MdW1YeTkyYmtCWktRS1RPUHhycnQzdWVUNC14amdRMnFWTk5pamkzSTR3RU5udlM2dHcyOHlBajJBTlJTMHkycTFxVVluaUxMZTUzRkRZODRHQmlma1E5Sm5kYXVNVXRoMTdwWGFBaThJUlpwdnhscjBxLUZUYzIyVkg4eHAzYU96NHdhc2tnd0t4dWZtSUFtbDRzajNfMEIxTC1vNEpiUWhBM180d3Vv?oc=5",
-      "outlet": "AI Insider",
-      "sources": [
-        {
-          "outlet": "AI Insider",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1VPTGxfYWFzVjIwVkl0WFV1R09MdW1YeTkyYmtCWktRS1RPUHhycnQzdWVUNC14amdRMnFWTk5pamkzSTR3RU5udlM2dHcyOHlBajJBTlJTMHkycTFxVVluaUxMZTUzRkRZODRHQmlma1E5Sm5kYXVNVXRoMTdwWGFBaThJUlpwdnhscjBxLUZUYzIyVkg4eHAzYU96NHdhc2tnd0t4dWZtSUFtbDRzajNfMEIxTC1vNEpiUWhBM180d3Vv?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T10:27:24.000Z",
-      "seenAt": "2026-12-22T19:37:05.206Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "ae6e94fbade7c19b",
-      "title": "Alphabet's AI Safety Exit, a $1 Billion FTC Deal and the Cloud Bill Behind Gemini Helium",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTWk3d1p1LS1SWndLT0tBbi1nXzdKQUJfbWQwVmN0QVRMRUJ0RE1WUUs4ck1TMjVhTXlXYklDc0NIcEhIenVtM2JBSE1Hc2N5OGZ6Q1RqbGxpV2ptSFY5QlVMaTc0bG4yZGZObDZZLVd5UWVhZ0MzOFJBdnR6UFZraUV2RlQtdlZjcXlfWHQ4Q2hGTzFiZ1hVcmhUYnJQNzlCMW5BWUw5Q3pEbno3RTVjVzdNcWo2Q1JyNVBGUVdkLVAzbTBXTklFZFFvQ0hrblMzVlVndVZnMmU1c0JhLXNGZngxT1J3T0gycEdlWTZ0MA?oc=5",
-      "outlet": "AD HOC NEWS",
-      "sources": [
-        {
-          "outlet": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTWk3d1p1LS1SWndLT0tBbi1nXzdKQUJfbWQwVmN0QVRMRUJ0RE1WUUs4ck1TMjVhTXlXYklDc0NIcEhIenVtM2JBSE1Hc2N5OGZ6Q1RqbGxpV2ptSFY5QlVMaTc0bG4yZGZObDZZLVd5UWVhZ0MzOFJBdnR6UFZraUV2RlQtdlZjcXlfWHQ4Q2hGTzFiZ1hVcmhUYnJQNzlCMW5BWUw5Q3pEbno3RTVjVzdNcWo2Q1JyNVBGUVdkLVAzbTBXTklFZFFvQ0hrblMzVlVndVZnMmU1c0JhLXNGZngxT1J3T0gycEdlWTZ0MA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T10:12:50.000Z",
-      "seenAt": "2026-12-22T12:03:33.029Z",
       "panel": "capital",
       "materiality": 2
     }
