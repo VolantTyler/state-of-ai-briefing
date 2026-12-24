@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-24T11:55:35.003Z",
+  "updatedAt": "2026-12-24T19:14:00.482Z",
   "events": [
+    {
+      "id": "f67d5aadad9b5d29",
+      "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5",
+      "outlet": "24/7 Wall St.",
+      "sources": [
+        {
+          "outlet": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T17:43:00.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "ff0cd8522e2876ea",
+      "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmEyQ0dSRmRIaXYybk1TMjZoTDAyMXh5SzJmV0l1dXFicWpDVkNhUVRXaDFhZ0tlWEttTnJOME94cVllOWI1MElIU2w1SHNOZWNTM2RndmkwcjZsdC0xSjd1OEdTa2UydFdjU29DTFVVX25zY3QtUGZ2U0lHamlpdDE0RlJtMHZPMHNraTBqZWRDbzRaSDJVX1VMa2xZWFotS0t3Mm9PT3ZMNU9KczJlc3AzY3hyY09wM19yLVNJSHB5UQ?oc=5",
+      "outlet": "The Motley Fool",
+      "sources": [
+        {
+          "outlet": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmEyQ0dSRmRIaXYybk1TMjZoTDAyMXh5SzJmV0l1dXFicWpDVkNhUVRXaDFhZ0tlWEttTnJOME94cVllOWI1MElIU2w1SHNOZWNTM2RndmkwcjZsdC0xSjd1OEdTa2UydFdjU29DTFVVX25zY3QtUGZ2U0lHamlpdDE0RlJtMHZPMHNraTBqZWRDbzRaSDJVX1VMa2xZWFotS0t3Mm9PT3ZMNU9KczJlc3AzY3hyY09wM19yLVNJSHB5UQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T17:36:02.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "markets",
+      "materiality": 2
+    },
+    {
+      "id": "29cc8ea73d07da44",
+      "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+      "outlet": "Stocktwits",
+      "sources": [
+        {
+          "outlet": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T16:24:00.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "models",
+      "materiality": 2
+    },
+    {
+      "id": "0a1e540789cc8dc7",
+      "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5",
+      "outlet": "Yahoo Finance",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T16:13:24.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "markets",
+      "materiality": 2
+    },
+    {
+      "id": "89900c417e74009a",
+      "title": "Data Center Power Cuts to Spare Homes Unapproved as PJM Grid Auction Falls 16 GW Short",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRFRWZmdRLVd5NEo4LW9ZZmRFQ3hWMGdfLXNSSGE3WjNjWjFlLTl1c25KYlJIRkZteVlFVm8xNzk1TjJiQ3k1d2tFQVliUUJzZ25CdzBDUjU0UThLYUNJbHJhQnVZMnF1dWI0N3FldWpBU0xjbTB6eWhxWWpfVnNwTVJnQ0NkRzB1TWpFNUthY0pZNlNScnFpUmZBdXI2MVZEOTBGQ2NOWjNtekdBeEdXYi1FY1NqM25Kc3lxVXlRYmdWUlp5N3J3RGdHMzdZbUgx?oc=5",
+      "outlet": "Tech Times",
+      "sources": [
+        {
+          "outlet": "Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRFRWZmdRLVd5NEo4LW9ZZmRFQ3hWMGdfLXNSSGE3WjNjWjFlLTl1c25KYlJIRkZteVlFVm8xNzk1TjJiQ3k1d2tFQVliUUJzZ25CdzBDUjU0UThLYUNJbHJhQnVZMnF1dWI0N3FldWpBU0xjbTB6eWhxWWpfVnNwTVJnQ0NkRzB1TWpFNUthY0pZNlNScnFpUmZBdXI2MVZEOTBGQ2NOWjNtekdBeEdXYi1FY1NqM25Kc3lxVXlRYmdWUlp5N3J3RGdHMzdZbUgx?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T16:05:27.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "a9445e98e4d59179",
+      "title": "How Anthropic and Rivals Are Building a Quasi Safety Regulator With the White House",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmtSRFFueXgwejY1UGNYNEFQUjdkUWFrd1kwLWU5bVdSdzJUVHMwY3RCazA0aHVjVnZXd3BndjFIWTktRVN2SjhWQmhvLUM2SzJ5Z0tVU1J3VkZXOGdsUjcxOVBjUDF5WG1qTTFoa0FGaFRUa1h5eHhLTXdHbldSajRXMV9uMy1jM2d6NWQtRzhUQ3hEUUdyT1J3cnRYU2JKemc?oc=5",
+      "outlet": "The Information",
+      "sources": [
+        {
+          "outlet": "The Information",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmtSRFFueXgwejY1UGNYNEFQUjdkUWFrd1kwLWU5bVdSdzJUVHMwY3RCazA0aHVjVnZXd3BndjFIWTktRVN2SjhWQmhvLUM2SzJ5Z0tVU1J3VkZXOGdsUjcxOVBjUDF5WG1qTTFoa0FGaFRUa1h5eHhLTXdHbldSajRXMV9uMy1jM2d6NWQtRzhUQ3hEUUdyT1J3cnRYU2JKemc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T14:00:00.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "other",
+      "materiality": 2
+    },
     {
       "id": "428aa71a978c1fe7",
       "title": "Cerebras IPO investors sue over wafer lifespan and depreciation claims",
@@ -15,6 +111,38 @@
       "publishedAt": "2026-12-24T11:34:21.000Z",
       "seenAt": "2026-12-24T11:55:35.003Z",
       "panel": "markets",
+      "materiality": 2
+    },
+    {
+      "id": "5be38fdf3a57f7ef",
+      "title": "Anthropic warns AI may pose ‘existential risks to humanity’ in IPO filing",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFhwaS1VQ2Y0YThDQ3d0SVRoczZ4S3Q1SF80ZV82UHFaUmpZVGhrd0ltc3RCRTNBOVdLaVZab3ZrM3hUcjRHQ0pPcm5SbUFuVW1ralhibklJdmE3T2UwbkZDbENaeUFHeThHcTZFaEJJRDl5c25vYXpaanM4Q2dGcUR2TmlQeHM3dnZpdnhNWnlhNFJVNjNHTnpKTUEyZw?oc=5",
+      "outlet": "DD News",
+      "sources": [
+        {
+          "outlet": "DD News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFhwaS1VQ2Y0YThDQ3d0SVRoczZ4S3Q1SF80ZV82UHFaUmpZVGhrd0ltc3RCRTNBOVdLaVZab3ZrM3hUcjRHQ0pPcm5SbUFuVW1ralhibklJdmE3T2UwbkZDbENaeUFHeThHcTZFaEJJRDl5c25vYXpaanM4Q2dGcUR2TmlQeHM3dnZpdnhNWnlhNFJVNjNHTnpKTUEyZw?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T10:59:42.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "bf10d7c4e8421825",
+      "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+      "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+      "outlet": "Datacenter Dynamics",
+      "sources": [
+        {
+          "outlet": "Datacenter Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/"
+        }
+      ],
+      "publishedAt": "2026-12-24T10:57:00.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "capital",
       "materiality": 2
     },
     {
@@ -64,6 +192,38 @@
       "seenAt": "2026-12-24T11:55:35.003Z",
       "panel": "models",
       "materiality": 3
+    },
+    {
+      "id": "5788ea7fd76c25c1",
+      "title": "POWERING UP: Vistra, Diamondback Form JV to Build $2.3 Billion Texas Power Project for AI Data Center",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTBBRGdCMmJKdmE4VlgzX0RRR2ljM1o3VWtvbXhlNjV3UC14U09pMFNjaFhKSEIwZzcxcUN1MU5iYkJzbVZxaEMzRlhZb3VVbjAyLW1SZGYyVDIyaVNKcy11VGVTUGZmZV9aY2pGOWZ1eFczaVNqekNEUnBLb0ttZUpiVDJpZ3EzTHhtT29QX0R3WE1vaHl4dWdMMkZFTWViWUt4eXhfcnpMeWtEdzIzNEI4b1REYlZC?oc=5",
+      "outlet": "EnergyNow.com",
+      "sources": [
+        {
+          "outlet": "EnergyNow.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTBBRGdCMmJKdmE4VlgzX0RRR2ljM1o3VWtvbXhlNjV3UC14U09pMFNjaFhKSEIwZzcxcUN1MU5iYkJzbVZxaEMzRlhZb3VVbjAyLW1SZGYyVDIyaVNKcy11VGVTUGZmZV9aY2pGOWZ1eFczaVNqekNEUnBLb0ttZUpiVDJpZ3EzTHhtT29QX0R3WE1vaHl4dWdMMkZFTWViWUt4eXhfcnpMeWtEdzIzNEI4b1REYlZC?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T07:37:12.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "8f3e0cadd5cd4fc4",
+      "title": "PJM Auction Falls 16.3 GW Short of Needed Power as Data Center Demand Grows",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYlFNbmNlaThua3piSEVUbjdYbTNZdlV4N0RVU2ZBTU9fdW10cmdnMTFCcVk5cExhM2FZekN1dUVabXl0N1JHNVh2ZnU0UGw2R0NTWkN0c0Y5R042WE9nSk1GNHVHd3NpVXB2OE5YXzBMRmQzVW53bGNtV0hZNDJKUmRWajh6VjFUVmZQRE5MVnpoTFJZOW8wUG9OS3ZJZTZiTE95MkRDRnZoQ1NVZUE5TUlmTmJKMVJ2M0dvTjd6SnVLczZZblE?oc=5",
+      "outlet": "Data Center Knowledge",
+      "sources": [
+        {
+          "outlet": "Data Center Knowledge",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYlFNbmNlaThua3piSEVUbjdYbTNZdlV4N0RVU2ZBTU9fdW10cmdnMTFCcVk5cExhM2FZekN1dUVabXl0N1JHNVh2ZnU0UGw2R0NTWkN0c0Y5R042WE9nSk1GNHVHd3NpVXB2OE5YXzBMRmQzVW53bGNtV0hZNDJKUmRWajh6VjFUVmZQRE5MVnpoTFJZOW8wUG9OS3ZJZTZiTE95MkRDRnZoQ1NVZUE5TUlmTmJKMVJ2M0dvTjd6SnVLczZZblE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T06:56:00.000Z",
+      "seenAt": "2026-12-24T19:14:00.482Z",
+      "panel": "energy",
+      "materiality": 2
     },
     {
       "id": "b87086004fdc1ea2",
@@ -818,172 +978,6 @@
       ],
       "publishedAt": "2026-12-23T02:23:26.000Z",
       "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "93dab2bfc056f7dc",
-      "title": "AI agent commerce startup TermiX raises early VC at $50M valuation",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHFuSmc5d1h4LUI3OWtBZWZUS1kwVjlsczZySTlDVXlSZ3lQZmtIV1hMNXBoTEozMzNRNk9zSGQwbUhaMHQzRUxNU1YwSGVrNzdoUlNpcTZINzV2TzNIUzIyUHViaEFxMUVOUHNlWEFxd3pYZi14WVYzUGxKZi0wUlNrei1NdFd0eVdsVjQwNDJ1bWRvUVBHTURBTVBJSjl1?oc=5",
-      "outlet": "Dealroom",
-      "sources": [
-        {
-          "outlet": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHFuSmc5d1h4LUI3OWtBZWZUS1kwVjlsczZySTlDVXlSZ3lQZmtIV1hMNXBoTEozMzNRNk9zSGQwbUhaMHQzRUxNU1YwSGVrNzdoUlNpcTZINzV2TzNIUzIyUHViaEFxMUVOUHNlWEFxd3pYZi14WVYzUGxKZi0wUlNrei1NdFd0eVdsVjQwNDJ1bWRvUVBHTURBTVBJSjl1?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T01:42:22.000Z",
-      "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "f4d7bce25a9085cf",
-      "title": "AMSYS Acquires a Data Center; Secures Power, Land, and a Hardened Campus to Build AI Capacity North of Houston",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaHVfNDBkSWNZdWZoY0FyRGdYM25tb1dJdlg4RFg2ZV9Cbm1WTC1OQzNGYmtlZzhzZEo5aWpnTXlrTWp5UExWOWtZRHc1WjVxVURVY0VmdVlFeGh6bjV2RG1ZQmdYUFVYNmpqS05jeTNSLUVhaUZhdGMxcTQ4R3dkMkx1QjB2a1oxUk5zTXhkdjVEUWhKZ3d0TFF2REI3UUk1YU5sNncwcHVSamxYbE5yYjlEbFI3ZVJHSllRWGZKR1hkNHpkVGN0UC1LRTd2OVdJdmlMZkNvbktvNUZSbUp0YTdYeG5rMjdqbVlOR1lhcko1ektEclE?oc=5",
-      "outlet": "Tallahassee Democrat",
-      "sources": [
-        {
-          "outlet": "Tallahassee Democrat",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaHVfNDBkSWNZdWZoY0FyRGdYM25tb1dJdlg4RFg2ZV9Cbm1WTC1OQzNGYmtlZzhzZEo5aWpnTXlrTWp5UExWOWtZRHc1WjVxVURVY0VmdVlFeGh6bjV2RG1ZQmdYUFVYNmpqS05jeTNSLUVhaUZhdGMxcTQ4R3dkMkx1QjB2a1oxUk5zTXhkdjVEUWhKZ3d0TFF2REI3UUk1YU5sNncwcHVSamxYbE5yYjlEbFI3ZVJHSllRWGZKR1hkNHpkVGN0UC1LRTd2OVdJdmlMZkNvbktvNUZSbUp0YTdYeG5rMjdqbVlOR1lhcko1ektEclE?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T00:24:05.000Z",
-      "seenAt": "2026-12-23T00:44:27.291Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "45b805e0318bd7ba",
-      "title": "AMSYS Acquires a Data Center; Secures Power, Land, and a Hardened Campus to Build AI Capacity North of Houston",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaHJnWS1ncmRGM0Etc0x1VWJkS3NqdHdObzFFUTJOajc4VnZkajk4VUJPV1B6WnpJcUh4MWxXSlpnbGtNckF3c3BOWC1VaUEtQVhNUGZRLVQ0NDRCTXlJcGgxZzZfYzJ5b1ZuSldZX29fX2p6eFpWR2FBRkpCcmVyRzBxVC1LMzNXQ3JRdnBjRW5kYWJjWEVLUWJab2lwN0tZazR6WUw4bXloSmlhQ2pmcUdyenZ2VVFsS2kxM1hMNFNfQWNjU0piVUNWUXJYNXFKSjB2ZlNsTTZjM0JxZm1ZSGdxRk93cmpCRDcybklJdFFMTXBjbFV0TDh5UQ?oc=5",
-      "outlet": "The Courier-Journal",
-      "sources": [
-        {
-          "outlet": "The Courier-Journal",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaHJnWS1ncmRGM0Etc0x1VWJkS3NqdHdObzFFUTJOajc4VnZkajk4VUJPV1B6WnpJcUh4MWxXSlpnbGtNckF3c3BOWC1VaUEtQVhNUGZRLVQ0NDRCTXlJcGgxZzZfYzJ5b1ZuSldZX29fX2p6eFpWR2FBRkpCcmVyRzBxVC1LMzNXQ3JRdnBjRW5kYWJjWEVLUWJab2lwN0tZazR6WUw4bXloSmlhQ2pmcUdyenZ2VVFsS2kxM1hMNFNfQWNjU0piVUNWUXJYNXFKSjB2ZlNsTTZjM0JxZm1ZSGdxRk93cmpCRDcybklJdFFMTXBjbFV0TDh5UQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T00:17:05.000Z",
-      "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "12ffb256354614cf",
-      "title": "Anthropic (ANT) Put Its IPO Staff Stock Cost at $14.7B",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLWYxUC1NUURJRU5ZRXVaSXlXYXZoQjJETlZ6NXZ0MS1mdGttdkgwWS1EeXZ2bWJOLXZFdGhwVjY1bXdDbHFscmpfczJBSm8yZVV5TDlTWklxTU11S0V2T3M5U3ZRS2d0VVlwdHo1djVDLWFsS0x2MlJCdzdPTmZCNGRkZWs4UQ?oc=5",
-      "outlet": "FourWeekMBA",
-      "sources": [
-        {
-          "outlet": "FourWeekMBA",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLWYxUC1NUURJRU5ZRXVaSXlXYXZoQjJETlZ6NXZ0MS1mdGttdkgwWS1EeXZ2bWJOLXZFdGhwVjY1bXdDbHFscmpfczJBSm8yZVV5TDlTWklxTU11S0V2T3M5U3ZRS2d0VVlwdHo1djVDLWFsS0x2MlJCdzdPTmZCNGRkZWs4UQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T00:02:04.000Z",
-      "seenAt": "2026-12-23T00:44:27.291Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "7d4c7de97f3d77b0",
-      "title": "Irregular Gets $200M at $1.5B Valuation to Control AI Agents",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnpVQkdnR3pROXpyX1NOYTFGbzRTQnRacG9ERjJVUHA1VzZHTmt5dGplVEZBQW1VQ0dwLUtkcFdUc0NSUUcxUWZ3aEctbjJ1M213RTQxS09mTzk3RnZOZXZwNHd3MklCRHh1U084Uy0tODk3NHBTQUx4ZVBhUExWTFhBSFNJU2RSUS1BZFVIS0UwekZ5a0xaOHAzWV9zaTA?oc=5",
-      "outlet": "BankInfoSecurity",
-      "sources": [
-        {
-          "outlet": "BankInfoSecurity",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnpVQkdnR3pROXpyX1NOYTFGbzRTQnRacG9ERjJVUHA1VzZHTmt5dGplVEZBQW1VQ0dwLUtkcFdUc0NSUUcxUWZ3aEctbjJ1M213RTQxS09mTzk3RnZOZXZwNHd3MklCRHh1U084Uy0tODk3NHBTQUx4ZVBhUExWTFhBSFNJU2RSUS1BZFVIS0UwekZ5a0xaOHAzWV9zaTA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T22:19:59.000Z",
-      "seenAt": "2026-12-23T00:44:27.291Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "e7631a070a85db14",
-      "title": "Irregular Gets $200M at $1.5B Valuation to Control AI Agents",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzA2NXQ5bjM4eGpHeTZwUmVCaHBxLXZDR3lNZDNwMi00ZXM5ZGdlMjJLVnNkTzdpQUJZMllFWGktOW5sMml1T1BuM2RlWEhVMDVtbERsU1gtU0M2dUxTRG9SRm14bkdkOVlBdDI1OUFIamJtQkRFdnBHQklrZE83c0lsYmpLWF8zRGlhVWNCZy1VeWt1aG1HLW1JYWhGZw?oc=5",
-      "outlet": "GovInfoSecurity",
-      "sources": [
-        {
-          "outlet": "GovInfoSecurity",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzA2NXQ5bjM4eGpHeTZwUmVCaHBxLXZDR3lNZDNwMi00ZXM5ZGdlMjJLVnNkTzdpQUJZMllFWGktOW5sMml1T1BuM2RlWEhVMDVtbERsU1gtU0M2dUxTRG9SRm14bkdkOVlBdDI1OUFIamJtQkRFdnBHQklrZE83c0lsYmpLWF8zRGlhVWNCZy1VeWt1aG1HLW1JYWhGZw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T22:14:15.000Z",
-      "seenAt": "2026-12-23T19:16:46.960Z",
-      "panel": "valuations",
-      "materiality": 3
-    },
-    {
-      "id": "290d2902146b0da3",
-      "title": "Anthropic Stock Falls 11% in Two Days, Worst Since the IPO",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQnhHMG5TVHN3TV92NjJyX0Q2ckFYV2lhNk5nSURvZml2ZEtQWE91MVJiT2ZhZjVMT05jVVRmbFNyX2YwSlh2UE9OWGp5Ni1iNmJtNEs4SzEtRHh5RlA3RWNjR3RleUhvUG80ejU2MHREOWZSdmQ5aHVLTVJzMUdzWGM2eVpmek9VZ2VFc2hWOA?oc=5",
-      "outlet": "FourWeekMBA",
-      "sources": [
-        {
-          "outlet": "FourWeekMBA",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQnhHMG5TVHN3TV92NjJyX0Q2ckFYV2lhNk5nSURvZml2ZEtQWE91MVJiT2ZhZjVMT05jVVRmbFNyX2YwSlh2UE9OWGp5Ni1iNmJtNEs4SzEtRHh5RlA3RWNjR3RleUhvUG80ejU2MHREOWZSdmQ5aHVLTVJzMUdzWGM2eVpmek9VZ2VFc2hWOA?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T21:55:37.000Z",
-      "seenAt": "2026-12-23T00:44:27.291Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "ff07c1c70dbd0de2",
-      "title": "AI claims another Millennium Prize Problem — the third this year",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMi1YRHJfZzMtbnlvMWU5alRldDdmV0gzdHdrVExLX0RoTnNtcXdRY1RfMkd6M1VhWU9LdVptVms1WUVzb2lRalN3SnFDTWRJa25jNUI1a0luUlBsT1QtamUzWXVGelBJS1hYZEx5WmNTR253eTVWcWJuc0ZJQVF6Z3B2NmVzZzBOcFEtcXU1LTQ5S3JkWG5HRHFkMi1rQmpFdzZiZmhhSmVyTndV?oc=5",
-      "outlet": "New Scientist",
-      "sources": [
-        {
-          "outlet": "New Scientist",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMi1YRHJfZzMtbnlvMWU5alRldDdmV0gzdHdrVExLX0RoTnNtcXdRY1RfMkd6M1VhWU9LdVptVms1WUVzb2lRalN3SnFDTWRJa25jNUI1a0luUlBsT1QtamUzWXVGelBJS1hYZEx5WmNTR253eTVWcWJuc0ZJQVF6Z3B2NmVzZzBOcFEtcXU1LTQ5S3JkWG5HRHFkMi1rQmpFdzZiZmhhSmVyTndV?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T21:46:02.000Z",
-      "seenAt": "2026-12-23T00:44:27.291Z",
-      "panel": "other",
-      "materiality": 3,
-      "metric": {
-        "id": "ai-millennium-prize-claims",
-        "name": "AI Millennium Prize claims",
-        "question": "How many Millennium Prize Problems have AI systems claimed to solve?",
-        "unit": "count"
-      }
-    },
-    {
-      "id": "a7dd868117cc7369",
-      "title": "Giga Energy raises $465M, advances Project Clay for first AI lease",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWU4a0dTTlB6R1gxeEk5d0ktVmUwNDB4Znp4WlVvVWl5Q3VXMkYyNXNqeEYyYnFWSjZHSzVfaV9SczgzZXMwclpQVnZWdEROS0I5cDVfekxqZmpxN2VDU0JjaW9FamlibTJLamhPWWdlbDVZZjF6R2lqZDEtYWlVRTlWOHFRMV85amp2V1dnZTBNdnpPeHEyQjZWTmg?oc=5",
-      "outlet": "Blockspace Media",
-      "sources": [
-        {
-          "outlet": "Blockspace Media",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWU4a0dTTlB6R1gxeEk5d0ktVmUwNDB4Znp4WlVvVWl5Q3VXMkYyNXNqeEYyYnFWSjZHSzVfaV9SczgzZXMwclpQVnZWdEROS0I5cDVfekxqZmpxN2VDU0JjaW9FamlibTJLamhPWWdlbDVZZjF6R2lqZDEtYWlVRTlWOHFRMV85amp2V1dnZTBNdnpPeHEyQjZWTmg?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T21:15:33.000Z",
-      "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "d021fa8429c9ed78",
-      "title": "Giga Energy raises $465M, advances Project Clay for first AI lease",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVE1Vi0yWTY1Rmc3aEVreklXR1E0dUswMldiOE5EVW9vSHVEYm9xdkdRcG5Pd3NqMzYtenowNVBQYUF3UUVpbUduYVl6Uk9GSi12ZXpVVWhKWngyLWJCNTB4eEpQVEkydGxVOTZnRG1UNG11eXpnWkFsY2FtYlF3ODBEeF9jQQ?oc=5",
-      "outlet": "Yahoo Finance",
-      "sources": [
-        {
-          "outlet": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVE1Vi0yWTY1Rmc3aEVreklXR1E0dUswMldiOE5EVW9vSHVEYm9xdkdRcG5Pd3NqMzYtenowNVBQYUF3UUVpbUduYVl6Uk9GSi12ZXpVVWhKWngyLWJCNTB4eEpQVEkydGxVOTZnRG1UNG11eXpnWkFsY2FtYlF3ODBEeF9jQQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-22T21:15:33.000Z",
-      "seenAt": "2026-12-24T11:55:35.003Z",
       "panel": "energy",
       "materiality": 2
     }
