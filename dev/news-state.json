@@ -1,125 +1,124 @@
 {
  "lastScan": {
-  "at": "2026-12-23T19:16:46.960Z",
-  "fetched": 339,
-  "considered": 36,
-  "triaged": 36,
-  "added": 22,
-  "estimatedUsd": 0.001781,
+  "at": "2026-12-24T00:46:44.111Z",
+  "fetched": 344,
+  "considered": 23,
+  "triaged": 23,
+  "added": 13,
+  "estimatedUsd": 0.001299,
   "model": "claude-haiku-5-5",
   "error": null,
-  "escalated": [
-   "energy",
-   "capital"
-  ],
+  "escalated": [],
   "escalationSkipped": [
    {
-    "id": "e7631a070a85db14",
-    "reason": "valuations refreshed under 12h ago"
+    "id": "32fdb57d861b3960",
+    "reason": "daily limit 3"
+   },
+   {
+    "id": "021e7c27922e93ef",
+    "reason": "daily limit 3"
    }
   ],
   "escalationError": null,
-  "proposals": [],
+  "proposals": [
+   {
+    "id": "us-data-center-capacity",
+    "issue": 53
+   },
+   {
+    "id": "famous-open-problems-solved-by-ai",
+    "issue": 54
+   }
+  ],
   "proposalError": null,
   "sources": [
    {
     "id": "openai",
     "ok": true,
     "count": 40,
-    "ms": 155
+    "ms": 110
    },
    {
     "id": "techcrunch-ai",
     "ok": true,
     "count": 20,
-    "ms": 124
+    "ms": 371
    },
    {
     "id": "dcd",
     "ok": true,
     "count": 20,
-    "ms": 156
+    "ms": 114
    },
    {
     "id": "dcf",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 266
+    "ms": 313
    },
    {
     "id": "register-dc",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 405
+    "ms": 521
    },
    {
     "id": "nvidia",
     "ok": true,
     "count": 20,
-    "ms": 327
+    "ms": 249
    },
    {
     "id": "gn-labs",
     "ok": true,
     "count": 40,
-    "ms": 655
+    "ms": 659
    },
    {
     "id": "gn-ipo",
     "ok": true,
     "count": 40,
-    "ms": 617
+    "ms": 635
    },
    {
     "id": "gn-dc",
     "ok": true,
     "count": 40,
-    "ms": 570
+    "ms": 624
    },
    {
     "id": "gn-capex",
     "ok": true,
-    "count": 36,
-    "ms": 457
+    "count": 38,
+    "ms": 508
    },
    {
     "id": "gn-milestones",
     "ok": true,
     "count": 34,
-    "ms": 450
+    "ms": 472
    },
    {
     "id": "hn",
     "ok": true,
     "count": 40,
-    "ms": 731
+    "ms": 480
    },
    {
     "id": "gdelt",
     "ok": false,
     "error": "HTTP 429",
-    "ms": 11898
+    "ms": 12242
    },
    {
     "id": "edgar",
     "ok": true,
-    "count": 9,
-    "ms": 1037
+    "count": 12,
+    "ms": 867
    }
   ]
  },
  "escalations": [
-  {
-   "at": "2026-12-16T23:14:29.873Z",
-   "job": "valuations",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMjA0TFg3WlhYRDRuMEQ3cjdfNmt2aTdVUGJ0NDlBS0E1OWxpM1BRSjlFcl9KcVVfXzJJSzB5MTN0dFdiWUk3akZzTmEya3Bad0ZiaTVQVDdjMDkyNlpqdU9iZGRtN2ZBcHdOOTdLczJkYXZZbjZXQU9VOG5yRkR6eGJpcUpEcjRsczJxZDViUGZJNmVfWGZB?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1QtUkIxVEV5cmlnYUF5RWdzS1B1SHBuQ3Q4LWNHeHpGWnMtcG9jSVY3a0l0OUJ0UXhuSDNiaFBxNTBZcWNha3VXSEdPRk9tT2EyeXlfV3UwTUpBZUx2TmtMSE43V1RWRlc4MkpmUGNjTlRCMFVmMXJaYlZlei1fM2lNQjlEN29FRFdVS2tndEVxX1JZODRId3ItU2lzOGV0NGI4Nkd3WHF0R2s?oc=5",
-    "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcE9QVTFYZUJUUE9mZE9DREpTQVUzM2lPQVRLTWFFYndMQnRFWU5kbFZCVTUxb0RVNVdoZ0dHTjlqZVA0anlrZ3dudHZVQnBwZWlMSGhQZkZtNVd5NUJqVFhBempadzlpMUMyc1luM0ZQa29BZkZJQlBZelN3eWx3aHJPMjNBd19lU2NtS0x3?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH?oc=5"
-   ]
-  },
   {
    "at": "2026-12-17T06:34:08.643Z",
    "job": "energy",
@@ -270,7 +269,9 @@
   "ai-touched-millennium-prize-problems": "2026-12-20T05:37:33.333Z",
   "ai-millennium-prize-claims": "2026-12-20T14:48:34.719Z",
   "millennium-prize-problems-claimed-by-ai": "2026-12-20T20:17:07.679Z",
-  "ai-solved-millennium-problems": "2026-12-22T12:03:33.029Z"
+  "ai-solved-millennium-problems": "2026-12-22T12:03:33.029Z",
+  "us-data-center-capacity": "2026-12-24T00:46:44.111Z",
+  "famous-open-problems-solved-by-ai": "2026-12-24T00:46:44.111Z"
  },
  "seen": {
   "550e879ddd76b94f": "2026-12-10T03:37:08.423Z",
@@ -3760,6 +3761,64 @@
   "7a3ccd780141cc82": "2026-12-23T19:16:46.960Z",
   "99f386e6a6207129": "2026-12-23T19:16:46.960Z",
   "77963711304c4ffd": "2026-12-23T19:16:46.960Z",
-  "f4d8633a96747d40": "2026-12-23T19:16:46.960Z"
+  "f4d8633a96747d40": "2026-12-23T19:16:46.960Z",
+  "afb5de3acfc74262": "2026-12-24T00:46:44.111Z",
+  "efacf5abf383819c": "2026-12-24T00:46:44.111Z",
+  "9476789b61c747d9": "2026-12-24T00:46:44.111Z",
+  "83b0232c46fdabae": "2026-12-24T00:46:44.111Z",
+  "5eb4995ac2a30774": "2026-12-24T00:46:44.111Z",
+  "d4cfaa82696adc5d": "2026-12-24T00:46:44.111Z",
+  "98bef1352dad97aa": "2026-12-24T00:46:44.111Z",
+  "cb2cf4496ee9e86d": "2026-12-24T00:46:44.111Z",
+  "1f728e05dda20914": "2026-12-24T00:46:44.111Z",
+  "1033a41aa2e01d49": "2026-12-24T00:46:44.111Z",
+  "f5986df571a7af81": "2026-12-24T00:46:44.111Z",
+  "4366f5bb4b78a225": "2026-12-24T00:46:44.111Z",
+  "5da2cc6e5676a3bb": "2026-12-24T00:46:44.111Z",
+  "0982e68472c6251d": "2026-12-24T00:46:44.111Z",
+  "f80ecd6615c0e0af": "2026-12-24T00:46:44.111Z",
+  "40a54016d245406d": "2026-12-24T00:46:44.111Z",
+  "30fc51ecd77e8edc": "2026-12-24T00:46:44.111Z",
+  "c81ec2158183c43b": "2026-12-24T00:46:44.111Z",
+  "1eca348ed9675e6a": "2026-12-24T00:46:44.111Z",
+  "707a397634cd6aaf": "2026-12-24T00:46:44.111Z",
+  "1036f4b065203239": "2026-12-24T00:46:44.111Z",
+  "87b6893bf4a6cee9": "2026-12-24T00:46:44.111Z",
+  "e07be4bdab1d97b3": "2026-12-24T00:46:44.111Z",
+  "eff4e1f5e6064504": "2026-12-24T00:46:44.111Z",
+  "e4d9743f28ecf94f": "2026-12-24T00:46:44.111Z",
+  "d7bc1c7119fc3bb3": "2026-12-24T00:46:44.111Z",
+  "b25b0c7bdc80fdef": "2026-12-24T00:46:44.111Z",
+  "a2b4d40c2b165209": "2026-12-24T00:46:44.111Z",
+  "2dddb68f85802e6d": "2026-12-24T00:46:44.111Z",
+  "f56d2de5913d388b": "2026-12-24T00:46:44.111Z",
+  "d38afb3cca884649": "2026-12-24T00:46:44.111Z",
+  "24d75d9760ce0cb9": "2026-12-24T00:46:44.111Z",
+  "67e083b83ce1e591": "2026-12-24T00:46:44.111Z",
+  "728517186aca13df": "2026-12-24T00:46:44.111Z",
+  "b10866225f4c740b": "2026-12-24T00:46:44.111Z",
+  "6cad140a097d6cd9": "2026-12-24T00:46:44.111Z",
+  "d8881094014a2952": "2026-12-24T00:46:44.111Z",
+  "339c79753cf0e04c": "2026-12-24T00:46:44.111Z",
+  "32fdb57d861b3960": "2026-12-24T00:46:44.111Z",
+  "0a0e49aff9a0532d": "2026-12-24T00:46:44.111Z",
+  "434eda76fba7b933": "2026-12-24T00:46:44.111Z",
+  "bae7ea30bd23a4c7": "2026-12-24T00:46:44.111Z",
+  "ec0b790ed9f1247e": "2026-12-24T00:46:44.111Z",
+  "fe742e0de42cf275": "2026-12-24T00:46:44.111Z",
+  "6a7db3e36e363b40": "2026-12-24T00:46:44.111Z",
+  "8544e2fa194c604a": "2026-12-24T00:46:44.111Z",
+  "9cd721a9c619d551": "2026-12-24T00:46:44.111Z",
+  "d15369820b12d037": "2026-12-24T00:46:44.111Z",
+  "a5dd8353bedbc8c6": "2026-12-24T00:46:44.111Z",
+  "cc98220c37ff0b68": "2026-12-24T00:46:44.111Z",
+  "bee4c69ebb06e507": "2026-12-24T00:46:44.111Z",
+  "5f35f3f74906c361": "2026-12-24T00:46:44.111Z",
+  "021e7c27922e93ef": "2026-12-24T00:46:44.111Z",
+  "ae3b5eb6107d0457": "2026-12-24T00:46:44.111Z",
+  "4bcce570872585b1": "2026-12-24T00:46:44.111Z",
+  "b30b2cd3b604be80": "2026-12-24T00:46:44.111Z",
+  "d34556a7b0552be8": "2026-12-24T00:46:44.111Z",
+  "e11d77631c3da7c9": "2026-12-24T00:46:44.111Z"
  }
 }
