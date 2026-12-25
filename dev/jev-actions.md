@@ -38,146 +38,113 @@ Code flags the chosen amount when its snippet shows a round size beside a higher
 
 ## Latest run
 
-Ran 2026-12-23T11:49:41.525Z.
+Ran 2026-12-25T11:47:31.766Z.
 
-Cited passages: 9.
+Cited passages: 11.
 
 ### Anthropic
 
-Flagged $965B. Choice selected c1. The figure fell to half or less of the stored mark. The previous mark stays; a second source does not publish this drop.
+Kept $2021B. Choice selected none, so code did not copy an amount.
 
-Model jev-1.14.0. 1652 input tokens, 130 output tokens.
+Model jev-1.14.0. 961 input tokens, 77 output tokens.
 
 Candidates code found:
 
-- `c1` $965 billion → 965 billion USD · Noul 0.87 · https://eqvista.com/ai-valuation-trends/
-  | 4 | Anthropic | $965 billion | Post-money, Series H | May 2026 | | 5 | OpenAI | $852 billion | Post-money, growth round | Mar 2026 | | 7 | Databrick...
-- `c2` $852 billion → 852 billion USD · Noul 0.18 · https://eqvista.com/ai-valuation-trends/
-  | 4 | Anthropic | $965 billion | Post-money, Series H | May 2026 | | 5 | OpenAI | $852 billion | Post-money, growth round | Mar 2026 | | 7 | Databrick...
-- `c3` $900B → 900 billion USD · Noul 0.54 · https://aifundingtracker.com/ai-ipo-tracker/
-  ## Key Takeaways | Anthropic | AI Models | \~$900B | Pre-IPO round closing; IPO in talks | Q4 2026 target | OpenAI: The $1 Trillion Question **Valua...
-- `c4` $1 Trillion → 1000 billion USD · Noul 0.06 · https://aifundingtracker.com/ai-ipo-tracker/
-  ## Key Takeaways | Anthropic | AI Models | \~$900B | Pre-IPO round closing; IPO in talks | Q4 2026 target | OpenAI: The $1 Trillion Question **Valua...
+- `c1` $1.2 trillion → 1200 billion USD · Noul 0.04 · https://finance.yahoo.com/technology/ai/articles/spacex-openai-anthropic-woth-more-154034280.html
+  SpaceX has a live public-market valuation, while OpenAI's $1.2 trillion figure is a proposed private financing valuation, and Anthropic's $2 trillion ...
+- `c2` $2 trillion → 2000 billion USD · Noul 0.09 · https://finance.yahoo.com/technology/ai/articles/spacex-openai-anthropic-woth-more-154034280.html
+  SpaceX has a live public-market valuation, while OpenAI's $1.2 trillion figure is a proposed private financing valuation, and Anthropic's $2 trillion ...
 
-Choice: c1 (confidence 0.59). Probabilities: c1 0.67, none 0.26, c3 0.07, c2 0.00, c4 0.00.
+Choice: none (confidence 0.58). Probabilities: none 0.72, c2 0.26, c1 0.02.
 
 ### OpenAI
 
-Wrote $852B. Choice selected c2, so code copied the amount the regex had parsed.
+Kept $852B. Choice selected none, so code did not copy an amount.
 
-Model jev-1.14.0. 1652 input tokens, 130 output tokens.
+Model jev-1.14.0. 1239 input tokens, 103 output tokens.
 
 Candidates code found:
 
-- `c1` $965 billion → 965 billion USD · Noul 0.11 · https://eqvista.com/ai-valuation-trends/
-  | 4 | Anthropic | $965 billion | Post-money, Series H | May 2026 | | 5 | OpenAI | $852 billion | Post-money, growth round | Mar 2026 | | 7 | Databrick...
-- `c2` $852 billion → 852 billion USD · Noul 0.93 · https://eqvista.com/ai-valuation-trends/
-  | 4 | Anthropic | $965 billion | Post-money, Series H | May 2026 | | 5 | OpenAI | $852 billion | Post-money, growth round | Mar 2026 | | 7 | Databrick...
-- `c3` $900B → 900 billion USD · Noul 0.07 · https://aifundingtracker.com/ai-ipo-tracker/
-  ## Key Takeaways | Anthropic | AI Models | \~$900B | Pre-IPO round closing; IPO in talks | Q4 2026 target | OpenAI: The $1 Trillion Question **Valua...
-- `c4` $1 Trillion → 1000 billion USD · Noul 0.08 · https://aifundingtracker.com/ai-ipo-tracker/
-  ## Key Takeaways | Anthropic | AI Models | \~$900B | Pre-IPO round closing; IPO in talks | Q4 2026 target | OpenAI: The $1 Trillion Question **Valua...
+- `c1` $1.2 trillion → 1200 billion USD · Noul 0.05 · https://finance.yahoo.com/technology/ai/articles/spacex-openai-anthropic-woth-more-154034280.html
+  SpaceX has a live public-market valuation, while OpenAI's $1.2 trillion figure is a proposed private financing valuation, and Anthropic's $2 trillion ...
+- `c2` $2 trillion → 2000 billion USD · Noul 0.03 · https://finance.yahoo.com/technology/ai/articles/spacex-openai-anthropic-woth-more-154034280.html
+  SpaceX has a live public-market valuation, while OpenAI's $1.2 trillion figure is a proposed private financing valuation, and Anthropic's $2 trillion ...
+- `c3` $852 billion → 852 billion USD · Noul 0.22 · https://www.beingshivam.com/rand10283-1997/
+  - **OpenAI:** about $852 billion valuation; confidential filing June 8; a Q4 2026 listing on the table.
 
-Choice: c2 (confidence 0.89). Probabilities: c2 0.91, none 0.08, c4 0.01, c1 0.00, c3 0.00.
+Choice: none (confidence 0.65). Probabilities: none 0.74, c3 0.19, c1 0.07, c2 0.00.
 
 ### Z.ai (Zhipu)
 
-Flagged $93B. Choice selected c2. The figure fell to half or less of the stored mark. The previous mark stays; a second source does not publish this drop.
+Flagged $93B. Choice selected c4. The figure fell to half or less of the stored mark. The previous mark stays; a second source does not publish this drop.
 
-Model jev-1.14.0. 982 input tokens, 78 output tokens.
+Model jev-1.14.0. 1681 input tokens, 130 output tokens.
 
 Candidates code found:
 
 - `c1` $7 Billion → 7 billion USD · Noul 0.51 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
   ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
-- `c2` $93 Billion → 93 billion USD · Noul 0.82 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
+- `c2` $93 Billion → 93 billion USD · Noul 0.90 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
   ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
+- `c3` $6.8B → 6.8 billion USD · Noul 0.82 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
+  | Zhipu AI / Knowledge Atlas | IPO (Jan 2026) | Sep 2026 | Change | | Market Cap | \~$6.8B | \~$93B | +1,270% | By September 2026, its market cap ha...
+- `c4` $93B → 93 billion USD · Noul 0.89 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
+  | Zhipu AI / Knowledge Atlas | IPO (Jan 2026) | Sep 2026 | Change | | Market Cap | \~$6.8B | \~$93B | +1,270% | By September 2026, its market cap ha...
 
-Choice: c2 (confidence 0.50). Probabilities: c2 0.67, none 0.21, c1 0.12.
-
-### Databricks
-
-Flagged $190B. Choice selected c1. The figure moved. A second source checks it before it is published.
-
-Model jev-1.14.0. 650 input tokens, 52 output tokens.
-
-Candidates code found:
-
-- `c1` $190 billion → 190 billion USD · Noul 0.26 · https://ailately.com/articles/megarounds-2026-league-table
-  - Combined value of xAI and SpaceX after their Feb. - Five billion dollars: Databricks' total round, closed across July and August at a $190 billion ...
-
-Choice: c1 (confidence 0.44). Probabilities: c1 0.72, none 0.28.
+Choice: c4 (confidence 0.57). Probabilities: c4 0.66, c2 0.27, none 0.05, c1 0.01, c3 0.01.
 
 ### xAI
 
-Kept $230B. Choice selected none, so code did not copy an amount.
+Kept $230B. No cited amount named this company, so Jev was not asked.
 
-Model jev-1.14.0. 649 input tokens, 51 output tokens.
+### Databricks
+
+Flagged $236B. Choice selected c2. The figure moved. A second source checks it before it is published.
+
+Model jev-1.14.0. 985 input tokens, 78 output tokens.
 
 Candidates code found:
 
-- `c1` $190 billion → 190 billion USD · Noul 0.12 · https://ailately.com/articles/megarounds-2026-league-table
-  - Combined value of xAI and SpaceX after their Feb. - Five billion dollars: Databricks' total round, closed across July and August at a $190 billion ...
+- `c1` $4 billion → 4 billion USD · Noul 0.18 · https://news.quantosei.com/2026/12/20/databricks-funding-round-lifts-valuation-to-236-billion/
+  The Databricks funding round, announced December 16, 2026, raised $4 billion at a **$236 billion valuation**, the San Francisco-based data and AI comp...
+- `c2` $236 billion → 236 billion USD · Noul 0.92 · https://news.quantosei.com/2026/12/20/databricks-funding-round-lifts-valuation-to-236-billion/
+  The Databricks funding round, announced December 16, 2026, raised $4 billion at a **$236 billion valuation**, the San Francisco-based data and AI comp...
 
-Choice: none (confidence 0.36). Probabilities: none 0.68, c1 0.32.
+Choice: c2 (confidence 0.86). Probabilities: c2 0.91, none 0.08, c1 0.01.
 
 ### MiniMax
 
-Flagged $33B. Choice selected c3. The figure fell to half or less of the stored mark. The previous mark stays; a second source does not publish this drop.
+Kept $78B. Choice selected none, so code did not copy an amount.
 
-Model jev-1.14.0. 1228 input tokens, 104 output tokens.
-
-Candidates code found:
-
-- `c1` $7 Billion → 7 billion USD · Noul 0.07 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
-  ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
-- `c2` $93 Billion → 93 billion USD · Noul 0.07 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
-  ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
-- `c3` $33 billion → 33 billion USD · Noul 0.71 · https://www.recodechinaai.com/p/chinese-ai-companies-just-had-their
-  MiniMax doubled on its debut day and has since **climbed to over $33 billion**.
-
-Choice: c3 (confidence 0.49). Probabilities: c3 0.62, none 0.34, c1 0.02, c2 0.02.
-
-### DeepSeek
-
-Flagged $52B. Choice selected c2. The figure moved. A second source checks it before it is published.
-
-Model jev-1.14.0. 929 input tokens, 78 output tokens.
+Model jev-1.14.0. 977 input tokens, 77 output tokens.
 
 Candidates code found:
 
-- `c1` 51 billion → 51 billion USD · Noul 0.06 · https://longbridge.com/en/topics/45761163
-  In June 2026, DeepSeek completed its first external financing round of approx. ¥51 billion, with a rumored post-money valuation of $52 billion (approx...
-- `c2` $52 billion → 52 billion USD · Noul 0.24 · https://longbridge.com/en/topics/45761163
-  In June 2026, DeepSeek completed its first external financing round of approx. ¥51 billion, with a rumored post-money valuation of $52 billion (approx...
+- `c1` $7 Billion → 7 billion USD · Noul 0.06 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
+  ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
+- `c2` $93 Billion → 93 billion USD · Noul 0.06 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
+  ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
 
-Choice: c2 (confidence 0.28). Probabilities: c2 0.52, none 0.44, c1 0.04.
+Choice: none (confidence 0.74). Probabilities: none 0.83, c1 0.09, c2 0.08.
 
 ### Anduril
 
-Wrote $61B. Choice selected c2, so code copied the amount the regex had parsed.
+Kept $61B. No cited amount named this company, so Jev was not asked.
 
-Model jev-1.14.0. 962 input tokens, 78 output tokens.
+### DeepSeek
+
+Kept $52B. Choice selected none, so code did not copy an amount.
+
+Model jev-1.14.0. 641 input tokens, 51 output tokens.
 
 Candidates code found:
 
-- `c1` $5 billion → 5 billion USD · Noul 0.12 · https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/
-  **Anduril has raised a $5 billion Series H round at a $61 billion valuation**, led by returning investors Thrive Capital and Andreessen Horowitz, the ...
-- `c2` $61 billion → 61 billion USD · Noul 0.91 · https://techcrunch.com/2026/05/13/anduril-raises-5b-doubles-valuation-to-61b/
-  **Anduril has raised a $5 billion Series H round at a $61 billion valuation**, led by returning investors Thrive Capital and Andreessen Horowitz, the ...
+- `c1` $250 billion → 250 billion USD · Noul 0.09 · https://longbridge.com/en/topics/45761163
+  Recent market reports indicate that DeepSeek is seeking an IPO on the STAR Market with a valuation of $250 billion, planning to file for listing befor...
 
-Choice: c2 (confidence 0.98). Probabilities: c2 0.99, none 0.01, c1 0.00.
+Choice: none (confidence 0.94). Probabilities: none 0.97, c1 0.03.
 
 ### Moonshot AI
 
-Flagged $35B. Choice selected c1. The figure moved. A second source checks it before it is published.
-
-Model jev-1.14.0. 673 input tokens, 52 output tokens.
-
-Candidates code found:
-
-- `c1` $35B → 35 billion USD · Noul 0.53 · https://www.secondtalent.com/resources/top-hottest-chinese-ai-startups-to-look-after/
-  | Company | Valuation | Primary Focus | Key Differentiator | Target Market | | Moonshot AI | $35B | Long-context, agentic AI | Kimi K2.6 agent-swarm ...
-
-Choice: c1 (confidence 0.56). Probabilities: c1 0.78, none 0.22.
+Kept $35B. No cited amount named this company, so Jev was not asked.
 
