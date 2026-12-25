@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-24T19:14:00.482Z",
+  "updatedAt": "2026-12-25T00:42:13.116Z",
   "events": [
+    {
+      "id": "8f29a47d09e73957",
+      "title": "AI Data Centers Push US Power Demand Growth to 3%, Triggering Grid Investment Wave",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UV3BhcDV1RzNkT3dhVkw5VjIwYk0tR0NycFVKU0NmWTVxWU54OGdMMmlQakE0TnV1czdyTkNoeUlfXy10LVZ3b1Y5MEdfYktscnBOSEFfbjlRYjA1cnlCeC1jbU1tWldUZEUwd2ZPTWUtZFRYRWc?oc=5",
+      "outlet": "BigGo Finance",
+      "sources": [
+        {
+          "outlet": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UV3BhcDV1RzNkT3dhVkw5VjIwYk0tR0NycFVKU0NmWTVxWU54OGdMMmlQakE0TnV1czdyTkNoeUlfXy10LVZ3b1Y5MEdfYktscnBOSEFfbjlRYjA1cnlCeC1jbU1tWldUZEUwd2ZPTWUtZFRYRWc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T22:55:26.000Z",
+      "seenAt": "2026-12-25T00:42:13.116Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "35d502827ee98af3",
+      "title": "OpenAI's Sam Altman calls for federal agency to regulate AI",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mYy1UNUxlN2lxSWFvcHhZamFYSmo3MEhjVWFwSGV6VmJuS1dfeVlFSUtnb09ZZEsxbExEWkZ3czR3MVFkV3JYVVU2aHNQdlhLZWc?oc=5",
+      "outlet": "ABC7 Bay Area",
+      "sources": [
+        {
+          "outlet": "ABC7 Bay Area",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mYy1UNUxlN2lxSWFvcHhZamFYSmo3MEhjVWFwSGV6VmJuS1dfeVlFSUtnb09ZZEsxbExEWkZ3czR3MVFkV3JYVVU2aHNQdlhLZWc?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T21:26:25.000Z",
+      "seenAt": "2026-12-25T00:42:13.116Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "1a98dd2a79aec09b",
+      "title": "'I'm going to sign it': Trump backs bill tightening AI chip exports to China despite trade concerns",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeDZCRG0tTnE4M2pjVVRvX0tqZTJZMzJZN0R4SnA3MUtmRTJlblFMMXFremFfV3l1ZjJRM1lGUHdrOXJhdXlXVTVxODI4M3htWWlKZndPTEJRRzhEd2RiV25EWVV4OEM1NXlqY3lDTXlKa2hOQjNta2s5ZE96Z2NwM3RNV1hneHN0eFhoeGlMbVJKQ2tVSENDUXhwUHBWWFh2bWY3TDMyOHE1RndxYTlFOUtoT2ZVcUN6SEVRa3NvT3N0S3E0NmMzajR6QjZNVy1QZnR6dDMyVdIB3AFBVV95cUxQSjY1U0pTeVJpN19HRk9wN01rWmwxYVE5cnhMc2pGVlJORVN6d1VxRl9MbFdnYjRldFJYNWxiZ0hONUVhWEl2c0hmZFFlcEJkRnZ3REl0cTdsbm1fZzJtQTZoazlEa2JxZFNLaU5ieHJQeElDN1JaNkFfZS1wVW5FSE95VkZCSHc3d19QT01IR3pobDE1WHZwNTFkQ1ptNnhfNU4xX21IV0FwTjBneG5NcjBDNVozOHpZbGM4bHlCdlZ6NkFHeWVVWEFCXzE1bExpTzdNVXpLdkwxWFI2?oc=5",
+      "outlet": "Firstpost",
+      "sources": [
+        {
+          "outlet": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeDZCRG0tTnE4M2pjVVRvX0tqZTJZMzJZN0R4SnA3MUtmRTJlblFMMXFremFfV3l1ZjJRM1lGUHdrOXJhdXlXVTVxODI4M3htWWlKZndPTEJRRzhEd2RiV25EWVV4OEM1NXlqY3lDTXlKa2hOQjNta2s5ZE96Z2NwM3RNV1hneHN0eFhoeGlMbVJKQ2tVSENDUXhwUHBWWFh2bWY3TDMyOHE1RndxYTlFOUtoT2ZVcUN6SEVRa3NvT3N0S3E0NmMzajR6QjZNVy1QZnR6dDMyVdIB3AFBVV95cUxQSjY1U0pTeVJpN19HRk9wN01rWmwxYVE5cnhMc2pGVlJORVN6d1VxRl9MbFdnYjRldFJYNWxiZ0hONUVhWEl2c0hmZFFlcEJkRnZ3REl0cTdsbm1fZzJtQTZoazlEa2JxZFNLaU5ieHJQeElDN1JaNkFfZS1wVW5FSE95VkZCSHc3d19QT01IR3pobDE1WHZwNTFkQ1ptNnhfNU4xX21IV0FwTjBneG5NcjBDNVozOHpZbGM4bHlCdlZ6NkFHeWVVWEFCXzE1bExpTzdNVXpLdkwxWFI2?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T19:36:13.000Z",
+      "seenAt": "2026-12-25T00:42:13.116Z",
+      "panel": "china",
+      "materiality": 2
+    },
+    {
+      "id": "ba816042faccdec0",
+      "title": "OpenAI model GPT-6.3 Astra leads Vending-Bench 3 experiment with $73,000 valuation",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMEZ0V0dLczk2c3cwdloxZklCLVpLS05ZelJFQzdQblNCQlVrRlQ4SzFLNFBlVzUzb0JPTnZadW1qUkh0TTRIVjAwTXZVdXJEMGpHWTE2aU9JT3ZUX21nQ0hsa2tET1pwZTZJYUpBSTB6cEZ2OHJNUkJqMXJwbEI1ejZfa0pfS1NlNE5QYW9ZWmlET1VDNGtPTEpiZ0VTQ1hWY2ZCUzFKRXg1VF9YdXk0YUVzSnRKR2xaWnfSAb8BQVVfeXFMTmtaZzE4ZDFzSEZwa0tiQnV2S2ozZUhlYVdxYmU0TlNVSXdYaXEwWDBvMmgtd1IyNFhLd2FaRmdnbi1kSnhSV0xZcEF4Y0Z6bnFMdlQ4YlBCSnd0NjZkeU91clBzRU80LVF1MkNQdDI2RXhTNS1uaEN2VUdXeFZ6NjNJd0g2OFQyZlR3Q08tTDJDeDhiT3lkc1paMTFoSVBYVnhCX3pUUTlpVkpHMS0zdExVbGFsQll3OS1GU29lTlk?oc=5",
+      "outlet": "TechGig",
+      "sources": [
+        {
+          "outlet": "TechGig",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMEZ0V0dLczk2c3cwdloxZklCLVpLS05ZelJFQzdQblNCQlVrRlQ4SzFLNFBlVzUzb0JPTnZadW1qUkh0TTRIVjAwTXZVdXJEMGpHWTE2aU9JT3ZUX21nQ0hsa2tET1pwZTZJYUpBSTB6cEZ2OHJNUkJqMXJwbEI1ejZfa0pfS1NlNE5QYW9ZWmlET1VDNGtPTEpiZ0VTQ1hWY2ZCUzFKRXg1VF9YdXk0YUVzSnRKR2xaWnfSAb8BQVVfeXFMTmtaZzE4ZDFzSEZwa0tiQnV2S2ozZUhlYVdxYmU0TlNVSXdYaXEwWDBvMmgtd1IyNFhLd2FaRmdnbi1kSnhSV0xZcEF4Y0Z6bnFMdlQ4YlBCSnd0NjZkeU91clBzRU80LVF1MkNQdDI2RXhTNS1uaEN2VUdXeFZ6NjNJd0g2OFQyZlR3Q08tTDJDeDhiT3lkc1paMTFoSVBYVnhCX3pUUTlpVkpHMS0zdExVbGFsQll3OS1GU29lTlk?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T19:18:45.000Z",
+      "seenAt": "2026-12-25T00:42:13.116Z",
+      "panel": "models",
+      "materiality": 3
+    },
     {
       "id": "f67d5aadad9b5d29",
       "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
@@ -95,6 +159,22 @@
       "publishedAt": "2026-12-24T14:00:00.000Z",
       "seenAt": "2026-12-24T19:14:00.482Z",
       "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "5d47c29e432ac103",
+      "title": "Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSE1vY0lNMldvVWNJN00xQmNmVnN2Wnd1bF9zNkNSeExBaGQyTUp2MFk3cVhRbFFCUzhXbFNwdDZ5eVFNblRScEhWa1NITzk2RGNDSUIxNnVwV1FyUHByRVEwaEdIUTJUMzJvdWFMcVJOTC1mOEt2ZmpCN1Q2YUgwbnJVX0Nuc2UtRFc3WDlqT0dvWUJHOWZ0RjJuUll6Zi15dWNhQzFR?oc=5",
+      "outlet": "Yahoo Finance",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSE1vY0lNMldvVWNJN00xQmNmVnN2Wnd1bF9zNkNSeExBaGQyTUp2MFk3cVhRbFFCUzhXbFNwdDZ5eVFNblRScEhWa1NITzk2RGNDSUIxNnVwV1FyUHByRVEwaEdIUTJUMzJvdWFMcVJOTC1mOEt2ZmpCN1Q2YUgwbnJVX0Nuc2UtRFc3WDlqT0dvWUJHOWZ0RjJuUll6Zi15dWNhQzFR?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T12:32:42.000Z",
+      "seenAt": "2026-12-25T00:42:13.116Z",
+      "panel": "valuations",
       "materiality": 2
     },
     {
@@ -223,6 +303,22 @@
       "publishedAt": "2026-12-24T06:56:00.000Z",
       "seenAt": "2026-12-24T19:14:00.482Z",
       "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "fc77cb0ca50b5e61",
+      "title": "OpenAI's 2027 compute bill could reach US$90 billion, adding pressure to IPO",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaVljMi1WdkZ0UzZBN00tSzhLT3Voc3hJbDc1MnVoR21WWm9NVW45b3lfazlHMnBqRmJfMEItbkhpZXZ3MlNIc3lERnM0aDdqUkEyWXI0alRocWVHaENmRjRSWll5czZUaE54WFZiM0dWMkFuQm0xRlo5RllFS1BWSURtN3g3SXJtSXc4?oc=5",
+      "outlet": "digitimes",
+      "sources": [
+        {
+          "outlet": "digitimes",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaVljMi1WdkZ0UzZBN00tSzhLT3Voc3hJbDc1MnVoR21WWm9NVW45b3lfazlHMnBqRmJfMEItbkhpZXZ3MlNIc3lERnM0aDdqUkEyWXI0alRocWVHaENmRjRSWll5czZUaE54WFZiM0dWMkFuQm0xRlo5RllFS1BWSURtN3g3SXJtSXc4?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T06:19:36.000Z",
+      "seenAt": "2026-12-25T00:42:13.116Z",
+      "panel": "capital",
       "materiality": 2
     },
     {
@@ -884,102 +980,6 @@
         "question": "How many famous open math problems have AI systems solved?",
         "unit": "count"
       }
-    },
-    {
-      "id": "6e8ce55c0a8c6cbd",
-      "title": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxON1h4Y3VQT0d3NTB2d2pFN0FEZHFtNmNad3Q5SERXNDBhc052NXBCdnNBa0U1VVUwY0lDeHpqR2E0bkZ6VFRicW1rSHdBVHJvMi1HVkNXVzdkWnVoT0JiRW4tRHlEUlo5Rl9idjF1YXRZTHRvTExQcGphdzZZWEd5cmxMUHhEQkZmLVRFeVJxSUcwcDc5T3ZMWndmS3BndDR1ejdndUFVYmNpMjJ0RGNJdHNtT2RPSXhJWTg1MzdqRWtDNW9qNE9jQ00yTld6bmRjcDlHeGUtanQza3dQdVI2ZU5NZGJHNjJra09vMVhnd1B1MnZoX2ZaRmsyWml5MUVwTmJOOUFDeXdlNFlHaXNGbTZsQ19NVExFcXd1ZHBQSjBnWEE?oc=5",
-      "outlet": "CNA",
-      "sources": [
-        {
-          "outlet": "CNA",
-          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxON1h4Y3VQT0d3NTB2d2pFN0FEZHFtNmNad3Q5SERXNDBhc052NXBCdnNBa0U1VVUwY0lDeHpqR2E0bkZ6VFRicW1rSHdBVHJvMi1HVkNXVzdkWnVoT0JiRW4tRHlEUlo5Rl9idjF1YXRZTHRvTExQcGphdzZZWEd5cmxMUHhEQkZmLVRFeVJxSUcwcDc5T3ZMWndmS3BndDR1ejdndUFVYmNpMjJ0RGNJdHNtT2RPSXhJWTg1MzdqRWtDNW9qNE9jQ00yTld6bmRjcDlHeGUtanQza3dQdVI2ZU5NZGJHNjJra09vMVhnd1B1MnZoX2ZaRmsyWml5MUVwTmJOOUFDeXdlNFlHaXNGbTZsQ19NVExFcXd1ZHBQSjBnWEE?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T09:29:51.000Z",
-      "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "685d27699fd3ef5e",
-      "title": "DeepSeek rushes to charge users as technology catch-up and IPO prospects flash warning signs",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hMGUwOEd5TG13anRaOFhnYm5hMGpuVHBteFBxR2hORXBEbmZaZXFsQmRad1NBNDRaNVlwOVNBNldlM0h4TzZfVHlnX3VjOXIwdmVSQnlfQQ?oc=5",
-      "outlet": "economy.ac",
-      "sources": [
-        {
-          "outlet": "economy.ac",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hMGUwOEd5TG13anRaOFhnYm5hMGpuVHBteFBxR2hORXBEbmZaZXFsQmRad1NBNDRaNVlwOVNBNldlM0h4TzZfVHlnX3VjOXIwdmVSQnlfQQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T08:12:03.000Z",
-      "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "china",
-      "materiality": 2
-    },
-    {
-      "id": "6b9248f4aac09601",
-      "title": "Abu Dhabi AI start-up seeks valuation of $3bn",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkJtalQ4MDRLNHhINmtlZzVJRGdacWY1c25KV0RCekx1WlZvTjdaSUFfOTZCOGowal9UQnRZaEYxRVo3TXFEUEZfS1JQbkRibXJibTg2aFFkWGN1aXBRSFNRamVZYW1WUzZ3MVpYVG1oOWRXN3ZyaTRIbnMwM1Zkcy01dy0?oc=5",
-      "outlet": "Financial Times",
-      "sources": [
-        {
-          "outlet": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkJtalQ4MDRLNHhINmtlZzVJRGdacWY1c25KV0RCekx1WlZvTjdaSUFfOTZCOGowal9UQnRZaEYxRVo3TXFEUEZfS1JQbkRibXJibTg2aFFkWGN1aXBRSFNRamVZYW1WUzZ3MVpYVG1oOWRXN3ZyaTRIbnMwM1Zkcy01dy0?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T05:00:12.000Z",
-      "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "f483055587795026",
-      "title": "S&P 500 Valuation Approaches Record Highs as AI Boom Raises Fears of a Repeat Bubble",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2Ftb0VKcmVldk1EbkNsTkJiRmFxTktvOHBnQ2dzV2F4bUFVY1ljd3RsWXF0bzkwc2VsckdWb2hub1hkRi01emlLMkdhSkVYV3ZsSVRJM1N2TU5FTVlHbnByaVJ0NE84MUU4Zlp2aVAwSkNwUlhVdWJhWGxZSmFKQ3hPV0ZiM0lwOHA1dUZhOGxrcnlMcWFiQS1ORWNxVnpSMW1pQ3RLaHZIeVJvZHBGWGEyOWhjQ1U?oc=5",
-      "outlet": "NAI500",
-      "sources": [
-        {
-          "outlet": "NAI500",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2Ftb0VKcmVldk1EbkNsTkJiRmFxTktvOHBnQ2dzV2F4bUFVY1ljd3RsWXF0bzkwc2VsckdWb2hub1hkRi01emlLMkdhSkVYV3ZsSVRJM1N2TU5FTVlHbnByaVJ0NE84MUU4Zlp2aVAwSkNwUlhVdWJhWGxZSmFKQ3hPV0ZiM0lwOHA1dUZhOGxrcnlMcWFiQS1ORWNxVnpSMW1pQ3RLaHZIeVJvZHBGWGEyOWhjQ1U?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T04:18:13.000Z",
-      "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "cd54d48f117cbb48",
-      "title": "PJM Power Shortfall Doubles as Data Center Demand Climbs",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlItU0sxckJscEl6NGR4S2dBS016RUZ3RDU5MnpvREtEbmtQZWZNaTVXelJpanZFdVlHR2d1aklQNUNVaURKeUQxYnNVb1NEOUxwdzlPSklHcjJSRHBKZUhQZ3UzTV8zRXVWRmNqVmtVRGZPNUVVQ1l4WlF1V0lGZlljZEl3bE1aSm03d2dVSkpSLXFadlFhcE93eWs4QQ?oc=5",
-      "outlet": "TheEnergyMag",
-      "sources": [
-        {
-          "outlet": "TheEnergyMag",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVlItU0sxckJscEl6NGR4S2dBS016RUZ3RDU5MnpvREtEbmtQZWZNaTVXelJpanZFdVlHR2d1aklQNUNVaURKeUQxYnNVb1NEOUxwdzlPSklHcjJSRHBKZUhQZ3UzTV8zRXVWRmNqVmtVRGZPNUVVQ1l4WlF1V0lGZlljZEl3bE1aSm03d2dVSkpSLXFadlFhcE93eWs4QQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T03:18:39.000Z",
-      "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "e2beb0382c8c4b73",
-      "title": "PJM Watchdog Calls for Data Center Halt as Gap Hits 16.3 GW",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUxBN3pYbWxwbncxNWZ4XzFyTGx2clM0VWRuRFBJOWZ3U0ZnOHRTaXN5dVJBd2tLclkta3JwSVV5a0pCbi1jUHB1ZWMzblJJUlEtdUJ3cWZQQ1NMOUUzVUs2bk14eUlvbWU5dHFTTlc0YUlFcjdpRnl3ZmllWG9uOWcxLWxJTEtpUFdnQQ?oc=5",
-      "outlet": "shattered.io",
-      "sources": [
-        {
-          "outlet": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUxBN3pYbWxwbncxNWZ4XzFyTGx2clM0VWRuRFBJOWZ3U0ZnOHRTaXN5dVJBd2tLclkta3JwSVV5a0pCbi1jUHB1ZWMzblJJUlEtdUJ3cWZQQ1NMOUUzVUs2bk14eUlvbWU5dHFTTlc0YUlFcjdpRnl3ZmllWG9uOWcxLWxJTEtpUFdnQQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T02:23:26.000Z",
-      "seenAt": "2026-12-23T11:48:49.828Z",
-      "panel": "energy",
-      "materiality": 2
     }
   ]
 }
