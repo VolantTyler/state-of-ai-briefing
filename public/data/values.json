@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T15:45:35.178Z",
-  "lastRunAt": "2026-12-25T15:44:48.190Z",
+  "updatedAt": "2026-12-26T14:55:54.243Z",
+  "lastRunAt": "2026-12-26T14:55:09.314Z",
   "meta": {
     "valuations": {
       "at": "2026-12-25T11:47:31.940Z",
@@ -9,20 +9,20 @@
       "failed": false
     },
     "markets": {
-      "at": "2026-12-25T15:45:32.815Z",
-      "checkedAt": "2026-12-25T15:45:32.815Z",
+      "at": "2026-12-26T14:55:51.945Z",
+      "checkedAt": "2026-12-26T14:55:51.945Z",
       "changedAt": "2026-12-25T15:45:32.815Z",
       "failed": false
     },
     "models": {
-      "at": "2026-12-25T15:45:32.815Z",
-      "checkedAt": "2026-12-25T15:45:32.815Z",
+      "at": "2026-12-26T14:55:51.945Z",
+      "checkedAt": "2026-12-26T14:55:51.945Z",
       "changedAt": "2026-12-24T11:56:09.085Z",
       "failed": false
     },
     "users": {
-      "at": "2026-12-25T15:45:32.815Z",
-      "checkedAt": "2026-12-25T15:45:32.815Z",
+      "at": "2026-12-26T14:55:51.945Z",
+      "checkedAt": "2026-12-26T14:55:51.945Z",
       "changedAt": "2026-12-24T15:43:46.094Z",
       "failed": false
     },
@@ -33,21 +33,21 @@
       "failed": false
     },
     "capital": {
-      "at": "2026-12-25T15:45:32.815Z",
-      "checkedAt": "2026-12-25T15:45:32.815Z",
-      "changedAt": "2026-12-19T14:14:26.509Z",
+      "at": "2026-12-26T14:55:51.946Z",
+      "checkedAt": "2026-12-26T14:55:51.946Z",
+      "changedAt": "2026-12-26T14:55:51.946Z",
       "failed": false
     },
     "energy": {
-      "at": "2026-12-25T15:45:32.816Z",
-      "checkedAt": "2026-12-25T15:45:32.816Z",
-      "changedAt": "2026-12-25T15:45:32.816Z",
+      "at": "2026-12-26T14:55:51.946Z",
+      "checkedAt": "2026-12-26T14:55:51.946Z",
+      "changedAt": "2026-12-26T14:55:51.946Z",
       "failed": false
     },
     "storeRanks": {
-      "at": "2026-12-25T15:45:32.816Z",
-      "checkedAt": "2026-12-25T15:45:32.816Z",
-      "changedAt": "2026-12-25T15:45:32.816Z",
+      "at": "2026-12-26T14:55:51.946Z",
+      "checkedAt": "2026-12-26T14:55:51.946Z",
+      "changedAt": "2026-12-26T14:55:51.946Z",
       "failed": false
     }
   },
@@ -92,7 +92,7 @@
   "capex": {
     "Alphabet": 200,
     "Amazon": 220,
-    "Microsoft": 170,
+    "Microsoft": 175,
     "Meta": 140
   },
   "rev": {
@@ -103,7 +103,7 @@
   "energy": {
     "totalTWh": 565,
     "peakGW": 132,
-    "usShare": 40,
+    "usShare": 39.7,
     "aiShareOfDC": 31
   },
   "dc": {
@@ -120,31 +120,31 @@
         "https://www.amcompute.com/insights/planned-us-data-center-capacity"
       ],
       [
-        "PORTS-Pike Technology Campus",
-        "SB Energy (SoftBank) for OpenAI",
+        "PORTS Technology Campus",
+        "SB Energy (for OpenAI)",
         "Piketon, OH, USA",
         8,
         "announced",
-        "https://datacenterindex.ai/"
+        "https://everydatacenter.com/"
       ],
       [
         "Wonder Valley",
         "O'Leary Ventures",
-        "Western Canada (Alberta), Canada",
+        "Western Canada, Canada",
         7.5,
         "announced",
         "https://prompt20.com/tools/data-centers/"
       ],
       [
-        "Meta Hyperion",
+        "Hyperion",
         "Meta",
         "Richland Parish, LA, USA",
         5,
         "construction",
-        "https://prompt20.com/tools/data-centers/"
+        "https://ctaio.dev/en/ai-infrastructure/largest-ai-data-centers/"
       ],
       [
-        "ByteDance Ulanqab AI cluster expansion",
+        "Ulanqab AI cluster expansion",
         "ByteDance",
         "Ulanqab, China",
         5,
@@ -152,12 +152,12 @@
         "https://prompt20.com/tools/data-centers/"
       ],
       [
-        "Scala AI City",
+        "AI City",
         "Scala Data Centers",
-        "Eldorado do Sul, Brazil",
+        "Eldorado do Sul, Rio Grande do Sul, Brazil",
         4.8,
         "announced",
-        "https://datacenterindex.ai/"
+        "https://prompt20.com/tools/data-centers/"
       ]
     ]
   },
@@ -280,23 +280,24 @@
   "ranks": {
     "ios": {
       "muse": 3,
-      "chatgpt": 6,
-      "metaai": 7,
-      "claude": 8,
-      "gemini": 19,
-      "grok": 61
+      "metaai": 8,
+      "chatgpt": 11,
+      "claude": 20,
+      "gemini": 28,
+      "grok": 87
     },
     "android": {
       "muse": 1,
       "chatgpt": 4,
       "claude": 16,
-      "gemini": 46
+      "gemini": 55,
+      "metaai": 62
     }
   },
   "usage": {
-    "runAt": "2026-12-25T15:44:48.190Z",
+    "runAt": "2026-12-26T14:55:09.314Z",
     "fatal": false,
-    "wallClockMs": 44625,
+    "wallClockMs": 42631,
     "budget": {
       "maxDurationMs": 1500000,
       "tailReserveMs": 120000,
@@ -364,7 +365,7 @@
     },
     "spendCap": {
       "maxUsd": 1,
-      "estimatedUsd": 0.120737,
+      "estimatedUsd": 0.117051,
       "skipped": []
     },
     "calls": [
@@ -373,11 +374,11 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 17592,
+        "durationMs": 14108,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 34120,
-        "outputTokens": 3716,
+        "inputTokens": 33915,
+        "outputTokens": 2768,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "cacheCreation": {
@@ -395,16 +396,16 @@
         },
         "serviceTier": "standard",
         "usage": {
-          "input_tokens": 34120,
+          "input_tokens": 33915,
           "cache_creation_input_tokens": 0,
           "cache_read_input_tokens": 0,
           "cache_creation": {
             "ephemeral_5m_input_tokens": 0,
             "ephemeral_1h_input_tokens": 0
           },
-          "output_tokens": 3716,
+          "output_tokens": 2768,
           "output_tokens_details": {
-            "thinking_tokens": 2859
+            "thinking_tokens": 1978
           },
           "service_tier": "standard",
           "inference_geo": "global",
@@ -414,13 +415,13 @@
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.03527,
+        "estimatedUsd": 0.034776,
         "estimateComplete": true,
         "unpriced": [],
         "notes": [],
         "webSearchUsd": 0.03,
-        "inputUsd": 0.003412,
-        "outputUsd": 0.001858,
+        "inputUsd": 0.003392,
+        "outputUsd": 0.001384,
         "cacheReadUsd": 0,
         "cacheWrite5mUsd": 0,
         "cacheWrite1hUsd": 0,
@@ -433,11 +434,11 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 7499,
+        "durationMs": 9765,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 62665,
-        "outputTokens": 1423,
+        "inputTokens": 30567,
+        "outputTokens": 1916,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "cacheCreation": {
@@ -455,16 +456,16 @@
         },
         "serviceTier": "standard",
         "usage": {
-          "input_tokens": 62665,
+          "input_tokens": 30567,
           "cache_creation_input_tokens": 0,
           "cache_read_input_tokens": 0,
           "cache_creation": {
             "ephemeral_5m_input_tokens": 0,
             "ephemeral_1h_input_tokens": 0
           },
-          "output_tokens": 1423,
+          "output_tokens": 1916,
           "output_tokens_details": {
-            "thinking_tokens": 724
+            "thinking_tokens": 969
           },
           "service_tier": "standard",
           "inference_geo": "global",
@@ -474,13 +475,13 @@
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.036978,
+        "estimatedUsd": 0.034015,
         "estimateComplete": true,
         "unpriced": [],
         "notes": [],
         "webSearchUsd": 0.03,
-        "inputUsd": 0.006267,
-        "outputUsd": 0.000712,
+        "inputUsd": 0.003057,
+        "outputUsd": 0.000958,
         "cacheReadUsd": 0,
         "cacheWrite5mUsd": 0,
         "cacheWrite1hUsd": 0,
@@ -493,11 +494,11 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 18766,
+        "durationMs": 18130,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 64101,
-        "outputTokens": 4158,
+        "inputTokens": 64175,
+        "outputTokens": 3684,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "cacheCreation": {
@@ -515,16 +516,16 @@
         },
         "serviceTier": "standard",
         "usage": {
-          "input_tokens": 64101,
+          "input_tokens": 64175,
           "cache_creation_input_tokens": 0,
           "cache_read_input_tokens": 0,
           "cache_creation": {
             "ephemeral_5m_input_tokens": 0,
             "ephemeral_1h_input_tokens": 0
           },
-          "output_tokens": 4158,
+          "output_tokens": 3684,
           "output_tokens_details": {
-            "thinking_tokens": 3108
+            "thinking_tokens": 2882
           },
           "service_tier": "standard",
           "inference_geo": "global",
@@ -534,13 +535,13 @@
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.048489,
+        "estimatedUsd": 0.04826,
         "estimateComplete": true,
         "unpriced": [],
         "notes": [],
         "webSearchUsd": 0.04,
-        "inputUsd": 0.00641,
-        "outputUsd": 0.002079,
+        "inputUsd": 0.006418,
+        "outputUsd": 0.001842,
         "cacheReadUsd": 0,
         "cacheWrite5mUsd": 0,
         "cacheWrite1hUsd": 0,
@@ -552,19 +553,19 @@
     "jobs": {
       "users": {
         "attempts": 1,
-        "inputTokens": 34120,
-        "outputTokens": 3716,
+        "inputTokens": 33915,
+        "outputTokens": 2768,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {
           "web_search_requests": 3,
           "web_fetch_requests": 0
         },
-        "durationMs": 17592,
+        "durationMs": 14108,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.03527,
+        "estimatedUsd": 0.034776,
         "estimateComplete": true,
         "unpriced": [],
         "timedOut": false,
@@ -574,19 +575,19 @@
       },
       "capital": {
         "attempts": 1,
-        "inputTokens": 62665,
-        "outputTokens": 1423,
+        "inputTokens": 30567,
+        "outputTokens": 1916,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {
           "web_search_requests": 3,
           "web_fetch_requests": 0
         },
-        "durationMs": 7499,
+        "durationMs": 9765,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.036978,
+        "estimatedUsd": 0.034015,
         "estimateComplete": true,
         "unpriced": [],
         "timedOut": false,
@@ -596,19 +597,19 @@
       },
       "energy": {
         "attempts": 1,
-        "inputTokens": 64101,
-        "outputTokens": 4158,
+        "inputTokens": 64175,
+        "outputTokens": 3684,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {
           "web_search_requests": 4,
           "web_fetch_requests": 0
         },
-        "durationMs": 18766,
+        "durationMs": 18130,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.048489,
+        "estimatedUsd": 0.04826,
         "estimateComplete": true,
         "unpriced": [],
         "timedOut": false,
@@ -619,17 +620,17 @@
     },
     "totals": {
       "calls": 3,
-      "inputTokens": 160886,
-      "outputTokens": 9297,
+      "inputTokens": 128657,
+      "outputTokens": 8368,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {
         "web_search_requests": 10,
         "web_fetch_requests": 0
       },
-      "summedCallDurationMs": 43857,
-      "wallClockMs": 44625,
-      "estimatedUsd": 0.120737,
+      "summedCallDurationMs": 42003,
+      "wallClockMs": 42631,
+      "estimatedUsd": 0.117051,
       "estimateComplete": true,
       "unpriced": [],
       "tokensIncomplete": false,
