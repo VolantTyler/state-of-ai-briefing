@@ -1,20 +1,15 @@
 {
  "lastScan": {
-  "at": "2026-12-25T18:58:53.090Z",
-  "fetched": 336,
-  "considered": 24,
-  "triaged": 24,
-  "added": 12,
-  "estimatedUsd": 0.001167,
+  "at": "2026-12-26T00:33:02.042Z",
+  "fetched": 325,
+  "considered": 16,
+  "triaged": 16,
+  "added": 8,
+  "estimatedUsd": 0.000867,
   "model": "claude-haiku-5-5",
   "error": null,
   "escalated": [],
-  "escalationSkipped": [
-   {
-    "id": "e7acad994aba65b8",
-    "reason": "valuations refreshed under 12h ago"
-   }
-  ],
+  "escalationSkipped": [],
   "escalationError": null,
   "proposals": [],
   "proposalError": null,
@@ -29,37 +24,37 @@
     "id": "techcrunch-ai",
     "ok": true,
     "count": 20,
-    "ms": 72
+    "ms": 101
    },
    {
     "id": "dcd",
     "ok": true,
     "count": 20,
-    "ms": 127
+    "ms": 117
    },
    {
     "id": "dcf",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 269
+    "ms": 287
    },
    {
     "id": "register-dc",
     "ok": false,
     "error": "HTTP 404",
-    "ms": 369
+    "ms": 106
    },
    {
     "id": "nvidia",
     "ok": true,
     "count": 20,
-    "ms": 294
+    "ms": 209
    },
    {
     "id": "gn-labs",
     "ok": true,
     "count": 40,
-    "ms": 631
+    "ms": 638
    },
    {
     "id": "gn-ipo",
@@ -71,49 +66,41 @@
     "id": "gn-dc",
     "ok": true,
     "count": 40,
-    "ms": 546
+    "ms": 497
    },
    {
     "id": "gn-capex",
     "ok": true,
-    "count": 29,
-    "ms": 487
+    "count": 25,
+    "ms": 440
    },
    {
     "id": "gn-milestones",
     "ok": true,
     "count": 40,
-    "ms": 513
+    "ms": 457
    },
    {
     "id": "hn",
     "ok": true,
     "count": 40,
-    "ms": 494
+    "ms": 629
    },
    {
     "id": "gdelt",
     "ok": false,
-    "error": "HTTP 429",
-    "ms": 11753
+    "error": "fetch failed",
+    "ms": 10477
    },
    {
     "id": "edgar",
-    "ok": true,
-    "count": 7,
-    "ms": 599
+    "ok": false,
+    "error": "HTTP 500",
+    "ms": 304
    }
   ]
  },
  "escalations": [
-  {
-   "at": "2026-12-18T20:47:02.419Z",
-   "job": "markets",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE56UlpqVUI3SGVFU1phVGREZWdqNDA0VngtaVRGT0NFdlBoZElfMEpuRWI0dTFWdzVhYkxtclBBN3oxdktiemVoTDFsSnY2NnJZOGhFOTIwTHhIVmtpRzVZSEE5VXlOMXp2ajc4LTRYODJ3VG9ycmFWRmRTVDhfaUJRRENMQS1odC1sTHFRejlfSkdNU2dDbnZnLUJvY1ZzVjRvWDE0MFltV1dQenRQaHlva3dRbFZYRkRZSGEzWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qRm8yRnJKZmNBRnV6cmJnTFZFbmF2TTBackRLTVMxWk1TclNQYXdSZWV6NEJZWjE0bGZWNEtkX2g1N1R2X2RBcjI0REJRYmcxUGlGTnZvSlNqMTNNQkxuWDA0SGtwNHFTd0FQWlhLaGJpRWdMRVhaVQ?oc=5"
-   ]
-  },
   {
    "at": "2026-12-19T05:42:13.679Z",
    "job": "valuations",
@@ -3726,6 +3713,45 @@
   "e4b7e2b7e6b1784c": "2026-12-25T18:58:53.090Z",
   "a4566cfe31e1656d": "2026-12-25T18:58:53.090Z",
   "a1472050300658ca": "2026-12-25T18:58:53.090Z",
-  "18f4fa0060917ecb": "2026-12-25T18:58:53.090Z"
+  "18f4fa0060917ecb": "2026-12-25T18:58:53.090Z",
+  "c7a62042621a771c": "2026-12-26T00:33:02.042Z",
+  "2884d90759adac41": "2026-12-26T00:33:02.042Z",
+  "461d7f82a0c8fbf4": "2026-12-26T00:33:02.042Z",
+  "9ad1683fff6131dc": "2026-12-26T00:33:02.042Z",
+  "e471f17349ae563c": "2026-12-26T00:33:02.042Z",
+  "ee245ad4f27ee418": "2026-12-26T00:33:02.042Z",
+  "e10892875759bc3f": "2026-12-26T00:33:02.042Z",
+  "906c49473c2d519c": "2026-12-26T00:33:02.042Z",
+  "cbf9913fbdeabe68": "2026-12-26T00:33:02.042Z",
+  "fb22a81f03e8ed1d": "2026-12-26T00:33:02.042Z",
+  "a008a4dc9ce153b1": "2026-12-26T00:33:02.042Z",
+  "45c763f41eb9a11b": "2026-12-26T00:33:02.042Z",
+  "7d2941ef88381195": "2026-12-26T00:33:02.042Z",
+  "3ea0c0c839dcc809": "2026-12-26T00:33:02.042Z",
+  "8a8175ff92ab7ef4": "2026-12-26T00:33:02.042Z",
+  "a4c375a39d771f7c": "2026-12-26T00:33:02.042Z",
+  "5a0bf5e303e23c5c": "2026-12-26T00:33:02.042Z",
+  "ed76c0b96ecda009": "2026-12-26T00:33:02.042Z",
+  "eb119aff021b7251": "2026-12-26T00:33:02.042Z",
+  "b6e88a239882bbe1": "2026-12-26T00:33:02.042Z",
+  "4f2ac1f041582053": "2026-12-26T00:33:02.042Z",
+  "5e31cf1b44239b16": "2026-12-26T00:33:02.042Z",
+  "fbfc715a010ac080": "2026-12-26T00:33:02.042Z",
+  "a3e85f0c7c5c90a3": "2026-12-26T00:33:02.042Z",
+  "82b4783bf6cddf84": "2026-12-26T00:33:02.042Z",
+  "da04f7d290c51011": "2026-12-26T00:33:02.042Z",
+  "07ed50e674b36b86": "2026-12-26T00:33:02.042Z",
+  "b9d11c886656cae1": "2026-12-26T00:33:02.042Z",
+  "1985ce53d50c2c50": "2026-12-26T00:33:02.042Z",
+  "a85659f91205f742": "2026-12-26T00:33:02.042Z",
+  "cd26f13df45840af": "2026-12-26T00:33:02.042Z",
+  "a8120882957d1798": "2026-12-26T00:33:02.042Z",
+  "f540f0c568a18768": "2026-12-26T00:33:02.042Z",
+  "cd2732cd8ec3e82b": "2026-12-26T00:33:02.042Z",
+  "f0049d37e67fc9d9": "2026-12-26T00:33:02.042Z",
+  "fad51315b7d539be": "2026-12-26T00:33:02.042Z",
+  "25352d9feaeba603": "2026-12-26T00:33:02.042Z",
+  "bd299c62aa0c0738": "2026-12-26T00:33:02.042Z",
+  "b1e686febbddb0ef": "2026-12-26T00:33:02.042Z"
  }
 }
