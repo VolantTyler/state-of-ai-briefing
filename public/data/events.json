@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-26T15:15:09.684Z",
+  "updatedAt": "2026-12-26T20:25:34.817Z",
   "events": [
+    {
+      "id": "a2c63a5590a1aa25",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "outlet": "TechCrunch AI",
+      "sources": [
+        {
+          "outlet": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        }
+      ],
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "seenAt": "2026-12-26T20:25:34.817Z",
+      "panel": "other",
+      "materiality": 2
+    },
+    {
+      "id": "a01c631baf3606de",
+      "title": "Kevin O'Leary wants to build a 7.5 gigawatt power plant and data center in northern Canada. A judge ruled his company cannot join the water case against it, not even as an intervenor",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcUtxOUZnaEo2dENwSTZ4aXNvYzVqS0pXUVM3WVFManY4T3Jld2F4OW1kaWZqN09hMGNaYy1uQjJWQzkyRHJSOXltYVF6ZS1lVG92aHZYbUdqR1FWUGxQWFU1TzBRc1ZWQzl1eVE3MXJJR2k3OTZJNU5SWFo5bUQ0YXpnLU4yX0NOQ3RnM2JhdnFCaVE?oc=5",
+      "outlet": "Energies Media",
+      "sources": [
+        {
+          "outlet": "Energies Media",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcUtxOUZnaEo2dENwSTZ4aXNvYzVqS0pXUVM3WVFManY4T3Jld2F4OW1kaWZqN09hMGNaYy1uQjJWQzkyRHJSOXltYVF6ZS1lVG92aHZYbUdqR1FWUGxQWFU1TzBRc1ZWQzl1eVE3MXJJR2k3OTZJNU5SWFo5bUQ0YXpnLU4yX0NOQ3RnM2JhdnFCaVE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-26T16:38:10.000Z",
+      "seenAt": "2026-12-26T20:25:34.817Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "7d75f34548613e8d",
+      "title": "PLDT unit to acquire AyalaLand Logistics' Laguna data center campus",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0Y0WGwtN3YwbG44VFVsYlFUNjgzbUoyT2M0UGhBOERWZ044Z0dMNjlPRDNENlRzcXdEbjJ3bnRUb2h4VU1WMGNxOXppUzQxTm52WEV0bW1BcGxVX3JKWEowODFWVEZUa0wtS2I0ZlA0cW1QMFRRaEN4MDE4OUt0bnNWd2VhalVzclhQdXdPTzhSMVMxTmd6ajNqT1pHR2ZlU0E0bg?oc=5",
+      "outlet": "Manila Standard",
+      "sources": [
+        {
+          "outlet": "Manila Standard",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0Y0WGwtN3YwbG44VFVsYlFUNjgzbUoyT2M0UGhBOERWZ044Z0dMNjlPRDNENlRzcXdEbjJ3bnRUb2h4VU1WMGNxOXppUzQxTm52WEV0bW1BcGxVX3JKWEowODFWVEZUa0wtS2I0ZlA0cW1QMFRRaEN4MDE4OUt0bnNWd2VhalVzclhQdXdPTzhSMVMxTmd6ajNqT1pHR2ZlU0E0bg?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-26T14:28:52.000Z",
+      "seenAt": "2026-12-26T20:25:34.817Z",
+      "panel": "capital",
+      "materiality": 2
+    },
     {
       "id": "ffc9977838f1e201",
       "title": "2027 AI Spending Forecasts Split From $1.2 Trillion to $1.7 Trillion as Cash Flow Turns Negative",
@@ -924,60 +972,6 @@
       "seenAt": "2026-12-25T00:42:13.116Z",
       "panel": "models",
       "materiality": 3
-    },
-    {
-      "id": "49f96cac760aef13",
-      "title": "AI company signs lease for $5.2 billion Odessa data center",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1pwNXdKY0pkVjVEUk5YTGZlVnFhNDgzMXMtV19WdUpPY1p5S2M5bnI1dVFMYk8zcG5UQ3FpYVBNU3BZSXlyd2d5VXdzUDZRV1lJempKOEp3OWpNU29BcDBza2diM1ZmQ1c1QVBETGlYekxOX1Fnb1piWUQ4VEpnM1NDUWJ4VFJyRldPUnV0M2QyalBjdjBVcFozekRja0pLMFg0V3NKcTdYelJBNF9FbkJaZTYyOTNxUXhNQ0RDZ1EzWDZOZ3NjSDNB?oc=5",
-      "outlet": "newswest9.com",
-      "sources": [
-        {
-          "outlet": "newswest9.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1pwNXdKY0pkVjVEUk5YTGZlVnFhNDgzMXMtV19WdUpPY1p5S2M5bnI1dVFMYk8zcG5UQ3FpYVBNU3BZSXlyd2d5VXdzUDZRV1lJempKOEp3OWpNU29BcDBza2diM1ZmQ1c1QVBETGlYekxOX1Fnb1piWUQ4VEpnM1NDUWJ4VFJyRldPUnV0M2QyalBjdjBVcFozekRja0pLMFg0V3NKcTdYelJBNF9FbkJaZTYyOTNxUXhNQ0RDZ1EzWDZOZ3NjSDNB?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-24T18:51:34.000Z",
-      "seenAt": "2026-12-25T11:46:37.276Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "f5fbe52820418de3",
-      "title": "Over 8.5 million developers use Google AI models monthly; Alphabet plans $190 billion capex: Sundar Pichai",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWpIaTBoN3ZRajExeWtQMFZNZDk5c1UtY29tWnY3TFV6Rzh4QVdfaVM1U3ZWNHVhSjBvSXRtbTRTcFUtTk1DdUhtb1RuRGU4NnVCM045UnNTWHZHbDY0djVqbi13NmdyYkZxQkVSSGYzamowSVE2SjRjb09LUk12UWJtSmRoSkN3SDgxRHFONkFhWFRlSGptQUVCOFpfa1ByZFNzcjhLS1dkVzdqYTBKS0dIYThNZG9CWlowMERQTVQyYmZBUzdCZQ?oc=5",
-      "outlet": "DD News",
-      "sources": [
-        {
-          "outlet": "DD News",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWpIaTBoN3ZRajExeWtQMFZNZDk5c1UtY29tWnY3TFV6Rzh4QVdfaVM1U3ZWNHVhSjBvSXRtbTRTcFUtTk1DdUhtb1RuRGU4NnVCM045UnNTWHZHbDY0djVqbi13NmdyYkZxQkVSSGYzamowSVE2SjRjb09LUk12UWJtSmRoSkN3SDgxRHFONkFhWFRlSGptQUVCOFpfa1ByZFNzcjhLS1dkVzdqYTBKS0dIYThNZG9CWlowMERQTVQyYmZBUzdCZQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-24T18:42:06.000Z",
-      "seenAt": "2026-12-25T11:46:37.276Z",
-      "panel": "capital",
-      "materiality": 2,
-      "metric": {
-        "id": "google-ai-developers",
-        "name": "Google AI developers",
-        "question": "How many developers use Google AI models monthly?",
-        "unit": "million develope"
-      }
-    },
-    {
-      "id": "f67d5aadad9b5d29",
-      "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5",
-      "outlet": "24/7 Wall St.",
-      "sources": [
-        {
-          "outlet": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-24T17:43:00.000Z",
-      "seenAt": "2026-12-24T19:14:00.482Z",
-      "panel": "valuations",
-      "materiality": 2
     }
   ]
 }
