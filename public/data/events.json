@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-25T18:58:53.090Z",
+  "updatedAt": "2026-12-26T00:33:02.042Z",
   "events": [
+    {
+      "id": "da04f7d290c51011",
+      "title": "EQT-backed AI firm Straive files $323m India IPO",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcVV6akZNOXozaXNQSUVSdGNhRUJEQ3FSU3FNMUZwUE1zNXpBQTNlbzdJQ2syZklVa2ZGLWh5S080TEpqVTltQUNUWjhCelVGZEpzaUdobG91NjdGaDFETzB6UGsxZVR0Y2RSb0J1UnlLcXRrdmVPQThaY2tFdXBmY1RqYk8?oc=5",
+      "outlet": "Tech in Asia",
+      "sources": [
+        {
+          "outlet": "Tech in Asia",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcVV6akZNOXozaXNQSUVSdGNhRUJEQ3FSU3FNMUZwUE1zNXpBQTNlbzdJQ2syZklVa2ZGLWh5S080TEpqVTltQUNUWjhCelVGZEpzaUdobG91NjdGaDFETzB6UGsxZVR0Y2RSb0J1UnlLcXRrdmVPQThaY2tFdXBmY1RqYk8?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-25T23:53:00.000Z",
+      "seenAt": "2026-12-26T00:33:02.042Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "b9d11c886656cae1",
+      "title": "Anthropic Got $117.6B in Cash, 1.37x SpaceX’s $85.7B IPO",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0d1bDdMZFFCdDRQUE1GNlEtZFRNdUlld3FGM05YZ2xuVDNFSXdrNG5VQVotanFXLUVDTkc5U1FVYW81YkREXzVTaWNiMjA3TDNJYUJlOGhWOExYZnBKcWdGOXNOQlk5VmVHRm9WNHV3SzMwdkR3MTFNb1lwOWwzNXhsVlJxdWV4WnBacWJsSlh6TlJqNjMxVmRnamxncE1ZRFZPT3ZUWlF1M3RHbDNn?oc=5",
+      "outlet": "FourWeekMBA",
+      "sources": [
+        {
+          "outlet": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0d1bDdMZFFCdDRQUE1GNlEtZFRNdUlld3FGM05YZ2xuVDNFSXdrNG5VQVotanFXLUVDTkc5U1FVYW81YkREXzVTaWNiMjA3TDNJYUJlOGhWOExYZnBKcWdGOXNOQlk5VmVHRm9WNHV3SzMwdkR3MTFNb1lwOWwzNXhsVlJxdWV4WnBacWJsSlh6TlJqNjMxVmRnamxncE1ZRFZPT3ZUWlF1M3RHbDNn?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-25T22:08:29.000Z",
+      "seenAt": "2026-12-26T00:33:02.042Z",
+      "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "1985ce53d50c2c50",
+      "title": "SB Energy IPO on Hold: $5-7B Is 3-4% of $176B of Capex",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHpieXRZc2UtLUI0OHk4ZUlOSFI1WnN3a1lrWEExZy10QmhjVU9sN2VGU09uVGNIajlEa3BNeE5MeVZKd3hpRmtpS0JmNHBFT2h3QWVuc0x0SzNLcU1IRmh6VHBkM2xoNHZObWxxaGU0TEFleE13ZVVNMUdnWnU3UUl4dHRnX2pnREE?oc=5",
+      "outlet": "FourWeekMBA",
+      "sources": [
+        {
+          "outlet": "FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHpieXRZc2UtLUI0OHk4ZUlOSFI1WnN3a1lrWEExZy10QmhjVU9sN2VGU09uVGNIajlEa3BNeE5MeVZKd3hpRmtpS0JmNHBFT2h3QWVuc0x0SzNLcU1IRmh6VHBkM2xoNHZObWxxaGU0TEFleE13ZVVNMUdnWnU3UUl4dHRnX2pnREE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-25T22:00:27.000Z",
+      "seenAt": "2026-12-26T00:33:02.042Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
     {
       "id": "a12dbb23f4612544",
       "title": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg",
@@ -18,6 +66,22 @@
       "materiality": 2
     },
     {
+      "id": "07ed50e674b36b86",
+      "title": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg (SFTBY)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWhXR1dxWGdrYktJNkdMMDRPV29mUU83TXF1dW5PbHg3ckpUYnF3dHl6MzhOWE9KVW92MjR4MFg1RkdyMF9vVlZYSkNucDNxNGgwbGVyZkR0ODFBd0Y5cW5pUFdrTF9rYkVRYkh5X080U0dja2NjVTdDX2hJelhfQWlXS1N4YlJfWkZKQWU1NVpiRjVOMWExOVZVU211Vk8xcVl6YlYtVDdjRHN4?oc=5",
+      "outlet": "Seeking Alpha",
+      "sources": [
+        {
+          "outlet": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWhXR1dxWGdrYktJNkdMMDRPV29mUU83TXF1dW5PbHg3ckpUYnF3dHl6MzhOWE9KVW92MjR4MFg1RkdyMF9vVlZYSkNucDNxNGgwbGVyZkR0ODFBd0Y5cW5pUFdrTF9rYkVRYkh5X080U0dja2NjVTdDX2hJelhfQWlXS1N4YlJfWkZKQWU1NVpiRjVOMWExOVZVU211Vk8xcVl6YlYtVDdjRHN4?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-25T17:22:38.000Z",
+      "seenAt": "2026-12-26T00:33:02.042Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
       "id": "d6f8b52ee22b0e0f",
       "title": "Anthropic Stock (ANT) Up 89% Since Its $83 IPO; Added $990B",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTRaNE4zaDBtUHN0N3pDVDUxTUczWXZwMWZUa1dwWmlna2VFaGtTWllDOVJUU2RHREVoZFJHdlZRZmFwa0Z2cHVWMDJVcURheVZ1dFhXSXpNbDVBNW95eUd0T3pCMHprUDJzVVRTUVJiaEtiaF84ZlA2c2pQdXRPTUhLMUh3VmtCcHkya0dXVWxSN3Fm?oc=5",
@@ -31,6 +95,22 @@
       "publishedAt": "2026-12-25T16:30:47.000Z",
       "seenAt": "2026-12-25T18:58:53.090Z",
       "panel": "markets",
+      "materiality": 2
+    },
+    {
+      "id": "82b4783bf6cddf84",
+      "title": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNmJEbTR5MmtfeGE5MXhlZXd5Ujc3YXBxQVUtSUdrOWxSQ1N2QmRMdkRzVlRadGJCbENsX2dtLWhtTjh2a2dVOHkxOERDUzFQSWZoTktFdExqdGhpbTVNMkNiY3RrUG12QXd0UEJheExoNjd5WWZGb25MU1haUW9jUDU2V0k1b2lUODFZdzRfM3NxcDRvZGZOUDNEamd2RVJJUy1TVEltck5yR25ZNHdOU3djRVZrVjg5U3V3LUxrbGlxYzJXUExJT0ZjM19KY1RsdXhJNldRM1c1STlJVmdWSXBJc1ZkYWVWRXA1RQ?oc=5",
+      "outlet": "The Motley Fool",
+      "sources": [
+        {
+          "outlet": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNmJEbTR5MmtfeGE5MXhlZXd5Ujc3YXBxQVUtSUdrOWxSQ1N2QmRMdkRzVlRadGJCbENsX2dtLWhtTjh2a2dVOHkxOERDUzFQSWZoTktFdExqdGhpbTVNMkNiY3RrUG12QXd0UEJheExoNjd5WWZGb25MU1haUW9jUDU2V0k1b2lUODFZdzRfM3NxcDRvZGZOUDNEamd2RVJJUy1TVEltck5yR25ZNHdOU3djRVZrVjg5U3V3LUxrbGlxYzJXUExJT0ZjM19KY1RsdXhJNldRM1c1STlJVmdWSXBJc1ZkYWVWRXA1RQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-25T15:22:01.000Z",
+      "seenAt": "2026-12-26T00:33:02.042Z",
+      "panel": "capital",
       "materiality": 2
     },
     {
@@ -62,6 +142,22 @@
       ],
       "publishedAt": "2026-12-25T14:31:23.000Z",
       "seenAt": "2026-12-25T18:58:53.090Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "a3e85f0c7c5c90a3",
+      "title": "EQT-backed Straive files for $323m India IPO as AI services revenue grows, but profit declines",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVJFa04zWXVyOEJFZkpaR2tSMVduSm1STmR4aFRZZFVfaHdTNUlrcmROMkJkUFRYblRqRnVacldrQl9UZE56Y2Fjek1lWWYteHpEX0FVaV9XQlkzLVN6UW9zcDJobDZZX3JPbW42ZkpwY05ZWDRiRThqY1dQQVRPMFZNNHZSeHhDWE5pSmlTeUhESEw2TDJXZzdTM3ZMOHVrQ0l5X1ZvZjFfUG1kdTJuTUJYZGNEMUl5?oc=5",
+      "outlet": "Tekedia",
+      "sources": [
+        {
+          "outlet": "Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVJFa04zWXVyOEJFZkpaR2tSMVduSm1STmR4aFRZZFVfaHdTNUlrcmROMkJkUFRYblRqRnVacldrQl9UZE56Y2Fjek1lWWYteHpEX0FVaV9XQlkzLVN6UW9zcDJobDZZX3JPbW42ZkpwY05ZWDRiRThqY1dQQVRPMFZNNHZSeHhDWE5pSmlTeUhESEw2TDJXZzdTM3ZMOHVrQ0l5X1ZvZjFfUG1kdTJuTUJYZGNEMUl5?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-25T14:09:17.000Z",
+      "seenAt": "2026-12-26T00:33:02.042Z",
       "panel": "valuations",
       "materiality": 2
     },
@@ -99,6 +195,22 @@
       "publishedAt": "2026-12-25T13:56:00.000Z",
       "seenAt": "2026-12-25T18:58:53.090Z",
       "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "a85659f91205f742",
+      "title": "EQT-Backed Straive Files for 30 Billion Rupee India IPO, All Proceeds to Go to Sellers",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qTE1TaGtvRk9SazBSQ0ZSN0NLZDBaSTZCMXlyWjZTUElkU2g3YzRUYXV0NFYtUW5POXNhUmhhbjNJSGJLTFRxVEZpR2NPOUlRaU1pcDQ4ODkxMmh1Qm5xRnZmbXk3YVdwS0lBVlZyZ0hTQ2kwakE?oc=5",
+      "outlet": "BigGo Finance",
+      "sources": [
+        {
+          "outlet": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qTE1TaGtvRk9SazBSQ0ZSN0NLZDBaSTZCMXlyWjZTUElkU2g3YzRUYXV0NFYtUW5POXNhUmhhbjNJSGJLTFRxVEZpR2NPOUlRaU1pcDQ4ODkxMmh1Qm5xRnZmbXk3YVdwS0lBVlZyZ0hTQ2kwakE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-25T13:55:00.000Z",
+      "seenAt": "2026-12-26T00:33:02.042Z",
+      "panel": "valuations",
       "materiality": 2
     },
     {
@@ -458,6 +570,22 @@
       ],
       "publishedAt": "2026-12-24T23:58:11.000Z",
       "seenAt": "2026-12-25T18:58:53.090Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
+      "id": "cd2732cd8ec3e82b",
+      "title": "St. Joseph County farmer feels betrayed as $13 billion data center is proposed next to her land",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFRRMkh3eFhoTVpiZHNqNm5QQzYzdVhweDBmNF9idVpocHhrRkpkNEhtbi1wWlZlZDFsR0x5c3JRSjQ0NnBWb2NWclR3Qlh5THNYVElqOFVwYUFCOUNXSlk2Y3B1TlpuX2xZa1Npb29EeTNFNnh4NHRJMkh4cnZQSGZmMTd0UmEzM0JweGNDZVB5dW9LU3YzNlp5OFFLVnBBeEV6UWFhSWMtd3ppakpDQ2RQemFBWkhTMlk1UGM3eW1ld2Rt?oc=5",
+      "outlet": "WNDU",
+      "sources": [
+        {
+          "outlet": "WNDU",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFRRMkh3eFhoTVpiZHNqNm5QQzYzdVhweDBmNF9idVpocHhrRkpkNEhtbi1wWlZlZDFsR0x5c3JRSjQ0NnBWb2NWclR3Qlh5THNYVElqOFVwYUFCOUNXSlk2Y3B1TlpuX2xZa1Npb29EeTNFNnh4NHRJMkh4cnZQSGZmMTd0UmEzM0JweGNDZVB5dW9LU3YzNlp5OFFLVnBBeEV6UWFhSWMtd3ppakpDQ2RQemFBWkhTMlk1UGM3eW1ld2Rt?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-24T23:38:00.000Z",
+      "seenAt": "2026-12-26T00:33:02.042Z",
       "panel": "energy",
       "materiality": 2
     },
@@ -849,134 +977,6 @@
       "publishedAt": "2026-12-24T00:35:34.000Z",
       "seenAt": "2026-12-24T00:46:44.111Z",
       "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "6a7db3e36e363b40",
-      "title": "$13 billion data center campus proposed in St. Joseph County",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX2lRUHdrT2NuVW9YYlJmektsdHVDN2ZrMWNEZGRHM291R19uSFA5V2RycTExUjBNRVFJWVVDcHBSYmJoWW1aeEQ2cWpTUW1JaktVYmpCTXN6ZjhqYlZFWDBTdjc3TFFJTVdOTkhMTXZQUlRhYThQcTdqbXY0ZkFRU2VBVXUxSG0wOUxYZ3JwR0VzRklfZTVPNzZB?oc=5",
-      "outlet": "WNDU",
-      "sources": [
-        {
-          "outlet": "WNDU",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX2lRUHdrT2NuVW9YYlJmektsdHVDN2ZrMWNEZGRHM291R19uSFA5V2RycTExUjBNRVFJWVVDcHBSYmJoWW1aeEQ2cWpTUW1JaktVYmpCTXN6ZjhqYlZFWDBTdjc3TFFJTVdOTkhMTXZQUlRhYThQcTdqbXY0ZkFRU2VBVXUxSG0wOUxYZ3JwR0VzRklfZTVPNzZB?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T23:31:00.000Z",
-      "seenAt": "2026-12-24T00:46:44.111Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "a5dd8353bedbc8c6",
-      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1lOTnYyMy12ODF5YnFuQXQ1ZVk3UHgyeC1YdGVGOWRoTE5BSTdnTWF0WnpON2hSLThTVG9Ob1hCQnFoSVRoT1FKcmcxOHp3VE5OeHdhOTVvdmFERklZV0otR19NRzQyZ0t0azdKS0VLOTl4azlIVXJFZC1WMXRqZGZQdVRCSHlKM2JqVm1KVWhzU1Uxa2twQWtLMXpFdzlJTFlubE5fY0FxTmx6cFB6aUt4X0ZYLVl5WDJTbmRn?oc=5",
-      "outlet": "SiliconANGLE",
-      "sources": [
-        {
-          "outlet": "SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1lOTnYyMy12ODF5YnFuQXQ1ZVk3UHgyeC1YdGVGOWRoTE5BSTdnTWF0WnpON2hSLThTVG9Ob1hCQnFoSVRoT1FKcmcxOHp3VE5OeHdhOTVvdmFERklZV0otR19NRzQyZ0t0azdKS0VLOTl4azlIVXJFZC1WMXRqZGZQdVRCSHlKM2JqVm1KVWhzU1Uxa2twQWtLMXpFdzlJTFlubE5fY0FxTmx6cFB6aUt4X0ZYLVl5WDJTbmRn?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T23:24:00.000Z",
-      "seenAt": "2026-12-24T00:46:44.111Z",
-      "panel": "other",
-      "materiality": 2
-    },
-    {
-      "id": "6844c2e673950bd8",
-      "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHFJdXVyaEpEUW5LdGhjWTNjd1pSY0FDeGdtUFN4N1NFamxnN2tCMnJOMlZBa1hnMXdSNEduX1hJbjRCNlQzQVNKTDk0dTJPeC13RXNlZkNUNTJleEppVDhoUjFTc0hHWWtLeWN4YlNHS3lHX3k4S3lCb0FHaXd4a1ozNGUzT3RnTVpOTURjTWFsZ3oxS0tnYmJ3?oc=5",
-      "outlet": "Yahoo Finance",
-      "sources": [
-        {
-          "outlet": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHFJdXVyaEpEUW5LdGhjWTNjd1pSY0FDeGdtUFN4N1NFamxnN2tCMnJOMlZBa1hnMXdSNEduX1hJbjRCNlQzQVNKTDk0dTJPeC13RXNlZkNUNTJleEppVDhoUjFTc0hHWWtLeWN4YlNHS3lHX3k4S3lCb0FHaXd4a1ozNGUzT3RnTVpOTURjTWFsZ3oxS0tnYmJ3?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T23:15:36.000Z",
-      "seenAt": "2026-12-24T11:55:35.003Z",
-      "panel": "markets",
-      "materiality": 2
-    },
-    {
-      "id": "339c79753cf0e04c",
-      "title": "OpenAI Faces $90B 2027 Compute Bill, Pressuring IPO Push",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSE9qX2FSOWY2QTh3cmVCeTJHeXV2bDhQUk1IWXAzMTl6dk5TWWxiamUzbF90QXRrZTdwZk9hRXkwOGdoYzNsSDJvMUh6LXJobDlqZ0pDMUJSTVRjejRfVXZjaUZwdFk1eVU2ZzZWSHpYcXhUVkFrc0EtREg0WlVsZ1pvZlRMdzVk?oc=5",
-      "outlet": "AI Weekly",
-      "sources": [
-        {
-          "outlet": "AI Weekly",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSE9qX2FSOWY2QTh3cmVCeTJHeXV2bDhQUk1IWXAzMTl6dk5TWWxiamUzbF90QXRrZTdwZk9hRXkwOGdoYzNsSDJvMUh6LXJobDlqZ0pDMUJSTVRjejRfVXZjaUZwdFk1eVU2ZzZWSHpYcXhUVkFrc0EtREg0WlVsZ1pvZlRMdzVk?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T22:59:16.000Z",
-      "seenAt": "2026-12-24T00:46:44.111Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "c6abc8bf46923e74",
-      "title": "The Information: OpenAI Faces $90B+ 2027 Compute Bill and $120B-$160B in 2028, Fueling First-Half IPO Push",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdko4MHdaTVh1ZmhLcFFuaGp4OU5EbmJxLTEyQ2piSEJ1X2dPcDN6TFhaUjFyUDhQOWdBcUFhaXAwMUYwZlo2UjdUT0RpSnFBYV9DWHI5Zlhkak51VXFwRTdUNXNpb2tMRnpSbk44QmExcHRfNjNZQ05pTmNzZE1PakZxTGowLUJlN0dfZEdxa0NCX2JPN2F1Sm5oVG94R0Qy?oc=5",
-      "outlet": "AI Weekly",
-      "sources": [
-        {
-          "outlet": "AI Weekly",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdko4MHdaTVh1ZmhLcFFuaGp4OU5EbmJxLTEyQ2piSEJ1X2dPcDN6TFhaUjFyUDhQOWdBcUFhaXAwMUYwZlo2UjdUT0RpSnFBYV9DWHI5Zlhkak51VXFwRTdUNXNpb2tMRnpSbk44QmExcHRfNjNZQ05pTmNzZE1PakZxTGowLUJlN0dfZEdxa0NCX2JPN2F1Sm5oVG94R0Qy?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T22:59:16.000Z",
-      "seenAt": "2026-12-24T11:55:35.003Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "ae3b5eb6107d0457",
-      "title": "Construction on the data center campus had been paused for about a month due to improper permitting. See link below ⬇️ 📸 Provided by Van Buren Township",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVVE2YkFhTVQ1OV9XaklLcUF0eExINWd5ejREblBXSS1TOENlNnEtWE1UY2lFbm5ZWFpCNURDV1VfOTc1WGRpNkREOGRPU0Z5ZmxFVUNtQnBralFvTlJVMl80V2JfS0ZvZ3MxXzhOWm0zZU1PR19OOG5TRjN5bmM3dlFOcldfcm9rWjcyb19Ic195UjhyaDFRc1VVQkxYYjhYeGlwOVQzbFV6bFRsRzUwZ0tET0YxNXdKYXVBaVJvdUc3WkJ0aWY5b2ZnN0ZPcmoxeW53T1B2WUhnMFlHanc?oc=5",
-      "outlet": "Facebook",
-      "sources": [
-        {
-          "outlet": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVVE2YkFhTVQ1OV9XaklLcUF0eExINWd5ejREblBXSS1TOENlNnEtWE1UY2lFbm5ZWFpCNURDV1VfOTc1WGRpNkREOGRPU0Z5ZmxFVUNtQnBralFvTlJVMl80V2JfS0ZvZ3MxXzhOWm0zZU1PR19OOG5TRjN5bmM3dlFOcldfcm9rWjcyb19Ic195UjhyaDFRc1VVQkxYYjhYeGlwOVQzbFV6bFRsRzUwZ0tET0YxNXdKYXVBaVJvdUc3WkJ0aWY5b2ZnN0ZPcmoxeW53T1B2WUhnMFlHanc?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T22:00:26.000Z",
-      "seenAt": "2026-12-24T00:46:44.111Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "8748d840234a7921",
-      "title": "Construction on the data center campus had been paused for about a month due to improper permitting. See link below ⬇️ 📸 Provided by Van Buren Township",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcGF4OWxSM0Y3VEJLWGtUVzh4MFJCaWpLcDRGR3phSTJhZmtNUFZRZTVCN2JfRGhwdnJDbnFIRWlxUDl6ZmN5R3pNc196dVdEYnBEOC1FdjNTeTZCT3V1MDNlOWFXaWpnUXFKdUJVRHFsNVJXN1J4QnFBWk9WbmI0Z2lTZV9oZ0lScnhiUlZIRFNLU2V3M0l1bTR0bGtVdXdtMzV5VFJfbENZUEM5OWY4bDhaa3VjYl9rRXBxRFNlOVl0cS1OX00wYWVsNVpVTDRJaTk4em1IdXJTUEtQV0RN?oc=5",
-      "outlet": "Facebook",
-      "sources": [
-        {
-          "outlet": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcGF4OWxSM0Y3VEJLWGtUVzh4MFJCaWpLcDRGR3phSTJhZmtNUFZRZTVCN2JfRGhwdnJDbnFIRWlxUDl6ZmN5R3pNc196dVdEYnBEOC1FdjNTeTZCT3V1MDNlOWFXaWpnUXFKdUJVRHFsNVJXN1J4QnFBWk9WbmI0Z2lTZV9oZ0lScnhiUlZIRFNLU2V3M0l1bTR0bGtVdXdtMzV5VFJfbENZUEM5OWY4bDhaa3VjYl9rRXBxRFNlOVl0cS1OX00wYWVsNVpVTDRJaTk4em1IdXJTUEtQV0RN?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T22:00:26.000Z",
-      "seenAt": "2026-12-25T11:46:37.276Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "b30b2cd3b604be80",
-      "title": "Former coal mining site to host $6B data center campus",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ05iN3UyWE42SlFoTHJWay02dGp5djdFYWE0SzM5cUdjaWx5eFlwbjYtdEc5OEYxREhOTTRDWmlqeWZlaUp5dENoU185V3FTdGUwb044MFp1VERJVFRCVDEzS2tBbmxZcWV4OWlkMjJKUmY5Rms5UzR1UkNpMWJuUnFQcThZdG5pN00wNE1odm9qNkdXWmcwdzh3?oc=5",
-      "outlet": "The Business Journals",
-      "sources": [
-        {
-          "outlet": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ05iN3UyWE42SlFoTHJWay02dGp5djdFYWE0SzM5cUdjaWx5eFlwbjYtdEc5OEYxREhOTTRDWmlqeWZlaUp5dENoU185V3FTdGUwb044MFp1VERJVFRCVDEzS2tBbmxZcWV4OWlkMjJKUmY5Rms5UzR1UkNpMWJuUnFQcThZdG5pN00wNE1odm9qNkdXWmcwdzh3?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-23T20:24:00.000Z",
-      "seenAt": "2026-12-24T00:46:44.111Z",
-      "panel": "energy",
       "materiality": 2
     }
   ]
