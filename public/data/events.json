@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-26T20:25:34.817Z",
+  "updatedAt": "2026-12-26T23:59:55.509Z",
   "events": [
+    {
+      "id": "a4233eea201b96ce",
+      "title": "Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI?",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHRlYjc2YzhBQ3R3YVpRX0FxaFBNVXpndEJSMC1HS3pIamM0SkVKTGxTTXVoekJSLWtFU0RibE82TjIxemVEVlVFb281U1lKUlFuajZzRGtiNzNIQ2pYRHJFYlNrT0VBNUdJVXBTdEd3XzdRalZiZGNRVjRKSDFTUmZlNElDTXk2R2paUnpRTHczUW0wdS1SYktjeEZrTFBmUXRQWHhXaUxkVDJoTG56YmZqZXRubzhKQjh3MkpER3N4ZU1yX2VXdjZNZw?oc=5",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "outlet": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHRlYjc2YzhBQ3R3YVpRX0FxaFBNVXpndEJSMC1HS3pIamM0SkVKTGxTTXVoekJSLWtFU0RibE82TjIxemVEVlVFb281U1lKUlFuajZzRGtiNzNIQ2pYRHJFYlNrT0VBNUdJVXBTdEd3XzdRalZiZGNRVjRKSDFTUmZlNElDTXk2R2paUnpRTHczUW0wdS1SYktjeEZrTFBmUXRQWHhXaUxkVDJoTG56YmZqZXRubzhKQjh3MkpER3N4ZU1yX2VXdjZNZw?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-26T22:00:26.000Z",
+      "seenAt": "2026-12-26T23:59:55.509Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
+    {
+      "id": "fa7a535bf47261b2",
+      "title": "Abu Dhabi’s Open Innovation AI seeks $3 billion valuation in stake sale",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0UtWGN1V3ZVa0ROSGZ4RksyNUx5OWxxUFl2a2RabkN3ZW5GNGFoMGRYcUItbndoTDUwTG1oSUZaRGNVZXJtN2gxOFpXTjN5OHVpdmNuQ1RUYWwySHhGanVMenVrTnFaTjlzSkxjcDEtSGZoRTFORVoxTnkxYVZkNkdHcXh5X0JmSGJZUmF3?oc=5",
+      "outlet": "FWDstart",
+      "sources": [
+        {
+          "outlet": "FWDstart",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0UtWGN1V3ZVa0ROSGZ4RksyNUx5OWxxUFl2a2RabkN3ZW5GNGFoMGRYcUItbndoTDUwTG1oSUZaRGNVZXJtN2gxOFpXTjN5OHVpdmNuQ1RUYWwySHhGanVMenVrTnFaTjlzSkxjcDEtSGZoRTFORVoxTnkxYVZkNkdHcXh5X0JmSGJZUmF3?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-26T21:06:48.000Z",
+      "seenAt": "2026-12-26T23:59:55.509Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
     {
       "id": "a2c63a5590a1aa25",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -34,6 +66,22 @@
       "materiality": 2
     },
     {
+      "id": "040b37b67fe71f5d",
+      "title": "H2 Corporation Funding: ¥2.3 Billion Series A for Construction AI",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0Sk1iOS1meHhFblkweTQ3VWFiTFBkZ0h0dnpVdmVMU0tvWFZ6WjI2Vy1iZW94akgtenFFbjZFWnZEWFVCVTQ0Yy1HajNkbGFIS2dWNTZCMnZCRlJQZXdleVp3?oc=5",
+      "outlet": "AI Funding Tracker",
+      "sources": [
+        {
+          "outlet": "AI Funding Tracker",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0Sk1iOS1meHhFblkweTQ3VWFiTFBkZ0h0dnpVdmVMU0tvWFZ6WjI2Vy1iZW94akgtenFFbjZFWnZEWFVCVTQ0Yy1HajNkbGFIS2dWNTZCMnZCRlJQZXdleVp3?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-26T15:34:58.000Z",
+      "seenAt": "2026-12-26T23:59:55.509Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
       "id": "7d75f34548613e8d",
       "title": "PLDT unit to acquire AyalaLand Logistics' Laguna data center campus",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0Y0WGwtN3YwbG44VFVsYlFUNjgzbUoyT2M0UGhBOERWZ044Z0dMNjlPRDNENlRzcXdEbjJ3bnRUb2h4VU1WMGNxOXppUzQxTm52WEV0bW1BcGxVX3JKWEowODFWVEZUa0wtS2I0ZlA0cW1QMFRRaEN4MDE4OUt0bnNWd2VhalVzclhQdXdPTzhSMVMxTmd6ajNqT1pHR2ZlU0E0bg?oc=5",
@@ -63,6 +111,22 @@
       "publishedAt": "2026-12-26T14:26:15.000Z",
       "seenAt": "2026-12-26T15:15:09.684Z",
       "panel": "capital",
+      "materiality": 2
+    },
+    {
+      "id": "ae48ded95dbe439a",
+      "title": "UAE's Open Innovation AI weighs stake sale at $3 billion valuation",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1nbUFaWnoyWnE3SjUxYlJ5aXlWaXU2bEQxaTU2OXd3MkVpUmxtMVczdTFuSENLQzJyUXVuc3hYaw?oc=5",
+      "outlet": "jawlah.co",
+      "sources": [
+        {
+          "outlet": "jawlah.co",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1nbUFaWnoyWnE3SjUxYlJ5aXlWaXU2bEQxaTU2OXd3MkVpUmxtMVczdTFuSENLQzJyUXVuc3hYaw?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-26T14:07:00.000Z",
+      "seenAt": "2026-12-26T23:59:55.509Z",
+      "panel": "valuations",
       "materiality": 2
     },
     {
@@ -448,6 +512,22 @@
       "seenAt": "2026-12-26T00:33:02.042Z",
       "panel": "valuations",
       "materiality": 2
+    },
+    {
+      "id": "c91da3016c214a97",
+      "title": "Bitcoin Miners Reach 1.5 GW of Revenue-Generating AI Capacity",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVIwTldyYVdlUHNSWDVoLVBkVDYyQTNoSl9DcU5NbVRyQTNoVldxeE5vVVhTLVdWSll2UnRCZVlfajFpTnpFa2QtbklBZ1F0bUF2SXgtRXlvdmFZcUhWZ3UtR3dESG1uWHExcjEydG43Vl9OUm1RSlNrajNIRGhWOUNreWk3M2pXTGFZR3gzaE1kdW1rRklRSW80WXB6Vlk?oc=5",
+      "outlet": "TheEnergyMag",
+      "sources": [
+        {
+          "outlet": "TheEnergyMag",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVIwTldyYVdlUHNSWDVoLVBkVDYyQTNoSl9DcU5NbVRyQTNoVldxeE5vVVhTLVdWSll2UnRCZVlfajFpTnpFa2QtbklBZ1F0bUF2SXgtRXlvdmFZcUhWZ3UtR3dESG1uWHExcjEydG43Vl9OUm1RSlNrajNIRGhWOUNreWk3M2pXTGFZR3gzaE1kdW1rRklRSW80WXB6Vlk?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-25T14:05:14.000Z",
+      "seenAt": "2026-12-26T23:59:55.509Z",
+      "panel": "energy",
+      "materiality": 3
     },
     {
       "id": "4374cee4f4488397",
@@ -892,86 +972,6 @@
       "seenAt": "2026-12-25T18:58:53.090Z",
       "panel": "energy",
       "materiality": 2
-    },
-    {
-      "id": "cd2732cd8ec3e82b",
-      "title": "St. Joseph County farmer feels betrayed as $13 billion data center is proposed next to her land",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFRRMkh3eFhoTVpiZHNqNm5QQzYzdVhweDBmNF9idVpocHhrRkpkNEhtbi1wWlZlZDFsR0x5c3JRSjQ0NnBWb2NWclR3Qlh5THNYVElqOFVwYUFCOUNXSlk2Y3B1TlpuX2xZa1Npb29EeTNFNnh4NHRJMkh4cnZQSGZmMTd0UmEzM0JweGNDZVB5dW9LU3YzNlp5OFFLVnBBeEV6UWFhSWMtd3ppakpDQ2RQemFBWkhTMlk1UGM3eW1ld2Rt?oc=5",
-      "outlet": "WNDU",
-      "sources": [
-        {
-          "outlet": "WNDU",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFRRMkh3eFhoTVpiZHNqNm5QQzYzdVhweDBmNF9idVpocHhrRkpkNEhtbi1wWlZlZDFsR0x5c3JRSjQ0NnBWb2NWclR3Qlh5THNYVElqOFVwYUFCOUNXSlk2Y3B1TlpuX2xZa1Npb29EeTNFNnh4NHRJMkh4cnZQSGZmMTd0UmEzM0JweGNDZVB5dW9LU3YzNlp5OFFLVnBBeEV6UWFhSWMtd3ppakpDQ2RQemFBWkhTMlk1UGM3eW1ld2Rt?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-24T23:38:00.000Z",
-      "seenAt": "2026-12-26T00:33:02.042Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "8f29a47d09e73957",
-      "title": "AI Data Centers Push US Power Demand Growth to 3%, Triggering Grid Investment Wave",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UV3BhcDV1RzNkT3dhVkw5VjIwYk0tR0NycFVKU0NmWTVxWU54OGdMMmlQakE0TnV1czdyTkNoeUlfXy10LVZ3b1Y5MEdfYktscnBOSEFfbjlRYjA1cnlCeC1jbU1tWldUZEUwd2ZPTWUtZFRYRWc?oc=5",
-      "outlet": "BigGo Finance",
-      "sources": [
-        {
-          "outlet": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UV3BhcDV1RzNkT3dhVkw5VjIwYk0tR0NycFVKU0NmWTVxWU54OGdMMmlQakE0TnV1czdyTkNoeUlfXy10LVZ3b1Y5MEdfYktscnBOSEFfbjlRYjA1cnlCeC1jbU1tWldUZEUwd2ZPTWUtZFRYRWc?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-24T22:55:26.000Z",
-      "seenAt": "2026-12-25T00:42:13.116Z",
-      "panel": "energy",
-      "materiality": 2
-    },
-    {
-      "id": "35d502827ee98af3",
-      "title": "OpenAI's Sam Altman calls for federal agency to regulate AI",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mYy1UNUxlN2lxSWFvcHhZamFYSmo3MEhjVWFwSGV6VmJuS1dfeVlFSUtnb09ZZEsxbExEWkZ3czR3MVFkV3JYVVU2aHNQdlhLZWc?oc=5",
-      "outlet": "ABC7 Bay Area",
-      "sources": [
-        {
-          "outlet": "ABC7 Bay Area",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mYy1UNUxlN2lxSWFvcHhZamFYSmo3MEhjVWFwSGV6VmJuS1dfeVlFSUtnb09ZZEsxbExEWkZ3czR3MVFkV3JYVVU2aHNQdlhLZWc?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-24T21:26:25.000Z",
-      "seenAt": "2026-12-25T00:42:13.116Z",
-      "panel": "other",
-      "materiality": 2
-    },
-    {
-      "id": "1a98dd2a79aec09b",
-      "title": "'I'm going to sign it': Trump backs bill tightening AI chip exports to China despite trade concerns",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeDZCRG0tTnE4M2pjVVRvX0tqZTJZMzJZN0R4SnA3MUtmRTJlblFMMXFremFfV3l1ZjJRM1lGUHdrOXJhdXlXVTVxODI4M3htWWlKZndPTEJRRzhEd2RiV25EWVV4OEM1NXlqY3lDTXlKa2hOQjNta2s5ZE96Z2NwM3RNV1hneHN0eFhoeGlMbVJKQ2tVSENDUXhwUHBWWFh2bWY3TDMyOHE1RndxYTlFOUtoT2ZVcUN6SEVRa3NvT3N0S3E0NmMzajR6QjZNVy1QZnR6dDMyVdIB3AFBVV95cUxQSjY1U0pTeVJpN19HRk9wN01rWmwxYVE5cnhMc2pGVlJORVN6d1VxRl9MbFdnYjRldFJYNWxiZ0hONUVhWEl2c0hmZFFlcEJkRnZ3REl0cTdsbm1fZzJtQTZoazlEa2JxZFNLaU5ieHJQeElDN1JaNkFfZS1wVW5FSE95VkZCSHc3d19QT01IR3pobDE1WHZwNTFkQ1ptNnhfNU4xX21IV0FwTjBneG5NcjBDNVozOHpZbGM4bHlCdlZ6NkFHeWVVWEFCXzE1bExpTzdNVXpLdkwxWFI2?oc=5",
-      "outlet": "Firstpost",
-      "sources": [
-        {
-          "outlet": "Firstpost",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeDZCRG0tTnE4M2pjVVRvX0tqZTJZMzJZN0R4SnA3MUtmRTJlblFMMXFremFfV3l1ZjJRM1lGUHdrOXJhdXlXVTVxODI4M3htWWlKZndPTEJRRzhEd2RiV25EWVV4OEM1NXlqY3lDTXlKa2hOQjNta2s5ZE96Z2NwM3RNV1hneHN0eFhoeGlMbVJKQ2tVSENDUXhwUHBWWFh2bWY3TDMyOHE1RndxYTlFOUtoT2ZVcUN6SEVRa3NvT3N0S3E0NmMzajR6QjZNVy1QZnR6dDMyVdIB3AFBVV95cUxQSjY1U0pTeVJpN19HRk9wN01rWmwxYVE5cnhMc2pGVlJORVN6d1VxRl9MbFdnYjRldFJYNWxiZ0hONUVhWEl2c0hmZFFlcEJkRnZ3REl0cTdsbm1fZzJtQTZoazlEa2JxZFNLaU5ieHJQeElDN1JaNkFfZS1wVW5FSE95VkZCSHc3d19QT01IR3pobDE1WHZwNTFkQ1ptNnhfNU4xX21IV0FwTjBneG5NcjBDNVozOHpZbGM4bHlCdlZ6NkFHeWVVWEFCXzE1bExpTzdNVXpLdkwxWFI2?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-24T19:36:13.000Z",
-      "seenAt": "2026-12-25T00:42:13.116Z",
-      "panel": "china",
-      "materiality": 2
-    },
-    {
-      "id": "ba816042faccdec0",
-      "title": "OpenAI model GPT-6.3 Astra leads Vending-Bench 3 experiment with $73,000 valuation",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMEZ0V0dLczk2c3cwdloxZklCLVpLS05ZelJFQzdQblNCQlVrRlQ4SzFLNFBlVzUzb0JPTnZadW1qUkh0TTRIVjAwTXZVdXJEMGpHWTE2aU9JT3ZUX21nQ0hsa2tET1pwZTZJYUpBSTB6cEZ2OHJNUkJqMXJwbEI1ejZfa0pfS1NlNE5QYW9ZWmlET1VDNGtPTEpiZ0VTQ1hWY2ZCUzFKRXg1VF9YdXk0YUVzSnRKR2xaWnfSAb8BQVVfeXFMTmtaZzE4ZDFzSEZwa0tiQnV2S2ozZUhlYVdxYmU0TlNVSXdYaXEwWDBvMmgtd1IyNFhLd2FaRmdnbi1kSnhSV0xZcEF4Y0Z6bnFMdlQ4YlBCSnd0NjZkeU91clBzRU80LVF1MkNQdDI2RXhTNS1uaEN2VUdXeFZ6NjNJd0g2OFQyZlR3Q08tTDJDeDhiT3lkc1paMTFoSVBYVnhCX3pUUTlpVkpHMS0zdExVbGFsQll3OS1GU29lTlk?oc=5",
-      "outlet": "TechGig",
-      "sources": [
-        {
-          "outlet": "TechGig",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMEZ0V0dLczk2c3cwdloxZklCLVpLS05ZelJFQzdQblNCQlVrRlQ4SzFLNFBlVzUzb0JPTnZadW1qUkh0TTRIVjAwTXZVdXJEMGpHWTE2aU9JT3ZUX21nQ0hsa2tET1pwZTZJYUpBSTB6cEZ2OHJNUkJqMXJwbEI1ejZfa0pfS1NlNE5QYW9ZWmlET1VDNGtPTEpiZ0VTQ1hWY2ZCUzFKRXg1VF9YdXk0YUVzSnRKR2xaWnfSAb8BQVVfeXFMTmtaZzE4ZDFzSEZwa0tiQnV2S2ozZUhlYVdxYmU0TlNVSXdYaXEwWDBvMmgtd1IyNFhLd2FaRmdnbi1kSnhSV0xZcEF4Y0Z6bnFMdlQ4YlBCSnd0NjZkeU91clBzRU80LVF1MkNQdDI2RXhTNS1uaEN2VUdXeFZ6NjNJd0g2OFQyZlR3Q08tTDJDeDhiT3lkc1paMTFoSVBYVnhCX3pUUTlpVkpHMS0zdExVbGFsQll3OS1GU29lTlk?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-24T19:18:45.000Z",
-      "seenAt": "2026-12-25T00:42:13.116Z",
-      "panel": "models",
-      "materiality": 3
     }
   ]
 }
