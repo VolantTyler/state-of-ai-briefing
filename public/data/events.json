@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-27T15:37:41.701Z",
+  "updatedAt": "2026-12-27T20:58:57.690Z",
   "events": [
+    {
+      "id": "4db6bf4f06ceae3e",
+      "title": "New York City eyes $7.5 billion tax windfall as Anthropic IPO brings in $60 million in a single day | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUzIzNjhyQ3YyOUlnTFdZckloREpkRF9hZUFpZUphN0hjbzZlZE5JTHNMNkJ0N29CZlBSeVhVYk1id1JwNU1sOWY2aVVWTXM2cTI4X0MxNUEySXVJa3JnM05GMlRTQlBrMV9aX1laUFZzRU4xSXM0b2ljS1dXRmVOd2c1NTZPU3YtbFVYNG9pMEcwSU1hVVRwY2N2LWpvQWtvenpZZVBHcnJpRzdzU0F5M1BWc212YWptUEdLWnFURlhaa045cjBVaEVTSEl4YXN5T1lPcEV4eVRhWkhsQ09HZzVPR3dHSnhrQm9oVTVESGZFTTFvbWdiZjV5X2fSAYICQVVfeXFMTVVWY1hqT0RsZEpFc1J5TGVqLTdtcHBRdC1YVDk2Nmp1NmJoTFozRld1SVlmSDBYR0ljdHRmV1lxVHh5MmhEWlI0RzZqT1E3VmREZjZEVEdjMmJUNnhGV3J0YnNfTlpTMUlIb1lSU0JvUjBQbk5TVl9jYktGX0ZnSXVlSFo5aHg5cmpqSmdtWDRqV2U0WlVFcEdhNjNCMlh2ZjJMT3FrMS1XYmdUZU1zVlBoaGVLeUsyYm91cUdDQlZESVBDTFFoSUFwalJ0VTRidy1TdUk0UVM0SUNFSXVFdTRvdEJsS05JU3EzZnA1NWpaZ25DcW5iYVg0RE96MzFEcDdR?oc=5",
+      "outlet": "Hindustan Times",
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUzIzNjhyQ3YyOUlnTFdZckloREpkRF9hZUFpZUphN0hjbzZlZE5JTHNMNkJ0N29CZlBSeVhVYk1id1JwNU1sOWY2aVVWTXM2cTI4X0MxNUEySXVJa3JnM05GMlRTQlBrMV9aX1laUFZzRU4xSXM0b2ljS1dXRmVOd2c1NTZPU3YtbFVYNG9pMEcwSU1hVVRwY2N2LWpvQWtvenpZZVBHcnJpRzdzU0F5M1BWc212YWptUEdLWnFURlhaa045cjBVaEVTSEl4YXN5T1lPcEV4eVRhWkhsQ09HZzVPR3dHSnhrQm9oVTVESGZFTTFvbWdiZjV5X2fSAYICQVVfeXFMTVVWY1hqT0RsZEpFc1J5TGVqLTdtcHBRdC1YVDk2Nmp1NmJoTFozRld1SVlmSDBYR0ljdHRmV1lxVHh5MmhEWlI0RzZqT1E3VmREZjZEVEdjMmJUNnhGV3J0YnNfTlpTMUlIb1lSU0JvUjBQbk5TVl9jYktGX0ZnSXVlSFo5aHg5cmpqSmdtWDRqV2U0WlVFcEdhNjNCMlh2ZjJMT3FrMS1XYmdUZU1zVlBoaGVLeUsyYm91cUdDQlZESVBDTFFoSUFwalJ0VTRidy1TdUk0UVM0SUNFSXVFdTRvdEJsS05JU3EzZnA1NWpaZ25DcW5iYVg0RE96MzFEcDdR?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-27T18:50:46.000Z",
+      "seenAt": "2026-12-27T20:58:57.690Z",
+      "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "83390e71feb5ff73",
+      "title": "Anthropic's record-breaking $1.5 trillion IPO puts CEO Dario Amodei's warning on AI risks in spotlight | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTUl5cXpFbXJuRUkwRW8xVmRwQzJyQWVJSTJnLUlHeWlLWnl1N0N4Q19LNUhHeUZiU0tZQ0IwQmd0cUxtZXpqM1NnNDNhZXRLQTUzVmEzYzgzbFdhOXRRM3p2S3laSGFFb09yaXViblZOTlBsQjVXcFUyTVAyZ19rNnRzY2FkR1ZnUGlPdXpPRjI0cEwxUzJNcU82SVFhX1luU2tzRWlJZ1BJdnF0ekFfTWUxYU5NcE5lNXJQTWJqb1ZicUQ3NGdKRTRfY0NwNm43bldvRnMtLXRfTkhtc3pmNk5kbWNMNXkwNlQ0eFo4aTNnaW9YR1BkaUI1WndRWkXSAYQCQVVfeXFMTWtUTkpSMGlBcVlsRTRHcEl1eVZDMDdGQjdhM0U4VXhpS2R0T19PZHQ5TTEydi1xYVRuUVpfV29waWhXc1NLeWV0Q1RXenJhNmVqblpOTjhKRTRmekZHTjZMUEN5c3FzREZ5TXVQQzZxcXhtMjVWNWhRV3dSSXl4WU9jM1AzZ0RNUzhuemFHSDc5WkxXZXV1Ui04RFR6bFVlUGRyR2d0RmFTZzNXUVNxTGdXZVdwVjVXVmRyVVNXYkV5c3NtdVJ1dDFzcDU0aWwwR0JHUVh5QTc0OWN2RDJ3R1AtSHZwVVRMNktyS1NIc055OGlxRFpxWWpoaDlCelcxdzFSZ24?oc=5",
+      "outlet": "Hindustan Times",
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTUl5cXpFbXJuRUkwRW8xVmRwQzJyQWVJSTJnLUlHeWlLWnl1N0N4Q19LNUhHeUZiU0tZQ0IwQmd0cUxtZXpqM1NnNDNhZXRLQTUzVmEzYzgzbFdhOXRRM3p2S3laSGFFb09yaXViblZOTlBsQjVXcFUyTVAyZ19rNnRzY2FkR1ZnUGlPdXpPRjI0cEwxUzJNcU82SVFhX1luU2tzRWlJZ1BJdnF0ekFfTWUxYU5NcE5lNXJQTWJqb1ZicUQ3NGdKRTRfY0NwNm43bldvRnMtLXRfTkhtc3pmNk5kbWNMNXkwNlQ0eFo4aTNnaW9YR1BkaUI1WndRWkXSAYQCQVVfeXFMTWtUTkpSMGlBcVlsRTRHcEl1eVZDMDdGQjdhM0U4VXhpS2R0T19PZHQ5TTEydi1xYVRuUVpfV29waWhXc1NLeWV0Q1RXenJhNmVqblpOTjhKRTRmekZHTjZMUEN5c3FzREZ5TXVQQzZxcXhtMjVWNWhRV3dSSXl4WU9jM1AzZ0RNUzhuemFHSDc5WkxXZXV1Ui04RFR6bFVlUGRyR2d0RmFTZzNXUVNxTGdXZVdwVjVXVmRyVVNXYkV5c3NtdVJ1dDFzcDU0aWwwR0JHUVh5QTc0OWN2RDJ3R1AtSHZwVVRMNktyS1NIc055OGlxRFpxWWpoaDlCelcxdzFSZ24?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-27T17:44:41.000Z",
+      "seenAt": "2026-12-27T20:58:57.690Z",
+      "panel": "valuations",
+      "materiality": 3
+    },
     {
       "id": "6aa448f6e16e35f6",
       "title": "SoftBank pauses SB Energy IPO, stalling $1.5B Nvidia share purchase",
@@ -15,6 +47,22 @@
       "publishedAt": "2026-12-27T15:25:06.000Z",
       "seenAt": "2026-12-27T15:37:41.701Z",
       "panel": "valuations",
+      "materiality": 2
+    },
+    {
+      "id": "c0776ea940535004",
+      "title": "JPMorgan Chase Calculates a $930 Billion Cash Flow Black Hole for AI Giants, Filling the Gap Relies on SpaceX?",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01bGs5dThDOXhWQlctdlZ0YThXXzVNZ2FTX0ZEVzllMW1pdmtLZ0FPLUJBczA5Ml9Bc1lWRzdkczcxdnIzRDAxdlA1aXRTa0ZhalE?oc=5",
+      "outlet": "Longbridge",
+      "sources": [
+        {
+          "outlet": "Longbridge",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01bGs5dThDOXhWQlctdlZ0YThXXzVNZ2FTX0ZEVzllMW1pdmtLZ0FPLUJBczA5Ml9Bc1lWRzdkczcxdnIzRDAxdlA1aXRTa0ZhalE?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-27T14:44:56.000Z",
+      "seenAt": "2026-12-27T20:58:57.690Z",
+      "panel": "capital",
       "materiality": 2
     },
     {
@@ -622,6 +670,22 @@
       "materiality": 2
     },
     {
+      "id": "9f7e4f1bb7276e45",
+      "title": "SoftBank’s $500 billion Ohio AI data center project faces funding uncertainty after IPO pause",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTU5fNnVNVnhvZWQ0YlhrVHVFbi1rVmxOVTE4Uy1HT1BEWEdVb1FwOE1wM0dqd3FzZWhEZ2Qxemw1SnpEZF9FM1BobnRWWlM0Zmh4cWM3Qjk3c1VGRmdyM1lERXN2LThaMUl2d3BsekhjWjlHY2xMWjV6STN2OW9iRUhoQklrYzFnRnhFckFqeVU5UDFtZElTMDUtTnlYUWhxcDU1WDIwYTYwUXdiblVscmxtWEJNbThTdDBCMDRqUTJjYzlCUVUtMVQxTXBTb0Y5aXFxVzJiRQ?oc=5",
+      "outlet": "Business Upturn",
+      "sources": [
+        {
+          "outlet": "Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTU5fNnVNVnhvZWQ0YlhrVHVFbi1rVmxOVTE4Uy1HT1BEWEdVb1FwOE1wM0dqd3FzZWhEZ2Qxemw1SnpEZF9FM1BobnRWWlM0Zmh4cWM3Qjk3c1VGRmdyM1lERXN2LThaMUl2d3BsekhjWjlHY2xMWjV6STN2OW9iRUhoQklrYzFnRnhFckFqeVU5UDFtZElTMDUtTnlYUWhxcDU1WDIwYTYwUXdiblVscmxtWEJNbThTdDBCMDRqUTJjYzlCUVUtMVQxTXBTb0Y5aXFxVzJiRQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-25T21:15:00.000Z",
+      "seenAt": "2026-12-27T20:58:57.690Z",
+      "panel": "energy",
+      "materiality": 2
+    },
+    {
       "id": "a12dbb23f4612544",
       "title": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ2RyX1J6NzRaYjk5SWZkV2Z3NXZ1SUdFcVI3Y2ZVZ0wzWDBBQ2lNa0J3UUJXZDRzWDB2ZmxIZEZXUFpoVFItWnBnLUpNLWlSeXprVi1FcWdVcDhiZ2o2MmswUnJGRzAtc2puSDI4azNTMlFMUHk5bnJhdDFkaXdjYzBidmZVTWQyRUR1UFNkOTZRYzB0TVpiSk42dHRGOUF6UDRMVEkyem9XOTA4czE3d0lDdklvc1NfOWpJVE41RnlWRlBtUWlmTWUyMFhkem8?oc=5",
@@ -915,70 +979,6 @@
       "publishedAt": "2026-12-25T12:58:00.000Z",
       "seenAt": "2026-12-25T18:58:53.090Z",
       "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "1c90bdf8730545c8",
-      "title": "After 'doubts' hit Oracle’s $300 billion deal with Sam Altman’s OpenAI, one of Japan’s richest man’s Soft",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVi1vV3dtRXlQZHRBTVhQUFFLcG80bENCaWdPRWhrblpWTmVGY3k2VjBzT3FPU21vX0ZSbkpwZjNDdG1oalNOMFV3dTlEZGVMbVpDR21wSXBHNEluV210TlhYVEpXTW1IY01hX0tKamozM21WaFJubDVwQzNpZG1kX2tmWWZjbXdtTDlvb1FUVzZUaVZheWkwNGQwZVNkRm5qT1dtbzBLWGNnRkdOMVZFUGtEbHBWVWtSelVsQUNqeFpZWkdUUnlnSWdtU3k5aGhMTFFoN2hsRGlsSDNkYmtLVE52VDJjZzBwR3NjakxONElmeUlBREVVZVgxWW9QQU9YMUJ4WTlHQ3l2ZHk2WlJzSVp4SDAyTmttNGR6S0VoU1ZsUHBKRDRIdHFiR0F2U3pBT01jUnNmem9abUVWUFQ1U2NUNHBkYldnMFJuQkVVNHV1d3UtbjlCUWJFbUFrcXBZMWxHUVlMWUVrQXB6ZHdpVTdrSVBLNWvSAfwCQVVfeXFMTy1jX1dwSzlpV2hReTlEV1ZSRGxLQXZlWUxKSVRKR2FDRVlPZS0xc1BwS1pGNHZMTnZBZU1ubzFuQ08xblA3ajFhTDdOYXBTWVpFbTU3cVZodFZjVHJYd3BLRV91ZWEyaHJtcktYLThFMzFGdm51UkhYd05LRVVMZWdZNjc3VUNoT0xDWWVvUUpxakJKLTJIbnRKLWY4TldUNTJkMkZaaFdURWVsc2pUTFBYNzQ4RERaSmM3dUhqOUlGMnYydzJUNE9NLUg3bnh2eC1LOTNuRmUwaDIwQnZab3RCRjVrMjdhcU9jeGxCMkpodmxKZjEzeWpEUHF6RkEzU29SalVpOVhDbm85cDZKZkpPZTZ2RXdXNmlJWVY3ZWUwRnNKYlNPa0NxTTNhYjhHcnZNUTFJUzJCT3lydy1fTTdQV0RaeVRvc3dMWWdxTHltSU4zelhlelQ2alpFOXhGWTdHNW1YS0lHZm00bERWQldPbndRdGIybDZXdDU?oc=5",
-      "outlet": "The Times of India",
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVi1vV3dtRXlQZHRBTVhQUFFLcG80bENCaWdPRWhrblpWTmVGY3k2VjBzT3FPU21vX0ZSbkpwZjNDdG1oalNOMFV3dTlEZGVMbVpDR21wSXBHNEluV210TlhYVEpXTW1IY01hX0tKamozM21WaFJubDVwQzNpZG1kX2tmWWZjbXdtTDlvb1FUVzZUaVZheWkwNGQwZVNkRm5qT1dtbzBLWGNnRkdOMVZFUGtEbHBWVWtSelVsQUNqeFpZWkdUUnlnSWdtU3k5aGhMTFFoN2hsRGlsSDNkYmtLVE52VDJjZzBwR3NjakxONElmeUlBREVVZVgxWW9QQU9YMUJ4WTlHQ3l2ZHk2WlJzSVp4SDAyTmttNGR6S0VoU1ZsUHBKRDRIdHFiR0F2U3pBT01jUnNmem9abUVWUFQ1U2NUNHBkYldnMFJuQkVVNHV1d3UtbjlCUWJFbUFrcXBZMWxHUVlMWUVrQXB6ZHdpVTdrSVBLNWvSAfwCQVVfeXFMTy1jX1dwSzlpV2hReTlEV1ZSRGxLQXZlWUxKSVRKR2FDRVlPZS0xc1BwS1pGNHZMTnZBZU1ubzFuQ08xblA3ajFhTDdOYXBTWVpFbTU3cVZodFZjVHJYd3BLRV91ZWEyaHJtcktYLThFMzFGdm51UkhYd05LRVVMZWdZNjc3VUNoT0xDWWVvUUpxakJKLTJIbnRKLWY4TldUNTJkMkZaaFdURWVsc2pUTFBYNzQ4RERaSmM3dUhqOUlGMnYydzJUNE9NLUg3bnh2eC1LOTNuRmUwaDIwQnZab3RCRjVrMjdhcU9jeGxCMkpodmxKZjEzeWpEUHF6RkEzU29SalVpOVhDbm85cDZKZkpPZTZ2RXdXNmlJWVY3ZWUwRnNKYlNPa0NxTTNhYjhHcnZNUTFJUzJCT3lydy1fTTdQV0RaeVRvc3dMWWdxTHltSU4zelhlelQ2alpFOXhGWTdHNW1YS0lHZm00bERWQldPbndRdGIybDZXdDU?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-25T10:39:00.000Z",
-      "seenAt": "2026-12-25T11:46:37.276Z",
-      "panel": "capital",
-      "materiality": 2
-    },
-    {
-      "id": "2b46066533f96fe5",
-      "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVDU0VzRFMXlwTFV1LS1ZeVJZNXBTWnQxZGFNclZLWWN5RVlveDdYUlVvT05pR245QXlGRW9UcVJWdV9nQ3dDcVJ4bHhIZWJRbE00V3cyV280ZXJWaFRDY19rMG1nczJUY0V3MEFCU0xVLUR1eTdLbEdVSHd3a3FhekMtV01pUFQ3aXM5V2NwOVphWVA4b3Z3elM4QS1nNWp2SzBXQlVJRS1pQ2Z4UjRwemVHNVlPOHlGX3V0SkdEb0cwX2N2WDdr?oc=5",
-      "outlet": "Energy Connects",
-      "sources": [
-        {
-          "outlet": "Energy Connects",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVDU0VzRFMXlwTFV1LS1ZeVJZNXBTWnQxZGFNclZLWWN5RVlveDdYUlVvT05pR245QXlGRW9UcVJWdV9nQ3dDcVJ4bHhIZWJRbE00V3cyV280ZXJWaFRDY19rMG1nczJUY0V3MEFCU0xVLUR1eTdLbEdVSHd3a3FhekMtV01pUFQ3aXM5V2NwOVphWVA4b3Z3elM4QS1nNWp2SzBXQlVJRS1pQ2Z4UjRwemVHNVlPOHlGX3V0SkdEb0cwX2N2WDdr?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-25T10:20:07.000Z",
-      "seenAt": "2026-12-27T06:30:53.321Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "1b850ceb2f81e1ae",
-      "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOalh2dnlUUHQyX2g2d1FocExqZTRTN1hkaGFteUVaelVJT2h2TWRiTENoWWRDaEFQVVdOU1h1cTVxYUduZlBSVFZfNlQ1WjNYeFAycXdqbGMyT01fSXNUYTZnaVI0R2x6LVE0SmxUcFA3NnNWLW85SHBTUkNlbFJiTVI0dEhJdk1BVzBJMVc2bnRuaHBabUJSbWFUNUpiSHBGRjBLZ2ZKNjdOSTJWM1NVU1VnRjNQb3B5Tkw1dTNNbE96WkJkREJIUG9FT0IydWZ2?oc=5",
-      "outlet": "Investing.com Nigeria",
-      "sources": [
-        {
-          "outlet": "Investing.com Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOalh2dnlUUHQyX2g2d1FocExqZTRTN1hkaGFteUVaelVJT2h2TWRiTENoWWRDaEFQVVdOU1h1cTVxYUduZlBSVFZfNlQ1WjNYeFAycXdqbGMyT01fSXNUYTZnaVI0R2x6LVE0SmxUcFA3NnNWLW85SHBTUkNlbFJiTVI0dEhJdk1BVzBJMVc2bnRuaHBabUJSbWFUNUpiSHBGRjBLZ2ZKNjdOSTJWM1NVU1VnRjNQb3B5Tkw1dTNNbE96WkJkREJIUG9FT0IydWZ2?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-25T09:54:04.000Z",
-      "seenAt": "2026-12-25T11:46:37.276Z",
-      "panel": "valuations",
-      "materiality": 2
-    },
-    {
-      "id": "dbeaaed797802c05",
-      "title": "ANT Stock Slips Below IPO Price In Premarket — Canaccord Sees Bigger AI Opportunity, 60% Upside Potential",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWkZGcEE4MUZrMklDR0xLdVZVRmJDUkxub1dFR19naE53TzNJd0F1MXRRaEZRUTcwd2p1a2E0RzdzY0UxZU9yUFlkdzBKd0FEMERuSTR1aUkxXzVvak9LTjRJdmg5RVFoTENrdnRNd2VqVWE1bEoyOHpvd3RxNV9kQ1J0UFZsSXJYcjB4NWw1UmROSkhMY0Zvb0UtcmFmdmRCUWN0U1FEYlBxLWlRSXo5MHo0OF81QkFKYmtyVVRORUhsUGNPbWFCOGpkMkFuRGJBYlI5bm1PakdRV3dNRW1SYi1SSDJwLWVIMGZ2MU1xWTlqY2RfQnJpYw?oc=5",
-      "outlet": "Stocktwits",
-      "sources": [
-        {
-          "outlet": "Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWkZGcEE4MUZrMklDR0xLdVZVRmJDUkxub1dFR19naE53TzNJd0F1MXRRaEZRUTcwd2p1a2E0RzdzY0UxZU9yUFlkdzBKd0FEMERuSTR1aUkxXzVvak9LTjRJdmg5RVFoTENrdnRNd2VqVWE1bEoyOHpvd3RxNV9kQ1J0UFZsSXJYcjB4NWw1UmROSkhMY0Zvb0UtcmFmdmRCUWN0U1FEYlBxLWlRSXo5MHo0OF81QkFKYmtyVVRORUhsUGNPbWFCOGpkMkFuRGJBYlI5bm1PakdRV3dNRW1SYi1SSDJwLWVIMGZ2MU1xWTlqY2RfQnJpYw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-25T09:28:42.000Z",
-      "seenAt": "2026-12-27T06:30:53.321Z",
-      "panel": "markets",
       "materiality": 2
     }
   ]
