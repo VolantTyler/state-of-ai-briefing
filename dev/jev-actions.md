@@ -38,94 +38,98 @@ Code flags the chosen amount when its snippet shows a round size beside a higher
 
 ## Latest run
 
-Ran 2026-12-25T11:47:31.766Z.
+Ran 2026-12-27T00:00:51.364Z.
 
-Cited passages: 11.
+Cited passages: 9.
 
 ### Anthropic
 
-Kept $2021B. Choice selected none, so code did not copy an amount.
+Flagged $2000B. Choice selected c1. The figure moved. A second source checks it before it is published.
 
-Model jev-1.14.0. 961 input tokens, 77 output tokens.
+Model jev-1.14.0. 1041 input tokens, 78 output tokens.
 
 Candidates code found:
 
-- `c1` $1.2 trillion → 1200 billion USD · Noul 0.04 · https://finance.yahoo.com/technology/ai/articles/spacex-openai-anthropic-woth-more-154034280.html
-  SpaceX has a live public-market valuation, while OpenAI's $1.2 trillion figure is a proposed private financing valuation, and Anthropic's $2 trillion ...
-- `c2` $2 trillion → 2000 billion USD · Noul 0.09 · https://finance.yahoo.com/technology/ai/articles/spacex-openai-anthropic-woth-more-154034280.html
-  SpaceX has a live public-market valuation, while OpenAI's $1.2 trillion figure is a proposed private financing valuation, and Anthropic's $2 trillion ...
+- `c1` $2 trillion → 2000 billion USD · Noul 0.86 · https://www.newsbreak.com/tradingkey-331884976/5092706085643-anthropic-market-cap-tops-2-trillion-after-ipo-what-lessons-for-openai
+  TradingKey - As Anthropic (ANT)'s market capitalization topped $2 trillion post-IPO, OpenAI, which plans to go public in 2027, has gained a direct val...
+- `c2` $1.11T → 1110 billion USD · Noul 0.29 · https://valueaddvc.com/ai-valuations
+  | Anthropic Valuation explainer → | \~$1.11T at the IPO price (our calculation: 13,366,642,276 shares x $83) | Nasdaq IPO (ANT) priced at $83.00 a sh...
 
-Choice: none (confidence 0.58). Probabilities: none 0.72, c2 0.26, c1 0.02.
+Choice: c1 (confidence 0.33). Probabilities: c1 0.55, c2 0.27, none 0.18.
 
 ### OpenAI
 
-Kept $852B. Choice selected none, so code did not copy an amount.
+Flagged $1250B. Choice selected c2. The figure moved. A second source checks it before it is published.
 
-Model jev-1.14.0. 1239 input tokens, 103 output tokens.
+Model jev-1.14.0. 960 input tokens, 78 output tokens.
 
 Candidates code found:
 
-- `c1` $1.2 trillion → 1200 billion USD · Noul 0.05 · https://finance.yahoo.com/technology/ai/articles/spacex-openai-anthropic-woth-more-154034280.html
-  SpaceX has a live public-market valuation, while OpenAI's $1.2 trillion figure is a proposed private financing valuation, and Anthropic's $2 trillion ...
-- `c2` $2 trillion → 2000 billion USD · Noul 0.03 · https://finance.yahoo.com/technology/ai/articles/spacex-openai-anthropic-woth-more-154034280.html
-  SpaceX has a live public-market valuation, while OpenAI's $1.2 trillion figure is a proposed private financing valuation, and Anthropic's $2 trillion ...
-- `c3` $852 billion → 852 billion USD · Noul 0.22 · https://www.beingshivam.com/rand10283-1997/
-  - **OpenAI:** about $852 billion valuation; confidential filing June 8; a Q4 2026 listing on the table.
+- `c1` $2 trillion → 2000 billion USD · Noul 0.03 · https://www.newsbreak.com/tradingkey-331884976/5092706085643-anthropic-market-cap-tops-2-trillion-after-ipo-what-lessons-for-openai
+  TradingKey - As Anthropic (ANT)'s market capitalization topped $2 trillion post-IPO, OpenAI, which plans to go public in 2027, has gained a direct val...
+- `c2` $1.25 trillion → 1250 billion USD · Noul 0.71 · https://pitchbook.com/news/articles/anthropics-historic-ipo-is-the-ai-industrys-validation-moment
+  OpenAI was reportedly valued at $1.25 trillion in a recent round.
 
-Choice: none (confidence 0.65). Probabilities: none 0.74, c3 0.19, c1 0.07, c2 0.00.
+Choice: c2 (confidence 0.80). Probabilities: c2 0.87, none 0.12, c1 0.01.
 
 ### Z.ai (Zhipu)
 
-Flagged $93B. Choice selected c4. The figure fell to half or less of the stored mark. The previous mark stays; a second source does not publish this drop.
+Wrote $557.3B. Choice selected c6, so code copied the amount the regex had parsed.
 
-Model jev-1.14.0. 1681 input tokens, 130 output tokens.
+Model jev-1.14.0. 2271 input tokens, 182 output tokens.
 
 Candidates code found:
 
-- `c1` $7 Billion → 7 billion USD · Noul 0.51 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
-  ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
-- `c2` $93 Billion → 93 billion USD · Noul 0.90 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
-  ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
-- `c3` $6.8B → 6.8 billion USD · Noul 0.82 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
-  | Zhipu AI / Knowledge Atlas | IPO (Jan 2026) | Sep 2026 | Change | | Market Cap | \~$6.8B | \~$93B | +1,270% | By September 2026, its market cap ha...
-- `c4` $93B → 93 billion USD · Noul 0.89 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
-  | Zhipu AI / Knowledge Atlas | IPO (Jan 2026) | Sep 2026 | Change | | Market Cap | \~$6.8B | \~$93B | +1,270% | By September 2026, its market cap ha...
+- `c1` $50B → 50 billion USD · Noul 0.07 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c2` $11B → 11 billion USD · Noul 0.64 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c3` $5B → 5 billion USD · Noul 0.05 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c4` 954 million → 1 billion USD · Noul 0.07 · https://eu.36kr.com/en/p/3971481903306372
+  Zhipu: RMB 954 million revenue, RMB 2 billion loss (first half of 2026), corresponding to a **market cap of about HK$557.3 billion**; · **Moonshot AI:...
+- `c5` 2 billion → 2 billion USD · Noul 0.04 · https://eu.36kr.com/en/p/3971481903306372
+  Zhipu: RMB 954 million revenue, RMB 2 billion loss (first half of 2026), corresponding to a **market cap of about HK$557.3 billion**; · **Moonshot AI:...
+- `c6` $557.3 billion → 557.3 billion USD · Noul 0.83 · https://eu.36kr.com/en/p/3971481903306372
+  Zhipu: RMB 954 million revenue, RMB 2 billion loss (first half of 2026), corresponding to a **market cap of about HK$557.3 billion**; · **Moonshot AI:...
 
-Choice: c4 (confidence 0.57). Probabilities: c4 0.66, c2 0.27, none 0.05, c1 0.01, c3 0.01.
+Choice: c6 (confidence 0.79). Probabilities: c6 0.82, c2 0.15, none 0.02, c1 0.01, c3 0.00, c4 0.00, c5 0.00.
+
+### Databricks
+
+Wrote $236B. Choice selected c2, so code copied the amount the regex had parsed.
+
+Model jev-1.14.0. 959 input tokens, 78 output tokens.
+
+Candidates code found:
+
+- `c1` $4 billion → 4 billion USD · Noul 0.16 · https://finance.yahoo.com/technology/ai/articles/databricks-valuation-hits-236-billion-181407433.html
+  Databricks said on Wednesday it raised $4 billion in a funding round **valuing the company at $236 billion**, as the data and AI software company's an...
+- `c2` $236 billion → 236 billion USD · Noul 0.91 · https://finance.yahoo.com/technology/ai/articles/databricks-valuation-hits-236-billion-181407433.html
+  Databricks said on Wednesday it raised $4 billion in a funding round **valuing the company at $236 billion**, as the data and AI software company's an...
+
+Choice: c2 (confidence 0.98). Probabilities: c2 0.99, none 0.01, c1 0.00.
 
 ### xAI
 
 Kept $230B. No cited amount named this company, so Jev was not asked.
 
-### Databricks
-
-Flagged $236B. Choice selected c2. The figure moved. A second source checks it before it is published.
-
-Model jev-1.14.0. 985 input tokens, 78 output tokens.
-
-Candidates code found:
-
-- `c1` $4 billion → 4 billion USD · Noul 0.18 · https://news.quantosei.com/2026/12/20/databricks-funding-round-lifts-valuation-to-236-billion/
-  The Databricks funding round, announced December 16, 2026, raised $4 billion at a **$236 billion valuation**, the San Francisco-based data and AI comp...
-- `c2` $236 billion → 236 billion USD · Noul 0.92 · https://news.quantosei.com/2026/12/20/databricks-funding-round-lifts-valuation-to-236-billion/
-  The Databricks funding round, announced December 16, 2026, raised $4 billion at a **$236 billion valuation**, the San Francisco-based data and AI comp...
-
-Choice: c2 (confidence 0.86). Probabilities: c2 0.91, none 0.08, c1 0.01.
-
 ### MiniMax
 
-Kept $78B. Choice selected none, so code did not copy an amount.
+Flagged $5B. Choice selected c3. The figure fell to half or less of the stored mark. The previous mark stays; a second source does not publish this drop.
 
-Model jev-1.14.0. 977 input tokens, 77 output tokens.
+Model jev-1.14.0. 1297 input tokens, 104 output tokens.
 
 Candidates code found:
 
-- `c1` $7 Billion → 7 billion USD · Noul 0.06 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
-  ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
-- `c2` $93 Billion → 93 billion USD · Noul 0.06 · https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/
-  ## Path One: The Public Markets (Zhipu AI and MiniMax) ### Zhipu AI: From $7 Billion to $93 Billion By September 2026, the stock had risen approximat...
+- `c1` $50B → 50 billion USD · Noul 0.05 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c2` $11B → 11 billion USD · Noul 0.05 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c3` $5B → 5 billion USD · Noul 0.83 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
 
-Choice: none (confidence 0.74). Probabilities: none 0.83, c1 0.09, c2 0.08.
+Choice: c3 (confidence 0.95). Probabilities: c3 0.96, none 0.04, c1 0.00, c2 0.00.
 
 ### Anduril
 
@@ -133,18 +137,49 @@ Kept $61B. No cited amount named this company, so Jev was not asked.
 
 ### DeepSeek
 
-Kept $52B. Choice selected none, so code did not copy an amount.
+Flagged $92B. Choice selected c5. The figure moved. A second source checks it before it is published.
 
-Model jev-1.14.0. 641 input tokens, 51 output tokens.
+Model jev-1.14.0. 1838 input tokens, 156 output tokens.
 
 Candidates code found:
 
-- `c1` $250 billion → 250 billion USD · Noul 0.09 · https://longbridge.com/en/topics/45761163
-  Recent market reports indicate that DeepSeek is seeking an IPO on the STAR Market with a valuation of $250 billion, planning to file for listing befor...
+- `c1` $50B → 50 billion USD · Noul 0.11 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c2` $11B → 11 billion USD · Noul 0.04 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c3` $5B → 5 billion USD · Noul 0.03 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c4` $50 billion → 50 billion USD · Noul 0.06 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Moonshot and DeepSeek have since raised private money at about $50 billion and $92 billion respectively ahead of planned listings.
+- `c5` $92 billion → 92 billion USD · Noul 0.07 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Moonshot and DeepSeek have since raised private money at about $50 billion and $92 billion respectively ahead of planned listings.
 
-Choice: none (confidence 0.94). Probabilities: none 0.97, c1 0.03.
+Choice: c5 (confidence 0.60). Probabilities: c5 0.67, none 0.24, c1 0.07, c4 0.02, c2 0.00, c3 0.00.
 
 ### Moonshot AI
 
-Kept $35B. No cited amount named this company, so Jev was not asked.
+Flagged $50B. Choice selected c4. The figure moved. A second source checks it before it is published.
+
+Model jev-1.14.0. 2809 input tokens, 234 output tokens.
+
+Candidates code found:
+
+- `c1` $50B → 50 billion USD · Noul 0.27 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c2` $11B → 11 billion USD · Noul 0.07 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c3` $5B → 5 billion USD · Noul 0.05 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Bar chart: **Moonshot about $50B and DeepSeek over $50B in reported private rounds; Zhipu about $11B and MiniMax about $5B listed market value** on 17...
+- `c4` $50 billion → 50 billion USD · Noul 0.13 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Moonshot and DeepSeek have since raised private money at about $50 billion and $92 billion respectively ahead of planned listings.
+- `c5` $92 billion → 92 billion USD · Noul 0.03 · https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power
+  Moonshot and DeepSeek have since raised private money at about $50 billion and $92 billion respectively ahead of planned listings.
+- `c6` 954 million → 1 billion USD · Noul 0.03 · https://eu.36kr.com/en/p/3971481903306372
+  Zhipu: RMB 954 million revenue, RMB 2 billion loss (first half of 2026), corresponding to a **market cap of about HK$557.3 billion**; · **Moonshot AI:...
+- `c7` 2 billion → 2 billion USD · Noul 0.03 · https://eu.36kr.com/en/p/3971481903306372
+  Zhipu: RMB 954 million revenue, RMB 2 billion loss (first half of 2026), corresponding to a **market cap of about HK$557.3 billion**; · **Moonshot AI:...
+- `c8` $557.3 billion → 557.3 billion USD · Noul 0.04 · https://eu.36kr.com/en/p/3971481903306372
+  Zhipu: RMB 954 million revenue, RMB 2 billion loss (first half of 2026), corresponding to a **market cap of about HK$557.3 billion**; · **Moonshot AI:...
+
+Choice: c4 (confidence 0.47). Probabilities: c4 0.53, none 0.25, c1 0.21, c5 0.01, c2 0.00, c3 0.00, c6 0.00, c7 0.00, c8 0.00.
 
