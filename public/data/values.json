@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T19:04:42.585Z",
-  "lastRunAt": "2026-12-28T19:04:07.739Z",
+  "updatedAt": "2026-12-29T03:13:24.628Z",
+  "lastRunAt": "2026-12-29T03:12:52.516Z",
   "meta": {
     "valuations": {
-      "at": "2026-12-27T20:59:51.219Z",
-      "checkedAt": "2026-12-27T20:59:51.219Z",
-      "changedAt": "2026-12-27T20:59:51.219Z",
+      "at": "2026-12-29T03:13:11.052Z",
+      "checkedAt": "2026-12-29T03:13:11.052Z",
+      "changedAt": "2026-12-29T03:13:11.052Z",
       "failed": false
     },
     "markets": {
@@ -53,9 +53,9 @@
   },
   "val": {
     "Anthropic": 2076,
-    "OpenAI": 852,
+    "OpenAI": 1250,
     "Z.ai (Zhipu)": 557.3,
-    "xAI": 250,
+    "xAI": 230,
     "Databricks": 190,
     "DeepSeek": 92,
     "MiniMax": 78,
@@ -209,27 +209,25 @@
       "MiniMax": {
         "status": "unconfirmed",
         "value": 78,
-        "candidate": 5,
-        "reason": "The figure fell to half or less of the stored mark. Kept 78 billion USD. Candidate 5 billion USD fell to half or less of the stored mark and was not published (no independent passage).",
-        "sources": [
-          "https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power"
-        ]
+        "candidate": null,
+        "reason": "No cited amount named this company, so the previous mark stays.",
+        "sources": []
       },
       "DeepSeek": {
         "status": "unconfirmed",
         "value": 92,
-        "candidate": 15,
-        "reason": "The figure fell to half or less of the stored mark. Kept 92 billion USD. Candidate 15 billion USD fell to half or less of the stored mark and was not published (no independent passage).",
-        "sources": [
-          "https://acquinox.capital/insights/intelligence/chinese-ai-labs-price-war-pricing-power"
-        ]
+        "candidate": null,
+        "reason": "No cited amount named this company, so the previous mark stays.",
+        "sources": []
       },
       "OpenAI": {
-        "status": "unconfirmed",
-        "value": 852,
-        "candidate": null,
-        "reason": "No cited passage was a completed price, so the previous mark stays.",
-        "sources": []
+        "status": "single source",
+        "value": 1250,
+        "candidate": 1250,
+        "reason": "The figure moved. Published 1250 billion USD from one source (no independent passage).",
+        "sources": [
+          "https://aifundingtracker.com/top-50-ai-startups/"
+        ]
       },
       "Anduril": {
         "status": "unconfirmed",
@@ -239,27 +237,48 @@
         "sources": []
       },
       "Databricks": {
-        "status": "confirmed",
+        "status": "unconfirmed",
         "value": 190,
-        "candidate": 190,
-        "reason": "The figure moved. A second source agrees with 190 billion USD.",
-        "sources": [
-          "https://valueaddvc.com/ai-valuations",
-          "https://247wallst.com/investing/2026/12/21/databricks-is-now-worth-236-billion-should-you-buy-palantir-or-snowflake-before-its-ipo"
-        ]
+        "candidate": null,
+        "reason": "No cited passage was a completed price, so the previous mark stays.",
+        "sources": []
       },
       "xAI": {
         "status": "confirmed",
-        "value": 250,
-        "candidate": 250,
-        "reason": "The figure moved. A second source agrees with 250 billion USD.",
+        "value": 230,
+        "candidate": 230,
+        "reason": "The figure moved. A second source agrees with 230 billion USD.",
         "sources": [
-          "https://valueaddvc.com/ai-valuations",
-          "https://aifundingtracker.com/xai-valuation/"
+          "https://www.siliconreport.com/biggest-ai-funding-rounds-2026-ranked-9d1bc3e0",
+          "https://www.cnbc.com/2026/01/06/elon-musk-xai-raises-20-billion-from-nvidia-cisco-investors.html"
+        ]
+      },
+      "Moonshot AI": {
+        "status": "unconfirmed",
+        "value": 50,
+        "candidate": null,
+        "reason": "No cited passage was a completed price, so the previous mark stays.",
+        "sources": []
+      },
+      "Z.ai (Zhipu)": {
+        "status": "unconfirmed",
+        "value": 557.3,
+        "candidate": 93,
+        "reason": "The figure fell to half or less of the stored mark. Kept 557.3 billion USD. Candidate 93 billion USD fell to half or less of the stored mark and was not published (no independent passage).",
+        "sources": [
+          "https://www.ainchina.com/blog/china-ai-unicorns-great-divergence-2026/"
         ]
       }
     }
   },
+  "raceAdded": [
+    {
+      "t": "Dec ’26",
+      "date": "2026-12-29",
+      "OpenAI": 1250,
+      "Anthropic": 2076
+    }
+  ],
   "ranks": {
     "ios": {
       "muse": 2,
@@ -278,9 +297,9 @@
     }
   },
   "usage": {
-    "runAt": "2026-12-28T19:04:07.739Z",
+    "runAt": "2026-12-29T03:12:52.516Z",
     "fatal": false,
-    "wallClockMs": 32059,
+    "wallClockMs": 29660,
     "budget": {
       "maxDurationMs": 1500000,
       "tailReserveMs": 120000,
@@ -348,20 +367,20 @@
     },
     "spendCap": {
       "maxUsd": 1,
-      "estimatedUsd": 0.103021,
+      "estimatedUsd": 0.153913,
       "skipped": []
     },
     "calls": [
       {
-        "jobId": "users",
+        "jobId": "valuations",
         "attempt": 1,
         "continuation": 0,
-        "model": "claude-haiku-5-5",
-        "durationMs": 12322,
+        "model": "claude-sonnet-5-5",
+        "durationMs": 17794,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 34133,
-        "outputTokens": 2590,
+        "inputTokens": 31392,
+        "outputTokens": 2581,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "cacheCreation": {
@@ -379,16 +398,42 @@
         },
         "serviceTier": "standard",
         "usage": {
-          "input_tokens": 34133,
+          "input_tokens": 31392,
           "cache_creation_input_tokens": 0,
           "cache_read_input_tokens": 0,
           "cache_creation": {
             "ephemeral_5m_input_tokens": 0,
             "ephemeral_1h_input_tokens": 0
           },
-          "output_tokens": 2590,
+          "iterations": [
+            {
+              "input_tokens": 3652,
+              "output_tokens": 199,
+              "cache_read_input_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_creation": {
+                "ephemeral_5m_input_tokens": 0,
+                "ephemeral_1h_input_tokens": 0
+              },
+              "type": "message",
+              "model": null
+            },
+            {
+              "input_tokens": 27740,
+              "output_tokens": 2382,
+              "cache_read_input_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_creation": {
+                "ephemeral_5m_input_tokens": 0,
+                "ephemeral_1h_input_tokens": 0
+              },
+              "type": "message",
+              "model": null
+            }
+          ],
+          "output_tokens": 2581,
           "output_tokens_details": {
-            "thinking_tokens": 2230
+            "thinking_tokens": 1302
           },
           "service_tier": "standard",
           "inference_geo": "global",
@@ -398,13 +443,13 @@
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.034708,
+        "estimatedUsd": 0.118594,
         "estimateComplete": true,
         "unpriced": [],
         "notes": [],
         "webSearchUsd": 0.03,
-        "inputUsd": 0.003413,
-        "outputUsd": 0.001295,
+        "inputUsd": 0.062784,
+        "outputUsd": 0.02581,
         "cacheReadUsd": 0,
         "cacheWrite5mUsd": 0,
         "cacheWrite1hUsd": 0,
@@ -413,15 +458,15 @@
         "error": null
       },
       {
-        "jobId": "capital",
+        "jobId": "verify",
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 6206,
+        "durationMs": 5301,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 32258,
-        "outputTokens": 1247,
+        "inputTokens": 13670,
+        "outputTokens": 911,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "cacheCreation": {
@@ -434,37 +479,37 @@
           "assumed5m": false
         },
         "serverToolUse": {
-          "web_search_requests": 3,
+          "web_search_requests": 1,
           "web_fetch_requests": 0
         },
         "serviceTier": "standard",
         "usage": {
-          "input_tokens": 32258,
+          "input_tokens": 13670,
           "cache_creation_input_tokens": 0,
           "cache_read_input_tokens": 0,
           "cache_creation": {
             "ephemeral_5m_input_tokens": 0,
             "ephemeral_1h_input_tokens": 0
           },
-          "output_tokens": 1247,
+          "output_tokens": 911,
           "output_tokens_details": {
-            "thinking_tokens": 487
+            "thinking_tokens": 831
           },
           "service_tier": "standard",
           "inference_geo": "global",
           "speed": "standard",
           "server_tool_use": {
-            "web_search_requests": 3,
+            "web_search_requests": 1,
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.033849,
+        "estimatedUsd": 0.011823,
         "estimateComplete": true,
         "unpriced": [],
         "notes": [],
-        "webSearchUsd": 0.03,
-        "inputUsd": 0.003226,
-        "outputUsd": 0.000624,
+        "webSearchUsd": 0.01,
+        "inputUsd": 0.001367,
+        "outputUsd": 0.000456,
         "cacheReadUsd": 0,
         "cacheWrite5mUsd": 0,
         "cacheWrite1hUsd": 0,
@@ -473,15 +518,15 @@
         "error": null
       },
       {
-        "jobId": "energy",
-        "attempt": 1,
+        "jobId": "verify",
+        "attempt": 2,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 12567,
+        "durationMs": 1888,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 30063,
-        "outputTokens": 2916,
+        "inputTokens": 15471,
+        "outputTokens": 219,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "cacheCreation": {
@@ -494,61 +539,162 @@
           "assumed5m": false
         },
         "serverToolUse": {
-          "web_search_requests": 3,
+          "web_search_requests": 1,
           "web_fetch_requests": 0
         },
         "serviceTier": "standard",
         "usage": {
-          "input_tokens": 30063,
+          "input_tokens": 15471,
           "cache_creation_input_tokens": 0,
           "cache_read_input_tokens": 0,
           "cache_creation": {
             "ephemeral_5m_input_tokens": 0,
             "ephemeral_1h_input_tokens": 0
           },
-          "output_tokens": 2916,
+          "output_tokens": 219,
           "output_tokens_details": {
-            "thinking_tokens": 2268
+            "thinking_tokens": 137
           },
           "service_tier": "standard",
           "inference_geo": "global",
           "speed": "standard",
           "server_tool_use": {
-            "web_search_requests": 3,
+            "web_search_requests": 1,
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.034464,
+        "estimatedUsd": 0.011657,
         "estimateComplete": true,
         "unpriced": [],
         "notes": [],
-        "webSearchUsd": 0.03,
-        "inputUsd": 0.003006,
-        "outputUsd": 0.001458,
+        "webSearchUsd": 0.01,
+        "inputUsd": 0.001547,
+        "outputUsd": 0.00011,
         "cacheReadUsd": 0,
         "cacheWrite5mUsd": 0,
         "cacheWrite1hUsd": 0,
         "billed": true,
+        "aborted": false,
+        "error": null
+      },
+      {
+        "jobId": "verify",
+        "attempt": 3,
+        "continuation": 0,
+        "model": "claude-haiku-5-5",
+        "durationMs": 3861,
+        "stopReason": "end_turn",
+        "httpStatus": 200,
+        "inputTokens": 15049,
+        "outputTokens": 668,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0,
+        "cacheCreation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "cacheWrite": {
+          "ephemeral5m": 0,
+          "ephemeral1h": 0,
+          "assumed5m": false
+        },
+        "serverToolUse": {
+          "web_search_requests": 1,
+          "web_fetch_requests": 0
+        },
+        "serviceTier": "standard",
+        "usage": {
+          "input_tokens": 15049,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "output_tokens": 668,
+          "output_tokens_details": {
+            "thinking_tokens": 509
+          },
+          "service_tier": "standard",
+          "inference_geo": "global",
+          "speed": "standard",
+          "server_tool_use": {
+            "web_search_requests": 1,
+            "web_fetch_requests": 0
+          }
+        },
+        "estimatedUsd": 0.011839,
+        "estimateComplete": true,
+        "unpriced": [],
+        "notes": [],
+        "webSearchUsd": 0.01,
+        "inputUsd": 0.001505,
+        "outputUsd": 0.000334,
+        "cacheReadUsd": 0,
+        "cacheWrite5mUsd": 0,
+        "cacheWrite1hUsd": 0,
+        "billed": true,
+        "aborted": false,
+        "error": null
+      },
+      {
+        "provider": "typesafe",
+        "jobId": "verify",
+        "attempt": 3,
+        "continuation": "judge",
+        "model": "jev-1.14.0",
+        "durationMs": null,
+        "stopReason": null,
+        "httpStatus": 200,
+        "inputTokens": 524,
+        "outputTokens": 44,
+        "cacheCreationInputTokens": 0,
+        "cacheReadInputTokens": 0,
+        "cacheCreation": null,
+        "cacheWrite": {
+          "ephemeral5m": 0,
+          "ephemeral1h": 0,
+          "assumed5m": false
+        },
+        "serverToolUse": {},
+        "serviceTier": null,
+        "usage": {
+          "input_tokens": 524,
+          "output_tokens": 44
+        },
+        "estimatedUsd": null,
+        "estimateComplete": true,
+        "unpriced": [],
+        "notes": [
+          "Typesafe input tokens are logged and are not part of the Anthropic estimate."
+        ],
+        "webSearchUsd": 0,
+        "inputUsd": null,
+        "outputUsd": null,
+        "cacheReadUsd": null,
+        "cacheWrite5mUsd": null,
+        "cacheWrite1hUsd": null,
+        "billed": false,
         "aborted": false,
         "error": null
       }
     ],
     "jobs": {
-      "users": {
+      "valuations": {
         "attempts": 1,
-        "inputTokens": 34133,
-        "outputTokens": 2590,
+        "inputTokens": 31392,
+        "outputTokens": 2581,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {
           "web_search_requests": 3,
           "web_fetch_requests": 0
         },
-        "durationMs": 12322,
+        "durationMs": 17794,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.034708,
+        "estimatedUsd": 0.118594,
         "estimateComplete": true,
         "unpriced": [],
         "timedOut": false,
@@ -556,68 +702,46 @@
         "unbilledAttempts": 0,
         "likelyBilledAttempts": 0
       },
-      "capital": {
-        "attempts": 1,
-        "inputTokens": 32258,
-        "outputTokens": 1247,
+      "verify": {
+        "attempts": 3,
+        "inputTokens": 44190,
+        "outputTokens": 1798,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {
           "web_search_requests": 3,
           "web_fetch_requests": 0
         },
-        "durationMs": 6206,
+        "durationMs": 11050,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.033849,
+        "estimatedUsd": 0.035319,
         "estimateComplete": true,
         "unpriced": [],
         "timedOut": false,
-        "billedAttempts": 1,
-        "unbilledAttempts": 0,
-        "likelyBilledAttempts": 0
-      },
-      "energy": {
-        "attempts": 1,
-        "inputTokens": 30063,
-        "outputTokens": 2916,
-        "cacheCreationInputTokens": 0,
-        "cacheReadInputTokens": 0,
-        "serverToolUse": {
-          "web_search_requests": 3,
-          "web_fetch_requests": 0
-        },
-        "durationMs": 12567,
-        "stopReasons": [
-          "end_turn"
-        ],
-        "estimatedUsd": 0.034464,
-        "estimateComplete": true,
-        "unpriced": [],
-        "timedOut": false,
-        "billedAttempts": 1,
+        "billedAttempts": 3,
         "unbilledAttempts": 0,
         "likelyBilledAttempts": 0
       }
     },
     "totals": {
-      "calls": 3,
-      "inputTokens": 96454,
-      "outputTokens": 6753,
+      "calls": 4,
+      "inputTokens": 75582,
+      "outputTokens": 4379,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {
-        "web_search_requests": 9,
+        "web_search_requests": 6,
         "web_fetch_requests": 0
       },
-      "summedCallDurationMs": 31095,
-      "wallClockMs": 32059,
-      "estimatedUsd": 0.103021,
+      "summedCallDurationMs": 28844,
+      "wallClockMs": 29660,
+      "estimatedUsd": 0.153913,
       "estimateComplete": true,
       "unpriced": [],
       "tokensIncomplete": false,
-      "billedAttempts": 3,
+      "billedAttempts": 4,
       "unbilledAttempts": 0,
       "likelyBilledAttempts": 0
     }
