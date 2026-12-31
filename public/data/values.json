@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T16:08:23.369Z",
-  "lastRunAt": "2026-12-30T16:07:58.563Z",
+  "updatedAt": "2026-12-31T16:26:32.968Z",
+  "lastRunAt": "2026-12-31T16:26:11.760Z",
   "meta": {
     "valuations": {
       "at": "2026-12-29T03:13:11.052Z",
@@ -9,21 +9,21 @@
       "failed": false
     },
     "markets": {
-      "at": "2026-12-30T16:08:20.605Z",
-      "checkedAt": "2026-12-30T16:08:20.605Z",
-      "changedAt": "2026-12-30T16:08:20.605Z",
+      "at": "2026-12-31T16:26:30.702Z",
+      "checkedAt": "2026-12-31T16:26:30.702Z",
+      "changedAt": "2026-12-31T16:26:30.702Z",
       "failed": false
     },
     "models": {
-      "at": "2026-12-30T16:08:20.605Z",
-      "checkedAt": "2026-12-30T16:08:20.605Z",
+      "at": "2026-12-31T16:26:30.703Z",
+      "checkedAt": "2026-12-31T16:26:30.703Z",
       "changedAt": "2026-12-24T11:56:09.085Z",
       "failed": false
     },
     "users": {
-      "at": "2026-12-30T16:08:20.605Z",
-      "checkedAt": "2026-12-30T16:08:20.605Z",
-      "changedAt": "2026-12-30T16:08:20.605Z",
+      "at": "2026-12-31T16:26:30.703Z",
+      "checkedAt": "2026-12-31T16:26:30.703Z",
+      "changedAt": "2026-12-31T16:26:30.703Z",
       "failed": false
     },
     "share": {
@@ -33,26 +33,26 @@
       "failed": false
     },
     "capital": {
-      "at": "2026-12-30T16:08:20.605Z",
-      "checkedAt": "2026-12-30T16:08:20.605Z",
-      "changedAt": "2026-12-30T16:08:20.605Z",
+      "at": "2026-12-31T16:26:30.703Z",
+      "checkedAt": "2026-12-31T16:26:30.703Z",
+      "changedAt": "2026-12-31T16:26:30.703Z",
       "failed": false
     },
     "energy": {
-      "at": "2026-12-30T16:08:20.606Z",
-      "checkedAt": "2026-12-30T16:08:20.606Z",
-      "changedAt": "2026-12-30T16:08:20.606Z",
+      "at": "2026-12-31T16:26:30.703Z",
+      "checkedAt": "2026-12-31T16:26:30.703Z",
+      "changedAt": "2026-12-31T16:26:30.703Z",
       "failed": false
     },
     "storeRanks": {
-      "at": "2026-12-30T16:08:20.606Z",
-      "checkedAt": "2026-12-30T16:08:20.606Z",
-      "changedAt": "2026-12-30T16:08:20.606Z",
+      "at": "2026-12-31T16:26:30.703Z",
+      "checkedAt": "2026-12-31T16:26:30.703Z",
+      "changedAt": "2026-12-31T16:26:30.703Z",
       "failed": false
     }
   },
   "val": {
-    "Anthropic": 1987,
+    "Anthropic": 2027,
     "OpenAI": 1250,
     "Z.ai (Zhipu)": 557.3,
     "xAI": 230,
@@ -63,19 +63,19 @@
     "Moonshot AI": 50
   },
   "stocks": {
-    "ANT": 150.34,
-    "NVDA": 140.11,
-    "MSFT": 461.84,
-    "GOOG": 281.75,
-    "META": 722.07,
-    "AMZN": 273.99,
-    "AVGO": 397.98,
-    "TSM": 342.59
+    "ANT": 153.37,
+    "NVDA": 136.67,
+    "MSFT": 462.17,
+    "GOOG": 278.39,
+    "META": 705.19,
+    "AMZN": 271.84,
+    "AVGO": 393.69,
+    "TSM": 341.38
   },
   "users": {
+    "Meta AI": 1200,
     "ChatGPT": 1100,
-    "Meta AI": 1000,
-    "Gemini": 950,
+    "Gemini": 1000,
     "Claude": 245,
     "Copilot": 150,
     "Grok": 117
@@ -90,10 +90,10 @@
     "Others": 4.7
   },
   "capex": {
-    "Alphabet": 200,
+    "Alphabet": 205,
     "Amazon": 220,
     "Microsoft": 170,
-    "Meta": 140
+    "Meta": 145
   },
   "rev": {
     "Anthropic": 81,
@@ -103,7 +103,7 @@
   "energy": {
     "totalTWh": 565,
     "peakGW": 132,
-    "usShare": 36,
+    "usShare": 45,
     "aiShareOfDC": 31
   },
   "dc": {
@@ -112,52 +112,52 @@
     "asOf": "2026-12-27",
     "campuses": [
       [
-        "PORTS-Pike",
-        "OpenAI / SB Energy",
-        "Pike County, Ohio",
+        "Project Matador",
+        "Fermi America",
+        "Texas, US",
+        11,
+        "construction",
+        "https://www.amcompute.com/insights/planned-us-data-center-capacity"
+      ],
+      [
+        "Wonder Valley Off-Grid AI Data Center Park",
+        "—",
+        "Municipal District of Greenview, Canada",
+        9,
+        "announced",
+        "https://datacenterindex.ai/pipeline"
+      ],
+      [
+        "PORTS-Pike Technology Campus",
+        "OpenAI",
+        "Pike County, Ohio, US",
         8,
         "announced",
         "https://llmpulse.ai/blog/ai-data-centers-under-construction/"
       ],
       [
+        "Nexus Hubbard Campus",
+        "—",
+        "Hill County, Texas, US",
+        7.7,
+        "construction",
+        "https://datacenterindex.ai/pipeline"
+      ],
+      [
         "Colossus 3",
-        "SpaceX (xAI)",
-        "Cochise County, Arizona",
+        "SpaceX",
+        "Arizona, US",
         6,
         "announced",
         "https://llmpulse.ai/blog/ai-data-centers-under-construction/"
       ],
       [
-        "Hyperion",
+        "Meta Hyperion",
         "Meta",
-        "Richland Parish, Louisiana",
+        "Richland Parish, Louisiana, US",
         5,
         "construction",
-        "https://ctaio.dev/en/ai-infrastructure/largest-ai-data-centers/"
-      ],
-      [
-        "Project Camellia",
-        "OpenAI",
-        "Georgia, USA",
-        3.2,
-        "announced",
-        "https://llmpulse.ai/blog/ai-data-centers-under-construction/"
-      ],
-      [
-        "Stargate Doña Ana County",
-        "OpenAI Stargate",
-        "Doña Ana County, New Mexico",
-        2.2,
-        "construction",
-        "https://thesuperintelligencenews.com/articles/ai-data-center-power-tracker-sites-gigawatts-status"
-      ],
-      [
-        "Stargate Abilene",
-        "OpenAI / Oracle / Crusoe",
-        "Abilene, Texas",
-        1.2,
-        "operating",
-        "https://ctaio.dev/en/ai-infrastructure/largest-ai-data-centers/"
+        "https://datacenterindex.ai/pipeline"
       ]
     ]
   },
@@ -289,24 +289,24 @@
   ],
   "ranks": {
     "ios": {
-      "muse": 2,
+      "muse": 3,
       "chatgpt": 7,
-      "claude": 8,
+      "claude": 9,
       "gemini": 16,
-      "grok": 58,
-      "metaai": 63
+      "grok": 56,
+      "metaai": 61
     },
     "android": {
       "muse": 1,
       "chatgpt": 3,
-      "claude": 14,
-      "gemini": 53
+      "claude": 13,
+      "gemini": 50
     }
   },
   "usage": {
-    "runAt": "2026-12-30T16:07:58.563Z",
+    "runAt": "2026-12-31T16:26:11.760Z",
     "fatal": false,
-    "wallClockMs": 22042,
+    "wallClockMs": 18944,
     "budget": {
       "maxDurationMs": 1500000,
       "tailReserveMs": 120000,
@@ -374,7 +374,7 @@
     },
     "spendCap": {
       "maxUsd": 1,
-      "estimatedUsd": 0.405148,
+      "estimatedUsd": 0.35982,
       "skipped": []
     },
     "calls": [
@@ -383,7 +383,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 126,
+        "durationMs": 95,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -414,7 +414,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYCVpRzcXdxKa6dv7UCX\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cia7hLVVLqVwnZjEKBti8\"}"
       },
       {
         "jobId": "users",
@@ -422,11 +422,11 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 6286,
+        "durationMs": 5020,
         "stopReason": "end_turn",
         "httpStatus": 200,
         "inputTokens": 25282,
-        "outputTokens": 365,
+        "outputTokens": 380,
         "cacheCreationInputTokens": null,
         "cacheReadInputTokens": null,
         "cacheCreation": null,
@@ -439,9 +439,9 @@
         "serviceTier": null,
         "usage": {
           "prompt_tokens": 25282,
-          "completion_tokens": 365,
-          "total_tokens": 25647,
-          "cost": 0.064214,
+          "completion_tokens": 380,
+          "total_tokens": 25662,
+          "cost": 0.064364,
           "is_byok": false,
           "prompt_tokens_details": {
             "cached_tokens": 0,
@@ -450,12 +450,12 @@
             "video_tokens": 0
           },
           "cost_details": {
-            "upstream_inference_cost": 0.064214,
+            "upstream_inference_cost": 0.064364,
             "upstream_inference_prompt_cost": 0.050564,
-            "upstream_inference_completions_cost": 0.00365
+            "upstream_inference_completions_cost": 0.0038
           },
           "completion_tokens_details": {
-            "reasoning_tokens": 230,
+            "reasoning_tokens": 244,
             "image_tokens": 0,
             "audio_tokens": 0
           },
@@ -464,7 +464,7 @@
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.064214,
+        "estimatedUsd": 0.064364,
         "estimateComplete": false,
         "unpriced": [
           "provider:openrouter",
@@ -483,7 +483,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 79,
+        "durationMs": 62,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -514,7 +514,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYCWHgb8ARrvF1gFD2Rd\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cia7hiEwX735TX6pLERbZ\"}"
       },
       {
         "jobId": "capital",
@@ -522,10 +522,10 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 4890,
+        "durationMs": 3724,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 70037,
+        "inputTokens": 68532,
         "outputTokens": 323,
         "cacheCreationInputTokens": null,
         "cacheReadInputTokens": null,
@@ -538,10 +538,10 @@
         "serverToolUse": {},
         "serviceTier": null,
         "usage": {
-          "prompt_tokens": 70037,
+          "prompt_tokens": 68532,
           "completion_tokens": 323,
-          "total_tokens": 70360,
-          "cost": 0.183304,
+          "total_tokens": 68855,
+          "cost": 0.180294,
           "is_byok": false,
           "prompt_tokens_details": {
             "cached_tokens": 0,
@@ -550,8 +550,8 @@
             "video_tokens": 0
           },
           "cost_details": {
-            "upstream_inference_cost": 0.183304,
-            "upstream_inference_prompt_cost": 0.140074,
+            "upstream_inference_cost": 0.180294,
+            "upstream_inference_prompt_cost": 0.137064,
             "upstream_inference_completions_cost": 0.00323
           },
           "completion_tokens_details": {
@@ -564,7 +564,7 @@
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.183304,
+        "estimatedUsd": 0.180294,
         "estimateComplete": false,
         "unpriced": [
           "provider:openrouter",
@@ -583,7 +583,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 92,
+        "durationMs": 50,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -614,7 +614,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYCWew2FQ8kSJg7LQDNv\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cia7hzP3NvnYzA1mMXd9w\"}"
       },
       {
         "jobId": "energy",
@@ -622,11 +622,11 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 9806,
+        "durationMs": 8957,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 57080,
-        "outputTokens": 1347,
+        "inputTokens": 41586,
+        "outputTokens": 1199,
         "cacheCreationInputTokens": null,
         "cacheReadInputTokens": null,
         "cacheCreation": null,
@@ -638,10 +638,10 @@
         "serverToolUse": {},
         "serviceTier": null,
         "usage": {
-          "prompt_tokens": 57080,
-          "completion_tokens": 1347,
-          "total_tokens": 58427,
-          "cost": 0.15763,
+          "prompt_tokens": 41586,
+          "completion_tokens": 1199,
+          "total_tokens": 42785,
+          "cost": 0.115162,
           "is_byok": false,
           "prompt_tokens_details": {
             "cached_tokens": 0,
@@ -650,21 +650,21 @@
             "video_tokens": 0
           },
           "cost_details": {
-            "upstream_inference_cost": 0.15763,
-            "upstream_inference_prompt_cost": 0.11416,
-            "upstream_inference_completions_cost": 0.01347
+            "upstream_inference_cost": 0.115162,
+            "upstream_inference_prompt_cost": 0.083172,
+            "upstream_inference_completions_cost": 0.01199
           },
           "completion_tokens_details": {
-            "reasoning_tokens": 503,
+            "reasoning_tokens": 513,
             "image_tokens": 0,
             "audio_tokens": 0
           },
           "server_tool_use_details": {
-            "web_search_requests": 3,
+            "web_search_requests": 2,
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.15763,
+        "estimatedUsd": 0.115162,
         "estimateComplete": false,
         "unpriced": [
           "provider:openrouter",
@@ -683,15 +683,15 @@
       "users": {
         "attempts": 2,
         "inputTokens": 25282,
-        "outputTokens": 365,
+        "outputTokens": 380,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 6412,
+        "durationMs": 5115,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.064214,
+        "estimatedUsd": 0.064364,
         "estimateComplete": false,
         "unpriced": [
           "usage-not-reported",
@@ -705,16 +705,16 @@
       },
       "capital": {
         "attempts": 2,
-        "inputTokens": 70037,
+        "inputTokens": 68532,
         "outputTokens": 323,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 4969,
+        "durationMs": 3786,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.183304,
+        "estimatedUsd": 0.180294,
         "estimateComplete": false,
         "unpriced": [
           "usage-not-reported",
@@ -728,16 +728,16 @@
       },
       "energy": {
         "attempts": 2,
-        "inputTokens": 57080,
-        "outputTokens": 1347,
+        "inputTokens": 41586,
+        "outputTokens": 1199,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 9898,
+        "durationMs": 9007,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.15763,
+        "estimatedUsd": 0.115162,
         "estimateComplete": false,
         "unpriced": [
           "usage-not-reported",
@@ -752,14 +752,14 @@
     },
     "totals": {
       "calls": 6,
-      "inputTokens": 152399,
-      "outputTokens": 2035,
+      "inputTokens": 135400,
+      "outputTokens": 1902,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "summedCallDurationMs": 21279,
-      "wallClockMs": 22042,
-      "estimatedUsd": 0.405148,
+      "summedCallDurationMs": 17908,
+      "wallClockMs": 18944,
+      "estimatedUsd": 0.35982,
       "estimateComplete": false,
       "unpriced": [
         "usage-not-reported",
