@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T16:26:32.968Z",
-  "lastRunAt": "2026-12-31T16:26:11.760Z",
+  "updatedAt": "2027-01-01T16:43:30.696Z",
+  "lastRunAt": "2027-01-01T16:43:07.736Z",
   "meta": {
     "valuations": {
       "at": "2026-12-29T03:13:11.052Z",
@@ -9,21 +9,21 @@
       "failed": false
     },
     "markets": {
-      "at": "2026-12-31T16:26:30.702Z",
-      "checkedAt": "2026-12-31T16:26:30.702Z",
-      "changedAt": "2026-12-31T16:26:30.702Z",
+      "at": "2027-01-01T16:43:28.278Z",
+      "checkedAt": "2027-01-01T16:43:28.278Z",
+      "changedAt": "2027-01-01T16:43:28.278Z",
       "failed": false
     },
     "models": {
-      "at": "2026-12-31T16:26:30.703Z",
-      "checkedAt": "2026-12-31T16:26:30.703Z",
-      "changedAt": "2026-12-24T11:56:09.085Z",
+      "at": "2027-01-01T16:43:28.279Z",
+      "checkedAt": "2027-01-01T16:43:28.279Z",
+      "changedAt": "2027-01-01T16:43:28.279Z",
       "failed": false
     },
     "users": {
-      "at": "2026-12-31T16:26:30.703Z",
-      "checkedAt": "2026-12-31T16:26:30.703Z",
-      "changedAt": "2026-12-31T16:26:30.703Z",
+      "at": "2027-01-01T16:43:28.279Z",
+      "checkedAt": "2027-01-01T16:43:28.279Z",
+      "changedAt": "2027-01-01T16:43:28.279Z",
       "failed": false
     },
     "share": {
@@ -33,26 +33,26 @@
       "failed": false
     },
     "capital": {
-      "at": "2026-12-31T16:26:30.703Z",
-      "checkedAt": "2026-12-31T16:26:30.703Z",
+      "at": "2027-01-01T16:43:28.279Z",
+      "checkedAt": "2027-01-01T16:43:28.279Z",
       "changedAt": "2026-12-31T16:26:30.703Z",
       "failed": false
     },
     "energy": {
-      "at": "2026-12-31T16:26:30.703Z",
-      "checkedAt": "2026-12-31T16:26:30.703Z",
-      "changedAt": "2026-12-31T16:26:30.703Z",
+      "at": "2027-01-01T16:43:28.280Z",
+      "checkedAt": "2027-01-01T16:43:28.280Z",
+      "changedAt": "2027-01-01T16:43:28.280Z",
       "failed": false
     },
     "storeRanks": {
-      "at": "2026-12-31T16:26:30.703Z",
-      "checkedAt": "2026-12-31T16:26:30.703Z",
-      "changedAt": "2026-12-31T16:26:30.703Z",
+      "at": "2027-01-01T16:43:28.280Z",
+      "checkedAt": "2027-01-01T16:43:28.280Z",
+      "changedAt": "2027-01-01T16:43:28.280Z",
       "failed": false
     }
   },
   "val": {
-    "Anthropic": 2027,
+    "Anthropic": 1913,
     "OpenAI": 1250,
     "Z.ai (Zhipu)": 557.3,
     "xAI": 230,
@@ -63,21 +63,21 @@
     "Moonshot AI": 50
   },
   "stocks": {
-    "ANT": 153.37,
-    "NVDA": 136.67,
-    "MSFT": 462.17,
-    "GOOG": 278.39,
-    "META": 705.19,
-    "AMZN": 271.84,
-    "AVGO": 393.69,
-    "TSM": 341.38
+    "ANT": 144.7,
+    "NVDA": 134.85,
+    "MSFT": 457.31,
+    "GOOG": 277.68,
+    "META": 703.13,
+    "AMZN": 270.02,
+    "AVGO": 386.85,
+    "TSM": 339.09
   },
   "users": {
     "Meta AI": 1200,
     "ChatGPT": 1100,
     "Gemini": 1000,
+    "Copilot": 297,
     "Claude": 245,
-    "Copilot": 150,
     "Grok": 117
   },
   "share": {
@@ -144,20 +144,20 @@
         "https://datacenterindex.ai/pipeline"
       ],
       [
-        "Colossus 3",
-        "SpaceX",
-        "Arizona, US",
-        6,
+        "Stratos Hyperscale Data Center",
+        "—",
+        "Box Elder County, Utah, US",
+        7.5,
         "announced",
-        "https://llmpulse.ai/blog/ai-data-centers-under-construction/"
+        "https://datacenterindex.ai/pipeline"
       ],
       [
-        "Meta Hyperion",
+        "Hyperion",
         "Meta",
         "Richland Parish, Louisiana, US",
         5,
         "construction",
-        "https://datacenterindex.ai/pipeline"
+        "https://llmpulse.ai/blog/ai-data-centers-under-construction/"
       ]
     ]
   },
@@ -187,6 +187,12 @@
       0
     ],
     [
+      "Grok 5 (High)",
+      "SpaceX",
+      59.8,
+      0
+    ],
+    [
       "Gemini 4 Neon (Xhigh)",
       "Google",
       59.4,
@@ -200,12 +206,6 @@
     ],
     [
       "Gemini 4 Carbon (High)",
-      "Google",
-      55.3,
-      0
-    ],
-    [
-      "Gemini Helium (Xhigh)",
       "Google",
       55.3,
       0
@@ -289,24 +289,24 @@
   ],
   "ranks": {
     "ios": {
-      "muse": 3,
-      "chatgpt": 7,
-      "claude": 9,
-      "gemini": 16,
-      "grok": 56,
-      "metaai": 61
+      "muse": 2,
+      "chatgpt": 8,
+      "claude": 11,
+      "gemini": 22,
+      "grok": 58,
+      "metaai": 66
     },
     "android": {
       "muse": 1,
-      "chatgpt": 3,
-      "claude": 13,
+      "chatgpt": 2,
+      "claude": 12,
       "gemini": 50
     }
   },
   "usage": {
-    "runAt": "2026-12-31T16:26:11.760Z",
+    "runAt": "2027-01-01T16:43:07.736Z",
     "fatal": false,
-    "wallClockMs": 18944,
+    "wallClockMs": 20544,
     "budget": {
       "maxDurationMs": 1500000,
       "tailReserveMs": 120000,
@@ -374,7 +374,7 @@
     },
     "spendCap": {
       "maxUsd": 1,
-      "estimatedUsd": 0.35982,
+      "estimatedUsd": 0.367816,
       "skipped": []
     },
     "calls": [
@@ -383,7 +383,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 95,
+        "durationMs": 85,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -414,7 +414,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cia7hLVVLqVwnZjEKBti8\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cic2o7WV5VAP23Tr8u2sk\"}"
       },
       {
         "jobId": "users",
@@ -422,11 +422,11 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 5020,
+        "durationMs": 5861,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 25282,
-        "outputTokens": 380,
+        "inputTokens": 25295,
+        "outputTokens": 521,
         "cacheCreationInputTokens": null,
         "cacheReadInputTokens": null,
         "cacheCreation": null,
@@ -438,10 +438,10 @@
         "serverToolUse": {},
         "serviceTier": null,
         "usage": {
-          "prompt_tokens": 25282,
-          "completion_tokens": 380,
-          "total_tokens": 25662,
-          "cost": 0.064364,
+          "prompt_tokens": 25295,
+          "completion_tokens": 521,
+          "total_tokens": 25816,
+          "cost": 0.0658,
           "is_byok": false,
           "prompt_tokens_details": {
             "cached_tokens": 0,
@@ -450,12 +450,12 @@
             "video_tokens": 0
           },
           "cost_details": {
-            "upstream_inference_cost": 0.064364,
-            "upstream_inference_prompt_cost": 0.050564,
-            "upstream_inference_completions_cost": 0.0038
+            "upstream_inference_cost": 0.0658,
+            "upstream_inference_prompt_cost": 0.05059,
+            "upstream_inference_completions_cost": 0.00521
           },
           "completion_tokens_details": {
-            "reasoning_tokens": 244,
+            "reasoning_tokens": 385,
             "image_tokens": 0,
             "audio_tokens": 0
           },
@@ -464,7 +464,7 @@
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.064364,
+        "estimatedUsd": 0.0658,
         "estimateComplete": false,
         "unpriced": [
           "provider:openrouter",
@@ -483,7 +483,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 62,
+        "durationMs": 94,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -514,7 +514,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cia7hiEwX735TX6pLERbZ\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cic2oYxft9Pqa3GZWhdN4\"}"
       },
       {
         "jobId": "capital",
@@ -522,10 +522,10 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 3724,
+        "durationMs": 3603,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 68532,
+        "inputTokens": 69474,
         "outputTokens": 323,
         "cacheCreationInputTokens": null,
         "cacheReadInputTokens": null,
@@ -538,10 +538,10 @@
         "serverToolUse": {},
         "serviceTier": null,
         "usage": {
-          "prompt_tokens": 68532,
+          "prompt_tokens": 69474,
           "completion_tokens": 323,
-          "total_tokens": 68855,
-          "cost": 0.180294,
+          "total_tokens": 69797,
+          "cost": 0.182178,
           "is_byok": false,
           "prompt_tokens_details": {
             "cached_tokens": 0,
@@ -550,8 +550,8 @@
             "video_tokens": 0
           },
           "cost_details": {
-            "upstream_inference_cost": 0.180294,
-            "upstream_inference_prompt_cost": 0.137064,
+            "upstream_inference_cost": 0.182178,
+            "upstream_inference_prompt_cost": 0.138948,
             "upstream_inference_completions_cost": 0.00323
           },
           "completion_tokens_details": {
@@ -564,7 +564,7 @@
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.180294,
+        "estimatedUsd": 0.182178,
         "estimateComplete": false,
         "unpriced": [
           "provider:openrouter",
@@ -583,7 +583,7 @@
         "attempt": 1,
         "continuation": 0,
         "model": "claude-haiku-5-5",
-        "durationMs": 50,
+        "durationMs": 54,
         "stopReason": null,
         "httpStatus": 401,
         "inputTokens": null,
@@ -614,7 +614,7 @@
         "billed": false,
         "likelyBilled": false,
         "aborted": false,
-        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cia7hzP3NvnYzA1mMXd9w\"}"
+        "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cic2opbmpHbTophqDZFUF\"}"
       },
       {
         "jobId": "energy",
@@ -622,11 +622,11 @@
         "continuation": "openrouter",
         "provider": "openrouter",
         "model": "anthropic/claude-sonnet-5.5",
-        "durationMs": 8957,
+        "durationMs": 10225,
         "stopReason": "end_turn",
         "httpStatus": 200,
-        "inputTokens": 41586,
-        "outputTokens": 1199,
+        "inputTokens": 43249,
+        "outputTokens": 1334,
         "cacheCreationInputTokens": null,
         "cacheReadInputTokens": null,
         "cacheCreation": null,
@@ -638,10 +638,10 @@
         "serverToolUse": {},
         "serviceTier": null,
         "usage": {
-          "prompt_tokens": 41586,
-          "completion_tokens": 1199,
-          "total_tokens": 42785,
-          "cost": 0.115162,
+          "prompt_tokens": 43249,
+          "completion_tokens": 1334,
+          "total_tokens": 44583,
+          "cost": 0.119838,
           "is_byok": false,
           "prompt_tokens_details": {
             "cached_tokens": 0,
@@ -650,12 +650,12 @@
             "video_tokens": 0
           },
           "cost_details": {
-            "upstream_inference_cost": 0.115162,
-            "upstream_inference_prompt_cost": 0.083172,
-            "upstream_inference_completions_cost": 0.01199
+            "upstream_inference_cost": 0.119838,
+            "upstream_inference_prompt_cost": 0.086498,
+            "upstream_inference_completions_cost": 0.01334
           },
           "completion_tokens_details": {
-            "reasoning_tokens": 513,
+            "reasoning_tokens": 650,
             "image_tokens": 0,
             "audio_tokens": 0
           },
@@ -664,7 +664,7 @@
             "web_fetch_requests": 0
           }
         },
-        "estimatedUsd": 0.115162,
+        "estimatedUsd": 0.119838,
         "estimateComplete": false,
         "unpriced": [
           "provider:openrouter",
@@ -682,16 +682,16 @@
     "jobs": {
       "users": {
         "attempts": 2,
-        "inputTokens": 25282,
-        "outputTokens": 380,
+        "inputTokens": 25295,
+        "outputTokens": 521,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 5115,
+        "durationMs": 5946,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.064364,
+        "estimatedUsd": 0.0658,
         "estimateComplete": false,
         "unpriced": [
           "usage-not-reported",
@@ -705,16 +705,16 @@
       },
       "capital": {
         "attempts": 2,
-        "inputTokens": 68532,
+        "inputTokens": 69474,
         "outputTokens": 323,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 3786,
+        "durationMs": 3697,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.180294,
+        "estimatedUsd": 0.182178,
         "estimateComplete": false,
         "unpriced": [
           "usage-not-reported",
@@ -728,16 +728,16 @@
       },
       "energy": {
         "attempts": 2,
-        "inputTokens": 41586,
-        "outputTokens": 1199,
+        "inputTokens": 43249,
+        "outputTokens": 1334,
         "cacheCreationInputTokens": 0,
         "cacheReadInputTokens": 0,
         "serverToolUse": {},
-        "durationMs": 9007,
+        "durationMs": 10279,
         "stopReasons": [
           "end_turn"
         ],
-        "estimatedUsd": 0.115162,
+        "estimatedUsd": 0.119838,
         "estimateComplete": false,
         "unpriced": [
           "usage-not-reported",
@@ -752,14 +752,14 @@
     },
     "totals": {
       "calls": 6,
-      "inputTokens": 135400,
-      "outputTokens": 1902,
+      "inputTokens": 138018,
+      "outputTokens": 2178,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "summedCallDurationMs": 17908,
-      "wallClockMs": 18944,
-      "estimatedUsd": 0.35982,
+      "summedCallDurationMs": 19922,
+      "wallClockMs": 20544,
+      "estimatedUsd": 0.367816,
       "estimateComplete": false,
       "unpriced": [
         "usage-not-reported",
