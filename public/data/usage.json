@@ -1,7 +1,7 @@
 {
-  "runAt": "2027-01-02T15:21:38.828Z",
+  "runAt": "2027-01-02T15:42:08.965Z",
   "fatal": false,
-  "wallClockMs": 10916,
+  "wallClockMs": 21240,
   "budget": {
     "maxDurationMs": 1500000,
     "tailReserveMs": 120000,
@@ -69,7 +69,7 @@
   },
   "spendCap": {
     "maxUsd": 1,
-    "estimatedUsd": 0.240502,
+    "estimatedUsd": 0.403002,
     "skipped": []
   },
   "calls": [
@@ -78,7 +78,7 @@
       "attempt": 1,
       "continuation": 0,
       "model": "claude-haiku-5-5",
-      "durationMs": 144,
+      "durationMs": 101,
       "stopReason": null,
       "httpStatus": 401,
       "inputTokens": null,
@@ -109,7 +109,7 @@
       "billed": false,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidpPfnPs79hBHHLZD4F9\"}"
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidqxLoAqBJxQx8ySVCZ8\"}"
     },
     {
       "jobId": "users",
@@ -117,11 +117,11 @@
       "continuation": "openrouter",
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5.5",
-      "durationMs": 5486,
+      "durationMs": 4892,
       "stopReason": "end_turn",
       "httpStatus": 200,
       "inputTokens": 25070,
-      "outputTokens": 388,
+      "outputTokens": 317,
       "cacheCreationInputTokens": null,
       "cacheReadInputTokens": null,
       "cacheCreation": null,
@@ -134,9 +134,9 @@
       "serviceTier": null,
       "usage": {
         "prompt_tokens": 25070,
-        "completion_tokens": 388,
-        "total_tokens": 25458,
-        "cost": 0.06402,
+        "completion_tokens": 317,
+        "total_tokens": 25387,
+        "cost": 0.06331,
         "is_byok": false,
         "prompt_tokens_details": {
           "cached_tokens": 0,
@@ -145,12 +145,12 @@
           "video_tokens": 0
         },
         "cost_details": {
-          "upstream_inference_cost": 0.06402,
+          "upstream_inference_cost": 0.06331,
           "upstream_inference_prompt_cost": 0.05014,
-          "upstream_inference_completions_cost": 0.00388
+          "upstream_inference_completions_cost": 0.00317
         },
         "completion_tokens_details": {
-          "reasoning_tokens": 252,
+          "reasoning_tokens": 181,
           "image_tokens": 0,
           "audio_tokens": 0
         },
@@ -159,7 +159,7 @@
           "web_fetch_requests": 0
         }
       },
-      "estimatedUsd": 0.06402,
+      "estimatedUsd": 0.06331,
       "estimateComplete": false,
       "unpriced": [
         "provider:openrouter",
@@ -178,7 +178,7 @@
       "attempt": 1,
       "continuation": 0,
       "model": "claude-haiku-5-5",
-      "durationMs": 139,
+      "durationMs": 76,
       "stopReason": null,
       "httpStatus": 401,
       "inputTokens": null,
@@ -209,7 +209,7 @@
       "billed": false,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidpQ5pkA34t1qH2ajCob\"}"
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cidqxi5asigM1xDcUPRig\"}"
     },
     {
       "jobId": "capital",
@@ -217,11 +217,11 @@
       "continuation": "openrouter",
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5.5",
-      "durationMs": 3831,
+      "durationMs": 4285,
       "stopReason": "end_turn",
       "httpStatus": 200,
-      "inputTokens": 66626,
-      "outputTokens": 323,
+      "inputTokens": 67831,
+      "outputTokens": 397,
       "cacheCreationInputTokens": null,
       "cacheReadInputTokens": null,
       "cacheCreation": null,
@@ -233,10 +233,10 @@
       "serverToolUse": {},
       "serviceTier": null,
       "usage": {
-        "prompt_tokens": 66626,
-        "completion_tokens": 323,
-        "total_tokens": 66949,
-        "cost": 0.176482,
+        "prompt_tokens": 67831,
+        "completion_tokens": 397,
+        "total_tokens": 68228,
+        "cost": 0.179632,
         "is_byok": false,
         "prompt_tokens_details": {
           "cached_tokens": 0,
@@ -245,12 +245,12 @@
           "video_tokens": 0
         },
         "cost_details": {
-          "upstream_inference_cost": 0.176482,
-          "upstream_inference_prompt_cost": 0.133252,
-          "upstream_inference_completions_cost": 0.00323
+          "upstream_inference_cost": 0.179632,
+          "upstream_inference_prompt_cost": 0.135662,
+          "upstream_inference_completions_cost": 0.00397
         },
         "completion_tokens_details": {
-          "reasoning_tokens": 0,
+          "reasoning_tokens": 80,
           "image_tokens": 0,
           "audio_tokens": 0
         },
@@ -259,7 +259,7 @@
           "web_fetch_requests": 0
         }
       },
-      "estimatedUsd": 0.176482,
+      "estimatedUsd": 0.179632,
       "estimateComplete": false,
       "unpriced": [
         "provider:openrouter",
@@ -278,7 +278,7 @@
       "attempt": 1,
       "continuation": 0,
       "model": "claude-haiku-5-5",
-      "durationMs": 93,
+      "durationMs": 119,
       "stopReason": null,
       "httpStatus": 401,
       "inputTokens": null,
@@ -309,7 +309,7 @@
       "billed": false,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidpQNenUfxX5ar1mVCVh\"}"
+      "error": "{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cidqy2qhsde1jq6wGrcCC\"}"
     },
     {
       "jobId": "energy",
@@ -317,11 +317,11 @@
       "continuation": "openrouter",
       "provider": "openrouter",
       "model": "anthropic/claude-sonnet-5.5",
-      "durationMs": 317,
-      "stopReason": null,
-      "httpStatus": 402,
-      "inputTokens": null,
-      "outputTokens": null,
+      "durationMs": 10920,
+      "stopReason": "end_turn",
+      "httpStatus": 200,
+      "inputTokens": 58160,
+      "outputTokens": 1374,
       "cacheCreationInputTokens": null,
       "cacheReadInputTokens": null,
       "cacheCreation": null,
@@ -332,35 +332,61 @@
       },
       "serverToolUse": {},
       "serviceTier": null,
-      "usage": null,
-      "estimatedUsd": null,
+      "usage": {
+        "prompt_tokens": 58160,
+        "completion_tokens": 1374,
+        "total_tokens": 59534,
+        "cost": 0.16006,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.16006,
+          "upstream_inference_prompt_cost": 0.11632,
+          "upstream_inference_completions_cost": 0.01374
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 644,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        },
+        "server_tool_use_details": {
+          "web_search_requests": 3,
+          "web_fetch_requests": 0
+        }
+      },
+      "estimatedUsd": 0.16006,
       "estimateComplete": false,
       "unpriced": [
         "provider:openrouter",
-        "usage-not-reported"
+        "openrouter-reported-cost"
       ],
       "notes": [
         "OpenRouter usage.cost when the response has it. Not the Claude API list-price table."
       ],
-      "billed": false,
+      "billed": true,
       "likelyBilled": false,
       "aborted": false,
-      "error": "{\"error\":{\"message\":\"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.\",\"code\":402,\"metadata\":{\"reason\":\"in_flight_budget_exhausted\",\"limit_source\":\"openrouter_in_flight_budget\",\"remedy_hint\":\"Retry after your in-flight requests settle (see the Retry-After header). Adding credits at https://openrouter.ai/settings/credits raises your in-flight budget, up to a capped ceiling.\",\"headers\":{\"Retry-After\":\"12…"
+      "error": null
     }
   ],
   "jobs": {
     "users": {
       "attempts": 2,
       "inputTokens": 25070,
-      "outputTokens": 388,
+      "outputTokens": 317,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "durationMs": 5630,
+      "durationMs": 4993,
       "stopReasons": [
         "end_turn"
       ],
-      "estimatedUsd": 0.06402,
+      "estimatedUsd": 0.06331,
       "estimateComplete": false,
       "unpriced": [
         "usage-not-reported",
@@ -374,16 +400,16 @@
     },
     "capital": {
       "attempts": 2,
-      "inputTokens": 66626,
-      "outputTokens": 323,
+      "inputTokens": 67831,
+      "outputTokens": 397,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "durationMs": 3970,
+      "durationMs": 4361,
       "stopReasons": [
         "end_turn"
       ],
-      "estimatedUsd": 0.176482,
+      "estimatedUsd": 0.179632,
       "estimateComplete": false,
       "unpriced": [
         "usage-not-reported",
@@ -397,35 +423,38 @@
     },
     "energy": {
       "attempts": 2,
-      "inputTokens": 0,
-      "outputTokens": 0,
+      "inputTokens": 58160,
+      "outputTokens": 1374,
       "cacheCreationInputTokens": 0,
       "cacheReadInputTokens": 0,
       "serverToolUse": {},
-      "durationMs": 410,
-      "stopReasons": [],
-      "estimatedUsd": 0,
+      "durationMs": 11039,
+      "stopReasons": [
+        "end_turn"
+      ],
+      "estimatedUsd": 0.16006,
       "estimateComplete": false,
       "unpriced": [
         "usage-not-reported",
-        "provider:openrouter"
+        "provider:openrouter",
+        "openrouter-reported-cost"
       ],
       "timedOut": false,
-      "billedAttempts": 0,
-      "unbilledAttempts": 2,
+      "billedAttempts": 1,
+      "unbilledAttempts": 1,
       "likelyBilledAttempts": 0
     }
   },
   "totals": {
     "calls": 6,
-    "inputTokens": 91696,
-    "outputTokens": 711,
+    "inputTokens": 151061,
+    "outputTokens": 2088,
     "cacheCreationInputTokens": 0,
     "cacheReadInputTokens": 0,
     "serverToolUse": {},
-    "summedCallDurationMs": 10010,
-    "wallClockMs": 10916,
-    "estimatedUsd": 0.240502,
+    "summedCallDurationMs": 20393,
+    "wallClockMs": 21240,
+    "estimatedUsd": 0.403002,
     "estimateComplete": false,
     "unpriced": [
       "usage-not-reported",
@@ -433,8 +462,8 @@
       "openrouter-reported-cost"
     ],
     "tokensIncomplete": true,
-    "billedAttempts": 2,
-    "unbilledAttempts": 4,
+    "billedAttempts": 3,
+    "unbilledAttempts": 3,
     "likelyBilledAttempts": 0
   }
 }
